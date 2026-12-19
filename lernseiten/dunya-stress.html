@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="apple-mobile-web-app-capable" content="yes">
+<title>Stress richtig steuern</title>
+<meta name="claude:search" content="Interaktive Lernseite auf Deutsch zu einem YouTube-Video über Stressmanagement. Man schaltet Stressoren und Erholung an einem Stress-Eimer ein und aus und sieht den Pegel steigen. Dazu vier Stufen bis zum Burnout, Wellenprinzip, Erholungsplan, Schlaf und kritische Einordnung. Gelber Grund, blaues Wasser. Auch: Video-Zusammenfassung, Lernübersicht.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffd02e,#231d06);--ink:light-dark(#171a2b,#fff3c9);--panel:light-dark(#fff,#352c0c);--water:light-dark(#1b55e2,#4d82ff);--red:light-dark(#c9260f,#ff7a61);--on:light-dark(#fff,#0d1430)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Familjen Grotesk",system-ui,sans-serif;overflow-x:clip}
+section,header,footer{padding:clamp(30px,5vw,64px) max(5vw,16px)}
+section>*,header>*,footer>*{max-width:1140px;margin-inline:auto}
+h1,h2{font-weight:700;line-height:1.05;margin-top:0;text-wrap:balance}h1{font-size:clamp(34px,5.5vw,52px);margin-bottom:12px}h2{font-size:clamp(28px,4vw,40px);margin-bottom:12px}
+h3{font-size:20px;line-height:1.2;margin:0 0 6px}p{margin:0 0 12px}p.l{max-width:66ch;font-size:17px}
+a{color:inherit;text-underline-offset:3px}a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.w{background:var(--panel)}small{font-size:14px}ul{margin:0;padding-left:1.1em}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 40px;align-items:center;margin-top:20px}
+#b{width:100%;max-height:430px;display:block}#wa{transition:transform .6s}#sp{transition:opacity .4s}
+.c{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 18px}
+.c button{font:500 16px/1.2 inherit;font-family:inherit;min-height:44px;padding:8px 14px;border:2px solid var(--ink);border-radius:22px;background:none;color:var(--ink);cursor:pointer}
+#i button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:var(--on)}
+#o button[aria-pressed=true]{background:var(--water);border-color:var(--water);color:var(--on)}
+#v{font-size:19px;font-weight:700;line-height:1.3;min-height:3.9em;margin:0}
+@media(max-width:620px){header .g{grid-template-columns:minmax(0,1fr)}#b{max-height:270px}}
+</style>
+<header>
+<h1>Stress ist nicht das Problem, fehlende Erholung schon</h1>
+<p class="l">Wer viel leisten will, muss Pausen so fest einplanen wie Arbeit und Training. Sonst holt sie sich der Körper selbst. Probiere es am Eimer aus: Was füllt ihn bei dir, was leert ihn?</p>
+<div class="g">
+<svg id="b" viewBox="0 0 400 380" role="img" aria-label="Eimer, dessen Wasserstand den Stresspegel zeigt">
+<defs><clipPath id="k"><path d="M72 90H328L298 340Q296 352 284 352H116Q104 352 102 340Z"/></clipPath></defs>
+<path d="M76 92C90 -18 310 -18 324 92" fill="none" stroke="var(--ink)" stroke-width="7"/>
+<path d="M72 90H328L298 340Q296 352 284 352H116Q104 352 102 340Z" fill="var(--panel)"/>
+<g clip-path="url(#k)"><g id="wa"><path d="M0 90Q50 78 100 90T200 90T300 90T400 90V420H0Z" fill="var(--water)"/></g><path d="M285 90H328L298 352H262Z" fill="#000" opacity=".13"/></g>
+<path d="M72 90H328L298 340Q296 352 284 352H116Q104 352 102 340Z" fill="none" stroke="var(--ink)" stroke-width="7" stroke-linejoin="round"/>
+<rect x="60" y="80" width="280" height="18" rx="9" fill="var(--ink)"/>
+<g id="sp" opacity="0" fill="var(--water)"><path d="M56 84Q34 92 36 150V300Q44 316 52 300V140Q52 112 74 98Z"/><path d="M344 84Q368 92 366 170V320Q357 336 349 320V150Q350 112 326 98Z"/><path d="M64 84Q200 52 336 84V92H64Z"/></g>
+</svg>
+<div>
+<h3>Füllt den Eimer</h3><div class="c" id="i"></div>
+<h3>Leert den Eimer</h3><div class="c" id="o"></div>
+<p id="v" aria-live="polite"></p>
+</div></div>
+<p><small>Das Eimer-Modell stammt aus dem Video. Wie stark jeder Punkt den Pegel bewegt, ist von mir frei gewählt und keine Messung.</small></p>
+</header>
+
+<style>
+.s{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:24px}
+@media(max-width:700px){.s{grid-template-columns:minmax(0,1fr);gap:18px}}
+</style>
+<section class="w">
+<h2>Kurz hilft Stress, dauerhaft schadet er</h2>
+<p class="l">Stress ist ein Überlebensprogramm: Früher kam der Säbelzahntiger, heute kommen Deadlines und Nachrichten. Wie bei Sauna oder Krafttraining entscheidet die Dosis.</p>
+<div class="s">
+<div><h3>Der Alarm geht an</h3><p>Cortisol steigt. Energie wird bereitgestellt, du bist wach und leistungsbereit.</p></div>
+<div><h3>Der Alarm geht aus</h3><p>Ist die Gefahr vorbei, regelt der Körper herunter. Im Ruhezustand verdaust, schläfst und regenerierst du. So wirst du belastbarer.</p></div>
+<div><h3>Der Alarm bleibt an</h3><p>Ohne Pause leiden laut Video Immunsystem, Konzentration, Stimmung, Verdauung, Hormone, Herz-Kreislauf-System und Schlaf.</p></div>
+</div>
+</section>
+
+<style>
+#st{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-items:end;margin-top:28px}
+#st article{background:var(--panel);padding:18px;border-top:10px solid var(--water)}
+#st article:nth-child(2){padding-bottom:42px}#st article:nth-child(3){padding-bottom:66px;border-color:var(--red)}#st article:nth-child(4){padding-bottom:90px;background:var(--red);color:var(--on);border-color:var(--red)}
+#st b{display:block;margin-top:12px}
+@media(max-width:900px){#st{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}#st article:nth-child(n){padding-bottom:18px}}
+@media(max-width:480px){#st{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section>
+<h2>Vier Stufen: Erkenne früh, wo du stehst</h2>
+<p class="l">Ziel ist, zwischen Stufe 1 und 2 zu pendeln. Stufe 3 ist nur kurz vertretbar, Stufe 4 nie.</p>
+<div id="st">
+<article><h3>1. Aktiviert</h3><ul><li>fokussiert, gute Stimmung</li><li>Schlaf ist gut</li><li>leichte Anspannung</li></ul><b>Was tun?</b>Weitermachen, das ist normal.</article>
+<article><h3>2. Überzogen</h3><ul><li>Einschlafen fällt schwer</li><li>schneller gereizt</li><li>mehr Koffein, weniger Freude</li></ul><b>Was tun?</b>Trainingspause oder ein freies Wochenende einbauen.</article>
+<article><h3>3. Erschöpft</h3><ul><li>müde trotz Schlaf</li><li>häufig leicht krank</li><li>alles fühlt sich schwer an</li><li>abends wach statt müde</li></ul><b>Was tun?</b>Sofort 5 bis 7 Tage weniger Training, dazu ein paar Tage bis eine Woche frei.</article>
+<article><h3>4. Kollaps</h3><ul><li>arbeitsunfähig</li><li>völlige Erschöpfung</li><li>Depression oder Angststörung möglich</li></ul><b>Was tun?</b>Ärztliche Hilfe holen. Der Rückweg dauert mindestens Monate.</article>
+</div>
+<p style="margin-top:18px"><small>Das ist das persönliche Modell des Video-Autors, keine Diagnose. Hält Erschöpfung an oder wirst du ständig krank, lass es ärztlich abklären, auch vor Stufe 4.</small></p>
+</section>
+
+<style>
+#wv{width:100%;height:auto;display:block;margin:20px auto}
+#wv text{font:700 17px "Familjen Grotesk",system-ui,sans-serif}
+@media(max-width:560px){#wv text{font-size:27px}}
+</style>
+<section class="w">
+<h2>In Wellen kommst du weiter als mit Dauergas</h2>
+<p class="l">Profisportler haben Saison und Saisonpause. Übertrage das auf dein Leben: belasten, erholen, wiederholen. So wächst mit der Zeit auch, wie viel du verträgst.</p>
+<svg id="wv" viewBox="0 0 700 270" role="img" aria-label="Wellen aus Belastung und Erholung führen nach oben, Dauergas führt nach unten">
+<path d="M20 250H680" stroke="var(--ink)" stroke-width="2"/>
+<path d="M20 165C60 110 90 100 115 125S160 170 190 140S250 80 280 100S325 145 355 115S415 55 445 75S490 120 520 90S590 25 665 35" fill="none" stroke="var(--water)" stroke-width="9" stroke-linecap="round"/>
+<path d="M20 165C130 130 250 150 360 190S560 232 665 238" fill="none" stroke="var(--red)" stroke-width="9" stroke-linecap="round"/>
+<text x="290" y="50" fill="var(--water)" text-anchor="middle">Belasten und erholen</text><text x="560" y="205" fill="var(--red)" text-anchor="middle">Dauergas</text><text x="20" y="20" fill="var(--ink)">Belastbarkeit</text><text x="20" y="242" fill="var(--ink)">Zeit</text>
+</svg>
+<p><small>Schematische Darstellung, keine Messwerte.</small></p>
+<div class="s">
+<div><h3>Jeden Tag</h3><ul><li>Arbeit mit festem Ritual beenden: Aufgaben und Nachrichten prüfen, morgen grob planen, Schluss</li><li>Abends herunterfahren, etwa mit Atemübungen</li><li>Handy 30 Minuten vor dem Schlafen weg</li></ul></div>
+<div><h3>Jede Woche</h3><ul><li>5 bis 6 Tage Einsatz</li><li>1 bis 2 Tage deutlich weniger oder ganz frei</li></ul></div>
+<div><h3>Jedes Quartal</h3><ul><li>2 bis 4 Monate intensiv</li><li>Danach etwa eine Woche weniger Arbeit und Training</li><li>Auch die Disziplin darf Pause machen</li></ul></div>
+</div>
+<p class="l" style="margin-top:22px"><b>Faustregel:</b> Je weniger du dich im Alltag erholst, desto grösser muss die Pause danach sein.</p>
+</section>
+
+<style>
+.z{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:26px auto}.z strong{display:block;font-size:clamp(26px,4.4vw,46px);line-height:1.1;margin-bottom:6px}
+.n{background:var(--water);color:var(--on)}
+@media(max-width:560px){.z{grid-template-columns:minmax(0,1fr);gap:16px}}
+</style>
+<section class="n">
+<h2>Schlaf ist der grösste Abfluss</h2>
+<p class="l">Wenn du nur einen Punkt änderst, dann diesen. Für den Autor war Schlaf der entscheidende Hebel aus der eigenen Krise.</p>
+<div class="z">
+<div><strong>18 bis 20 °C</strong>Kühl schlafen, damit die Körpertemperatur sinken kann.</div>
+<div><strong>Ganz dunkel</strong>Vorhänge oder Schlafmaske, kleine Lämpchen abdecken.</div>
+<div><strong>Leise</strong>Ohrstöpsel, Benachrichtigungen aus.</div>
+</div>
+<p class="l">Neben der Schlafumgebung nennt er vier weitere Stellschrauben: Tagesrhythmus, Stressabbau am Abend, Zeitpunkt und Art des Essens sowie Zeitpunkt und Menge des Trainings.</p>
+</section>
+
+<section>
+<h2>Was du mit Vorsicht nehmen solltest</h2>
+<div class="s">
+<div><h3>«Adrenal Fatigue»</h3><p>Ermüdete Nebennieren sind keine anerkannte Diagnose. Das sagt er selbst, behauptet aber, man sehe es klar im Blutbild. Darauf würde ich mich nicht verlassen.</p></div>
+<div><h3>Zahlen ohne Quelle</h3><p>Er nennt etwa 37 % mehr Cortisol nach einer Woche schlechtem Schlaf. Eine Quelle nennt er nicht, und ich habe die Zahl nicht geprüft.</p></div>
+<div><h3>Eigeninteresse</h3><p>Er verkauft Coaching und bewirbt Supplements. Vieles stützt sich auf eigene Erfahrung und die seiner Kunden.</p></div>
+</div>
+</section>
+
+<style>#t{columns:2;column-gap:40px;padding:0;list-style:none}#t li{break-inside:avoid;padding:8px 0}@media(max-width:560px){#t{columns:1}}</style>
+<footer class="w">
+<h2>Im Video nachschauen</h2>
+<ul id="t"></ul>
+<p style="margin-top:20px"><small>Grundlage: Transkript von <a href="https://www.youtube.com/watch?v=5Gfqgo6SKwY">«Wie man 2026 erfolgreich mit Stress umgeht»</a>, Ramon Limacher, 24. August 2026, 68 Minuten. Die Grafiken im Video wurden nicht ausgewertet.</small></p>
+</footer>
+<script>
+{
+const $=i=>document.getElementById(i);
+const I=[['arbeit','Arbeit, Deadlines',22],['konflikt','Konflikte',16],['social','Social Media',10],['mangel','Schlafmangel',24],['umbruch','Grosse Umbrüche',18],['koffein','Koffein',8],['training','Hartes Training',14],['disziplin','Dauerdisziplin',10]];
+const O=[['schlaf','Guter Schlaf',36],['ritual','Feierabend-Ritual',10],['natur','Natur',8],['atem','Atmen, Meditation',8],['lesen','Lesen, Journaling',6],['sauna','Sauna, Dehnen',6]];
+const T=[['10:43','Was Cortisol im Körper macht',643],['15:09','Die Dosis macht das Gift',909],['17:06','Das Eimer-Modell',1026],['25:27','Folgen von Dauerstress',1527],['32:40','Die vier Stufen',1960],['46:03','Saison und Saisonpause',2763],['51:12','Täglich, wöchentlich, pro Quartal',3072],['57:31','Schlaf als Hebel',3451],['1:02:04','Schlafzimmer einrichten',3724]];
+$('t').innerHTML=T.map(([a,b,s])=>`<li><a href="https://www.youtube.com/watch?v=5Gfqgo6SKwY&t=${s}s"><b>${a}</b> ${b}</a></li>`).join('');
+let on=['arbeit','konflikt','social','koffein','training','natur'];
+const btn=([k,n])=>`<button type="button" id="x-${k}">${n}</button>`;
+$('i').innerHTML=I.map(btn).join('');$('o').innerHTML=O.map(btn).join('');
+const draw=()=>{
+ const sum=a=>a.reduce((s,[k,,w])=>s+(on.includes(k)?w:0),0);
+ const l=Math.max(6,15+sum(I)-sum(O));
+ for(const [k] of [...I,...O])$('x-'+k).setAttribute('aria-pressed',on.includes(k));
+ $('wa').style.transform=`translateY(${(100-Math.min(100,l))*2.55}px)`;
+ $('sp').setAttribute('opacity',l>100?1:0);
+ $('v').textContent=l>100?'Der Eimer läuft über. Nimm etwas weg oder sorge für mehr Abfluss, am besten mit gutem Schlaf.':l>70?'Fast voll. Eine schlechte Nacht kann schon reichen, damit er überläuft.':l>35?'Gut gefordert. Hier wächst du, solange der Abfluss offen bleibt.':'Viel Luft. Du hast Reserven für eine intensive Phase.';
+};
+for(const [k] of [...I,...O])$('x-'+k).addEventListener('click',()=>{
+ if(on.includes(k))on=on.filter(x=>x!==k);
+ else{on=on.filter(x=>!(k==='schlaf'&&x==='mangel')&&!(k==='mangel'&&x==='schlaf'));on.push(k)}
+ draw()});
+const h=window.claude?.hot;
+h?.snapshot?.(()=>({on}));
+const start=d=>{if(Array.isArray(d?.on))on=d.on;draw()};
+draw();
+h?.ready?h.ready(start):start(h?.data);
+}
+</script><script src="zurueck.js"></script></body></html>

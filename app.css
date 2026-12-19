@@ -1,0 +1,66 @@
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#f4f6fd,#0b1330);
+  --card:light-dark(#ffffff,#141d42);
+  --ink:light-dark(#121a33,#eef1ff);
+  --muted:light-dark(#5a6383,#a6aed4);
+  --lapis:light-dark(#1f3fbf,#6f8cff);
+  --tq:light-dark(#0f8f8a,#3fd1c8);
+  --line:light-dark(rgba(18,26,51,.08),rgba(255,255,255,.08));
+  --ease-out:cubic-bezier(.23,1,.32,1);
+  --ease-drawer:cubic-bezier(.32,.72,0,1);
+  --top:env(safe-area-inset-top,0px);
+  --bottom:env(safe-area-inset-bottom,0px);
+}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:17px/1.45 Figtree,-apple-system,system-ui,sans-serif;min-height:100dvh;overflow-x:clip;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit}
+[hidden]{display:none!important}
+
+/* Leiste oben: durchscheinend, Inhalt scrollt darunter */
+.bar{position:fixed;inset:0 0 auto 0;z-index:10;height:calc(48px + var(--top));padding:var(--top) 8px 0;display:flex;align-items:center;
+  background:color-mix(in srgb,var(--bg) 72%,transparent);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%)}
+.bar::after{content:"";position:absolute;inset:auto 0 0 0;height:1px;background:var(--line);opacity:var(--edge,0);transition:opacity .2s ease}
+.bar-titel{position:absolute;left:50%;transform:translateX(-50%);font-weight:700;font-size:17px;max-width:60vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:var(--edge,0);transition:opacity .2s ease}
+.zurueck{display:flex;align-items:center;gap:4px;min-height:44px;padding:0 10px;border:0;background:none;color:var(--lapis);font-size:17px;cursor:pointer;border-radius:12px}
+.zurueck span:first-child{font-size:30px;line-height:1;margin-top:-3px}
+.zurueck:active{opacity:.5}
+
+main{padding:calc(56px + var(--top)) 20px calc(32px + var(--bottom));max-width:680px;margin:0 auto}
+.screen{animation:rein .35s var(--ease-drawer) both}
+.screen.zur{animation-name:reinZur}
+@keyframes rein{from{opacity:0;transform:translateX(24px)}}
+@keyframes reinZur{from{opacity:0;transform:translateX(-24px)}}
+@media (prefers-reduced-motion:reduce){.screen,.screen.zur{animation:blend .2s ease both}@keyframes blend{from{opacity:0}}}
+
+h1{font-family:"Reem Kufi",Figtree,sans-serif;font-size:34px;line-height:1.08;letter-spacing:-.01em;margin:8px 0 6px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 24px}
+h2{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:28px 4px 10px}
+.ar{font-family:"Noto Naskh Arabic",serif;direction:rtl;unicode-bidi:isolate}
+
+/* Karten */
+.karte{display:block;width:100%;text-align:left;border:0;background:var(--card);border-radius:22px;padding:18px;margin:0 0 12px;cursor:pointer;
+  box-shadow:0 1px 2px rgba(10,20,60,.06),0 8px 24px rgba(10,20,60,.06);transition:transform .16s var(--ease-out);text-decoration:none;color:inherit}
+.karte:active{transform:scale(.97)}
+.karte[aria-disabled=true]{cursor:default;opacity:.6}
+.karte[aria-disabled=true]:active{transform:none}
+
+.bereich{position:relative;overflow:hidden;min-height:168px;padding:22px;color:#fff;background:var(--farbe)}
+.bereich .ar{position:absolute;right:18px;top:12px;font-size:44px;font-weight:700;opacity:.22;line-height:1.4}
+.bereich h3{font-family:"Reem Kufi",Figtree,sans-serif;font-size:30px;margin:46px 0 2px}
+.bereich p{margin:0;opacity:.85}
+.bereich .muster{position:absolute;right:-30px;bottom:-30px;width:150px;opacity:.16}
+.bereich .zahl{position:absolute;left:22px;top:20px;font-size:14px;font-weight:600;background:rgba(255,255,255,.2);padding:3px 10px;border-radius:99px}
+
+.zeile{display:flex;gap:14px;align-items:center}
+.nr{flex:none;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-weight:700;background:color-mix(in srgb,var(--farbe) 14%,transparent);color:var(--farbe)}
+.zeile h3{font-size:17px;margin:0 0 2px;line-height:1.25}
+.zeile p{margin:0;color:var(--muted);font-size:15px}
+.zeile .pfeil{margin-left:auto;color:var(--muted);font-size:22px;flex:none}
+.erledigt .nr{background:var(--farbe);color:#fff}
+.bald{font-size:13px;font-weight:600;color:var(--muted);margin-left:auto;flex:none}
+
+.fortschritt{height:6px;border-radius:99px;background:var(--line);overflow:hidden;margin:12px 0 0}
+.fortschritt i{display:block;height:100%;width:var(--p);background:var(--farbe);border-radius:inherit;transition:width .4s var(--ease-out)}
+.fuss{color:var(--muted);font-size:13px;text-align:center;margin-top:36px}
