@@ -7,6 +7,20 @@
   const barTitel = document.getElementById('bar-titel');
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const gelesen = () => { try { return JSON.parse(localStorage.getItem('ilm-gelesen') || '[]'); } catch { return []; } };
+  const lesezeichen = () => { try { return JSON.parse(localStorage.getItem('ilm-lesezeichen') || '{}'); } catch { return {}; } };
+  const merkIcon = `<svg class="merk-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg>`;
+  function finde(datei) {
+    for (const b of D.bereiche) for (const s of b.serien) { const i = s.teile.findIndex(t => t.datei === datei); if (i >= 0) return { b, s, t: s.teile[i], i }; }
+  }
+  function weiterKarten() {
+    const l = lesezeichen();
+    const eintraege = Object.entries(l).map(([datei, p]) => ({ datei, p, ort: finde(datei) })).filter(e => e.ort).sort((a, b) => b.p.zeit - a.p.zeit).slice(0, 3);
+    if (!eintraege.length) return '';
+    return `<h2>Weiterlesen</h2>` + eintraege.map(({ datei, p, ort }) => `<div class="karte weiter" style="--farbe:${ort.b.farbe}">
+      <a class="zeile" href="${esc(datei)}#weiterlesen" data-zurueck="#/${ort.b.id}/${ort.s.id}"><span class="nr">${merkIcon}</span>
+        <div><h3>${esc(ort.t.titel)}</h3><p>${esc(ort.s.titel)} · Teil ${ort.i + 1}${p.abschnitt ? ' · ' + esc(p.abschnitt) : ''}</p></div></a>
+      <button class="weg" type="button" data-weg="${esc(datei)}" aria-label="Lesezeichen entfernen">✕</button></div>`).join('');
+  }
   const muster = `<svg class="muster" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="4"><rect x="20" y="20" width="60" height="60"/><rect x="20" y="20" width="60" height="60" transform="rotate(45 50 50)"/><circle cx="50" cy="50" r="14"/></g></svg>`;
   let tiefe = 0;
 
@@ -28,7 +42,13 @@
           <span class="zahl">${n} ${n === 1 ? 'Lernseite' : 'Lernseiten'}</span>
           <span class="ar" aria-hidden="true">${esc(b.arabisch)}</span>${muster}
           <h3>${esc(b.titel)}</h3><p>${esc(b.untertitel)}</p></a>`;
-      }).join('') + `<p class="fuss">Neue Lernseiten erscheinen hier automatisch.</p>`, 'Ilm');
+      }).join('') + weiterKarten() + `<p class="fuss">Neue Lernseiten erscheinen hier automatisch.</p>`, 'Ilm');
+    app.querySelectorAll('[data-zurueck]').forEach(a => a.addEventListener('click', () => { try { sessionStorage.setItem('ilm-zurueck', a.dataset.zurueck); } catch {} }));
+    app.querySelectorAll('[data-weg]').forEach(k => k.addEventListener('click', () => {
+      const l = lesezeichen(); delete l[k.dataset.weg];
+      try { localStorage.setItem('ilm-lesezeichen', JSON.stringify(l)); } catch {}
+      start();
+    }));
   }
 
   function bereich(b) {
@@ -46,10 +66,10 @@
   }
 
   function serie(b, s) {
-    const g = gelesen();
+    const g = gelesen(); const lz = lesezeichen();
     zeige(`<h1>${esc(s.titel)}</h1><p class="lead">Serie ${s.nummer} · ${s.teile.length} Teile</p>` +
       s.teile.map((t, i) => `<a class="karte${g.includes(t.datei) ? ' erledigt' : ''}" style="--farbe:${b.farbe}" href="${esc(t.datei)}" data-datei="${esc(t.datei)}">
-        <div class="zeile"><span class="nr">${g.includes(t.datei) ? '✓' : i + 1}</span><div><h3>${esc(t.titel)}</h3><p>${esc(t.kurz)}</p></div><span class="pfeil" aria-hidden="true">›</span></div></a>`).join(''),
+        <div class="zeile"><span class="nr">${g.includes(t.datei) ? '✓' : i + 1}</span><div><h3>${esc(t.titel)}</h3><p>${esc(t.kurz)}</p>${lz[t.datei] ? `<p class="merk">${merkIcon} Lesezeichen${lz[t.datei].abschnitt ? ': ' + esc(lz[t.datei].abschnitt) : ''}</p>` : ''}</div><span class="pfeil" aria-hidden="true">›</span></div></a>`).join(''),
       s.titel, { text: b.titel, ziel: '#/' + b.id });
     app.querySelectorAll('[data-datei]').forEach(a => a.addEventListener('click', () => {
       const l = gelesen(); if (!l.includes(a.dataset.datei)) l.push(a.dataset.datei);
