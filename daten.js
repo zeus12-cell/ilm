@@ -23,8 +23,15 @@ window.ILM = {
           id: "sira",
           nummer: 2,
           titel: "Sira des Propheten",
-          beschreibung: "Das Leben des Propheten ﷺ. Startet nach Serie 1.",
-          teile: []
+          beschreibung: "Das Leben des Propheten ﷺ von der Geburt bis zu seinem Tod, in 29 Teilen nach der Vortragsreihe von Amen Dali.",
+          teile: [
+            { titel: "Warum wir die Sira lernen, und wie sie beginnt", kurz: "Warum das Prophetenleben zählt, seine Abstammung, seine Namen und das Jahr des Elefanten.", datei: "lernseiten/deen-sira-01.html", video: "https://www.youtube.com/watch?v=NQ49Jzbcrmg" },
+            { titel: "Kindheit: Halima, die Öffnung der Brust und der Mönch Bahira", kurz: "Waise mit sechs, die Amme Halima, die Brustöffnung und die Reise nach Syrien mit zwölf.", datei: "lernseiten/deen-sira-02.html", video: "https://www.youtube.com/watch?v=cO7hCA9PKeY" },
+            { titel: "Die Zeit vor dem Prophetentum: Khadija, die Kaaba und vierzig Jahre Vertrauen", kurz: "Heirat mit Khadija, der Bund der Tugendhaften, der Schwarze Stein und warum er erst mit 40 Prophet wurde.", datei: "lernseiten/deen-sira-03.html", video: "https://www.youtube.com/watch?v=mG8-4Hz83sU" },
+            { titel: "Der Beginn der Offenbarung: «Lies!» und die ersten Muslime", kurz: "Die Höhle Hira, Khadija und Waraqa, der geheime Ruf, der Berg Safa und die Frage nach dem Leid.", datei: "lernseiten/deen-sira-04.html", video: "https://www.youtube.com/watch?v=4oJ63X4z3q8" },
+            { titel: "Wunder, Widerstand und die Auswanderung nach Abessinien", kurz: "Die Spaltung des Mondes, Utbas Angebot, die Flucht zum Negus und Dschafars Rede.", datei: "lernseiten/deen-sira-05.html", video: "https://www.youtube.com/watch?v=23n8Vf5q6J4" },
+            { titel: "Hamza und Umar, der Boykott und das Jahr der Trauer", kurz: "Zwei starke Männer werden Muslime, drei Jahre Hunger im Tal, dann sterben Abu Talib und Khadija.", datei: "lernseiten/deen-sira-06.html", video: "https://www.youtube.com/watch?v=QOPjrrGEKeo" }
+          ]
         }
       ]
     },
