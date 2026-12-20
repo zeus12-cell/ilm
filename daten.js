@@ -30,7 +30,10 @@ window.ILM = {
             { titel: "Die Zeit vor dem Prophetentum: Khadija, die Kaaba und vierzig Jahre Vertrauen", kurz: "Heirat mit Khadija, der Bund der Tugendhaften, der Schwarze Stein und warum er erst mit 40 Prophet wurde.", datei: "lernseiten/deen-sira-03.html", video: "https://www.youtube.com/watch?v=mG8-4Hz83sU" },
             { titel: "Der Beginn der Offenbarung: «Lies!» und die ersten Muslime", kurz: "Die Höhle Hira, Khadija und Waraqa, der geheime Ruf, der Berg Safa und die Frage nach dem Leid.", datei: "lernseiten/deen-sira-04.html", video: "https://www.youtube.com/watch?v=4oJ63X4z3q8" },
             { titel: "Wunder, Widerstand und die Auswanderung nach Abessinien", kurz: "Die Spaltung des Mondes, Utbas Angebot, die Flucht zum Negus und Dschafars Rede.", datei: "lernseiten/deen-sira-05.html", video: "https://www.youtube.com/watch?v=23n8Vf5q6J4" },
-            { titel: "Hamza und Umar, der Boykott und das Jahr der Trauer", kurz: "Zwei starke Männer werden Muslime, drei Jahre Hunger im Tal, dann sterben Abu Talib und Khadija.", datei: "lernseiten/deen-sira-06.html", video: "https://www.youtube.com/watch?v=QOPjrrGEKeo" }
+            { titel: "Hamza und Umar, der Boykott und das Jahr der Trauer", kurz: "Zwei starke Männer werden Muslime, drei Jahre Hunger im Tal, dann sterben Abu Talib und Khadija.", datei: "lernseiten/deen-sira-06.html", video: "https://www.youtube.com/watch?v=QOPjrrGEKeo" },
+            { titel: "Die Ehe mit Aischa, Teil 1: Was die Quellen sagen", kurz: "Der Ehevertrag mit Aischa im zehnten Jahr, die Frage nach ihrem Alter und zwei Arten von Kritik.", datei: "lernseiten/deen-sira-07.html", video: "https://www.youtube.com/watch?v=r43slvWlMI0" },
+            { titel: "Die Ehe mit Aischa, Teil 2: Sauda, eine Gelehrte und eine glückliche Ehe", kurz: "Warum diese Ehe? Der Traum, der Vorschlag von Khaula, die Heirat mit Sauda und Aischa als grosse Gelehrte.", datei: "lernseiten/deen-sira-08.html", video: "https://www.youtube.com/watch?v=dZmf64wPB1A" },
+            { titel: "Taif, die Dschinn und die Himmelsreise", kurz: "Steine in Taif, der Engel der Berge, die Dschinn hören zu, die ersten Muslime aus Yathrib und die Nachtreise.", datei: "lernseiten/deen-sira-09.html", video: "https://www.youtube.com/watch?v=EhlJBND51tY" }
           ]
         }
       ]
