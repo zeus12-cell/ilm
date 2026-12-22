@@ -8,13 +8,20 @@
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const gelesen = () => { try { return JSON.parse(localStorage.getItem('ilm-gelesen') || '[]'); } catch { return []; } };
   const lesezeichen = () => { try { return JSON.parse(localStorage.getItem('ilm-lesezeichen') || '{}'); } catch { return {}; } };
+  // Bereiche mit Eintrittscode: SHA-256 des Codes (der Code selbst steht nirgends im Code).
+  const SPERRE = { dunya: '0de85a4ff2246df816f4d5b07974c9ae1d0dcd16cf50b1e450a70097511099cf' };
+  const offen = id => { if (!SPERRE[id]) return true; try { return localStorage.getItem('ilm-offen-' + id) === SPERRE[id]; } catch { return false; } };
+  async function sha256(text) {
+    const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
+    return [...new Uint8Array(buf)].map(x => x.toString(16).padStart(2, '0')).join('');
+  }
   const merkIcon = `<svg class="merk-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg>`;
   function finde(datei) {
     for (const b of D.bereiche) for (const s of b.serien) { const i = s.teile.findIndex(t => t.datei === datei); if (i >= 0) return { b, s, t: s.teile[i], i }; }
   }
   function weiterKarten() {
     const l = lesezeichen();
-    const eintraege = Object.entries(l).map(([datei, p]) => ({ datei, p, ort: finde(datei) })).filter(e => e.ort).sort((a, b) => b.p.zeit - a.p.zeit).slice(0, 3);
+    const eintraege = Object.entries(l).map(([datei, p]) => ({ datei, p, ort: finde(datei) })).filter(e => e.ort && offen(e.ort.b.id)).sort((a, b) => b.p.zeit - a.p.zeit).slice(0, 3);
     if (!eintraege.length) return '';
     return `<h2>Weiterlesen</h2>` + eintraege.map(({ datei, p, ort }) => `<div class="karte weiter" style="--farbe:${ort.b.farbe}">
       <a class="zeile" href="${esc(datei)}#weiterlesen" data-zurueck="#/${ort.b.id}/${ort.s.id}"><span class="nr">${merkIcon}</span>
@@ -65,6 +72,34 @@
       }).join(''), b.titel, { text: 'Ilm', ziel: '#/' });
   }
 
+  function codeSeite(b) {
+    zeige(`<div class="code" style="--farbe:${b.farbe}">
+      <span class="schloss" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none"/></svg></span>
+      <h1>${esc(b.titel)}</h1><p class="lead">Gib den Eintrittscode ein.</p>
+      <form id="code-form" autocomplete="off">
+        <input id="code-feld" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="12" aria-label="Eintrittscode" autocomplete="off" enterkeyhint="go">
+        <button type="submit">Öffnen</button>
+      </form>
+      <p class="code-fehler" id="code-fehler" aria-live="assertive"></p></div>`, b.titel, { text: 'Ilm', ziel: '#/' });
+    const feld = document.getElementById('code-feld');
+    const fehler = document.getElementById('code-fehler');
+    const form = document.getElementById('code-form');
+    setTimeout(() => feld.focus(), 50);
+    form.addEventListener('submit', async e => {
+      e.preventDefault();
+      if (await sha256(feld.value.trim()) === SPERRE[b.id]) {
+        try { localStorage.setItem('ilm-offen-' + b.id, SPERRE[b.id]); } catch {}
+        bereich(b);
+      } else {
+        fehler.textContent = 'Falscher Code. Versuch es nochmal.';
+        feld.value = '';
+        form.classList.remove('wackeln'); void form.offsetWidth; form.classList.add('wackeln');
+        if (navigator.vibrate) navigator.vibrate(40);
+        feld.focus();
+      }
+    });
+  }
+
   function serie(b, s) {
     const g = gelesen(); const lz = lesezeichen();
     zeige(`<h1>${esc(s.titel)}</h1><p class="lead">Serie ${s.nummer} · ${s.teile.length} Teile</p>` +
@@ -81,7 +116,7 @@
     const [, bId, sId] = location.hash.replace(/^#/, '').split('/');
     const b = D.bereiche.find(x => x.id === bId);
     const s = b && b.serien.find(x => x.id === sId && x.teile.length);
-    if (s) serie(b, s); else if (b) bereich(b); else start();
+    if (b && !offen(b.id)) codeSeite(b); else if (s) serie(b, s); else if (b) bereich(b); else start();
   }
 
   function kante() { bar.style.setProperty('--edge', window.scrollY > 24 ? 1 : 0); }

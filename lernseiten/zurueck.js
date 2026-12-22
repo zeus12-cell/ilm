@@ -2,6 +2,12 @@
 (() => {
   const SCHLUESSEL = 'ilm-lesezeichen';
   const datei = 'lernseiten/' + decodeURIComponent(location.pathname.split('/').pop() || '');
+  // Dunya-Lernseiten nur mit Eintrittscode (siehe SPERRE in app.js).
+  const SPERRE = { dunya: '0de85a4ff2246df816f4d5b07974c9ae1d0dcd16cf50b1e450a70097511099cf' };
+  for (const id in SPERRE) {
+    let ok = false; try { ok = localStorage.getItem('ilm-offen-' + id) === SPERRE[id]; } catch {}
+    if (datei.startsWith('lernseiten/' + id + '-') && !ok) { document.documentElement.style.visibility = 'hidden'; location.replace('../index.html#/' + id); return; }
+  }
   const alle = () => { try { return JSON.parse(localStorage.getItem(SCHLUESSEL) || '{}'); } catch { return {}; } };
   const speichere = l => { try { localStorage.setItem(SCHLUESSEL, JSON.stringify(l)); return true; } catch { return false; } };
 
