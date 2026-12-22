@@ -73,6 +73,23 @@ window.ILM = {
           teile: [
             { titel: "Stress richtig steuern", kurz: "Stress ist nicht das Problem, fehlende Erholung schon.", datei: "lernseiten/dunya-stress.html", video: "https://www.youtube.com/watch?v=5Gfqgo6SKwY" }
           ]
+        },
+        {
+          id: "matura",
+          nummer: 2,
+          titel: "Matura",
+          beschreibung: "Vorbereitung auf die Maturaprüfungen.",
+          gruppen: [
+            {
+              id: "buecher",
+              nummer: 1,
+              titel: "Bücher",
+              beschreibung: "Handlung, Figuren und Analyse für die mündliche Prüfung.",
+              teile: [
+                { titel: "Des Teufels General", kurz: "Carl Zuckmayer: General Harras zwischen Flugleidenschaft, Mitschuld und Gewissen.", datei: "lernseiten/dunya-matura-des-teufels-general.html" }
+              ]
+            }
+          ]
         }
       ]
     }

@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="apple-mobile-web-app-capable" content="yes">
+<title>Des Teufels General</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@600;700&family=Figtree:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1330);--ink:light-dark(#121a33,#eef1ff);--soft:light-dark(#e6f4f3,#122a45);--lapis:light-dark(#0b6e6a,#3fd1c8);--tq:light-dark(#1f3fbf,#8aa0ff);--acc:light-dark(#c2410c,#ff8a4c);--on:light-dark(#fff,#0b1330);--line:light-dark(#bfdedb,#2a4a6a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px}
+section,header,footer{padding:clamp(30px,5vw,64px) max(5vw,16px)}
+section>*,header>*,footer>*{max-width:1180px;margin-inline:auto}
+h1,h2{font-family:"Reem Kufi",Figtree,sans-serif;font-weight:700;line-height:1.05;margin-top:0;text-wrap:balance}
+h1{font-size:clamp(34px,5.5vw,52px);margin-bottom:14px}h2{font-size:clamp(28px,4vw,40px);margin-bottom:12px}
+h3{font-size:19px;line-height:1.25;margin:0 0 6px}p{margin:0 0 12px}p.l{max-width:68ch;font-size:17px}
+a{color:inherit;text-underline-offset:3px}a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+small{font-size:14px}ul,ol{margin:0;padding-left:1.1em}li{margin-bottom:4px}
+.ar{font-family:"Noto Naskh Arabic",serif;font-size:1.15em;direction:rtl;unicode-bidi:isolate}
+.soft{background:var(--soft)}.lap{background:var(--lapis);color:var(--on)}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:24px}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:24px}
+@media(max-width:760px){.g3,.g2{grid-template-columns:minmax(0,1fr);gap:18px}}
+.ts{font-size:14px;font-weight:600;color:var(--lapis);text-decoration:none;border-bottom:1px solid currentColor;white-space:nowrap}
+.lap .ts{color:inherit}
+blockquote{margin:18px 0;padding:4px 0 4px 18px;border-left:5px solid var(--tq);font-size:18px;max-width:66ch}
+blockquote cite{display:block;font-size:14px;font-style:normal;margin-top:4px;opacity:.8}
+nav{position:relative;z-index:5;background:var(--ink);color:var(--bg)}
+nav .scroll{display:flex;gap:4px;overflow-x:auto;max-width:1180px;margin:0 auto;padding:6px max(5vw,16px);scrollbar-width:thin}
+nav a{flex:none;color:inherit;text-decoration:none;font-weight:600;font-size:15px;padding:10px 12px;border-radius:6px}nav a:hover{background:color-mix(in srgb,var(--bg) 18%,transparent)}
+@media(min-width:900px){nav{position:sticky;top:0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+sup.fn{font-size:.8em;line-height:0;margin-left:1px;font-weight:700;color:var(--acc)}.lap sup.fn{color:inherit}
+small.fu{display:flex;flex-wrap:wrap;gap:2px 16px;margin:4px 0 10px;font-size:13px;line-height:1.35;opacity:.8;font-weight:400;text-align:start}
+.crumb{font-weight:600;font-size:14px;letter-spacing:.04em;text-transform:uppercase;color:var(--tq);margin-bottom:10px}
+.tabs button,.qz button,#fa button,#ij button{font:600 16px/1.2 Figtree,system-ui,sans-serif;min-height:44px;padding:8px 16px;border:2px solid var(--ink);border-radius:22px;background:none;color:var(--ink);cursor:pointer}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.tabs button[aria-pressed=true]{background:var(--lapis);border-color:var(--lapis);color:var(--on)}
+
+header .g{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:20px 44px;align-items:center;margin-top:18px}
+#d{width:100%;max-height:420px;display:block}#d .c{cursor:pointer}#d text{font:700 16px Figtree,system-ui,sans-serif;pointer-events:none}#d .sel circle{stroke-width:7;stroke:var(--acc)}
+#p h3{font-size:24px;font-family:"Reem Kufi",Figtree,sans-serif}#p{min-height:15em}
+@media(max-width:700px){header .g{grid-template-columns:minmax(0,1fr)}#d{max-height:300px}#p{min-height:0}}
+.leiste{width:100%;max-width:900px;display:block;margin:18px auto 0}.leiste text{font:600 13px Figtree,sans-serif;fill:var(--ink)}.leiste .lm{font-weight:700;font-size:15px;fill:var(--acc)}.leiste .lj{opacity:.7}
+.karte{width:100%;max-width:520px;display:block}.karte text{font:600 13px Figtree,sans-serif;fill:var(--ink);opacity:.75}.karte text.an{font-weight:700;font-size:15px;opacity:1}.karte .meer{font-size:12px;font-style:italic;opacity:.6;fill:var(--tq)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;margin-top:22px;background:var(--line)}.three>div{background:var(--bg);padding:22px}.three b.n{display:block;font:700 44px/1 "Reem Kufi",sans-serif;color:var(--tq);margin-bottom:8px}
+@media(max-width:700px){.three{grid-template-columns:minmax(0,1fr)}}
+.zl{list-style:none;padding:0;margin:22px 0 0;max-width:860px;border-left:4px solid var(--line)}.zl li{position:relative;padding:0 0 18px 26px;margin:0}.zl li::before{content:"";position:absolute;left:-12px;top:4px;width:20px;height:20px;border-radius:50%;background:var(--bg);border:4px solid var(--tq)}.zl b.j{display:block;font:700 15px Figtree,sans-serif;color:var(--tq);letter-spacing:.03em}
+.lap .zl{border-color:color-mix(in srgb,var(--on) 40%,transparent)}.lap .zl li::before{background:var(--lapis);border-color:var(--on)}.lap .zl b.j{color:var(--on)}
+.pers{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin-top:22px}.pers>div{border:2px solid var(--line);border-radius:12px;padding:16px}.pers b{display:block;font:700 18px "Reem Kufi",sans-serif;color:var(--lapis)}.pers i{display:block;font-style:normal;font-size:14px;opacity:.75;margin-bottom:6px}
+.lap .pers>div{border-color:color-mix(in srgb,var(--on) 40%,transparent)}.lap .pers b{color:var(--on)}
+.kb{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center;margin-top:20px}@media(max-width:760px){.kb{grid-template-columns:minmax(0,1fr)}}
+.box{border:3px solid var(--lapis);border-radius:12px;padding:18px;margin-top:18px;max-width:860px}.lap .box{border-color:var(--on)}
+.vs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-top:22px;max-width:900px;border-radius:12px;overflow:hidden}.vs>div{padding:20px}.vs>div:first-child{border:3px solid var(--acc);border-right:0;border-radius:12px 0 0 12px}.vs>div:last-child{background:var(--lapis);color:var(--on)}.vs h3{font-family:"Reem Kufi",sans-serif;font-size:21px}
+@media(max-width:620px){.vs{grid-template-columns:minmax(0,1fr)}.vs>div:first-child{border-right:3px solid var(--acc);border-bottom:0;border-radius:12px 12px 0 0}}
+.bar{margin-top:22px;max-width:860px}.bar div{display:grid;grid-template-columns:150px minmax(0,1fr) 60px;gap:10px;align-items:center;margin-bottom:8px}.bar i{display:block;height:22px;border-radius:5px;background:var(--tq)}.bar i.a{background:var(--acc)}.bar span{font-weight:600;font-size:15px}
+.le{counter-reset:le;list-style:none;padding:0;display:grid;gap:14px;margin-top:22px;max-width:900px}.le li{counter-increment:le;display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;margin:0}.le li::before{content:counter(le);font:700 30px/1 "Reem Kufi",sans-serif;color:var(--tq)}
+#gl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-top:16px}#gl div{border-bottom:1px solid var(--line);padding:8px 0}#gl b{font-size:17px}#gl .ar{margin-left:8px;color:var(--tq)}
+#gs{font:16px Figtree,sans-serif;padding:10px 14px;min-height:44px;border:2px solid var(--ink);border-radius:22px;background:var(--bg);color:var(--ink);width:min(100%,360px);margin-top:6px}
+.qz{display:grid;gap:22px;margin-top:22px;max-width:860px}.qz fieldset{border:0;padding:0;margin:0}.qz legend{font-weight:700;font-size:18px;margin-bottom:10px}.qz .o{display:flex;flex-wrap:wrap;gap:8px}
+.qz button{border-color:var(--on);color:var(--on);text-align:start}.qz button.ok{background:var(--tq);border-color:var(--tq);color:var(--on)}.qz button.bad{background:var(--acc);border-color:var(--acc);color:var(--on)}.qz .e{margin-top:8px;font-size:15px;min-height:1.5em}
+#sc{font:700 22px "Reem Kufi",sans-serif;margin-top:20px}.qz-r{font:600 16px Figtree,sans-serif;min-height:44px;padding:8px 16px;border:2px solid var(--on);border-radius:22px;background:none;color:var(--on);cursor:pointer;margin-top:10px}
+#t{columns:2;column-gap:40px;padding:0;list-style:none}#t li{break-inside:avoid;padding:7px 0;margin:0}@media(max-width:560px){#t{columns:1}}
+.weiter{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}.weiter a{font-weight:600;text-decoration:none;border:2px solid var(--ink);border-radius:22px;padding:10px 16px;min-height:44px}
+
+#d{max-height:none}
+.sb{margin:18px 0 0;max-width:900px}.sb>div{display:grid;grid-template-columns:180px minmax(0,1fr);gap:4px 18px;padding:11px 0;border-bottom:1px solid var(--line)}.sb dt{font-weight:700;color:var(--lapis)}.sb dd{margin:0}
+@media(max-width:560px){.sb>div{grid-template-columns:minmax(0,1fr)}}
+.tw{overflow-x:auto;margin-top:22px;max-width:900px}table{border-collapse:collapse;width:100%;font-size:15px}caption{text-align:left;font:700 19px "Reem Kufi",sans-serif;margin-bottom:8px}th,td{text-align:left;vertical-align:top;padding:9px 12px 9px 0;border-bottom:1px solid var(--line)}
+.kb svg{width:100%;max-width:560px;display:block}.k1{color:var(--lapis)}.k2{color:var(--acc)}
+.sk{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:12px}.sk>div{border-top:8px solid var(--acc);background:var(--soft);border-radius:8px;padding:12px}.sk>div:nth-child(2){border-color:color-mix(in srgb,var(--acc) 70%,var(--lapis))}.sk>div:nth-child(3){border-color:color-mix(in srgb,var(--acc) 45%,var(--lapis))}.sk>div:nth-child(4){border-color:color-mix(in srgb,var(--acc) 20%,var(--lapis))}.sk>div:nth-child(5){border-color:var(--lapis)}.sk b{display:block;font-size:15px;margin-bottom:6px;hyphens:auto}.sk span{display:block;font-size:14px}
+@media(max-width:760px){.sk{grid-template-columns:minmax(0,1fr)}.sk>div{border-top:0;border-left:8px solid var(--acc)}}
+.stufen{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;counter-reset:st}.stufen li{counter-increment:st;border:2px solid color-mix(in srgb,var(--on) 45%,transparent);border-radius:12px;padding:14px;margin:0;font-size:15px}.stufen li::before{content:counter(st);font:700 26px/1 "Reem Kufi",sans-serif;display:block;margin-bottom:6px}.stufen b{display:block;font-size:17px}.stufen.hell li{border-color:var(--line)}.stufen.hell li::before{color:var(--lapis)}
+@media(max-width:860px){.stufen{grid-template-columns:minmax(0,1fr)}.stufen li{display:grid;grid-template-columns:34px minmax(0,1fr);column-gap:8px}.stufen li::before{grid-row:1/3}}
+.lap blockquote{border-color:var(--on)}
+.szenen{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:20px}.szenen>div{background:var(--bg);border-radius:12px;padding:20px}.szenen p{margin:0 0 8px}@media(max-width:760px){.szenen{grid-template-columns:minmax(0,1fr)}}
+.fr{max-width:860px}.fr details{border-bottom:1px solid var(--line)}.fr summary{cursor:pointer;font-weight:700;font-size:17px;padding:14px 0;min-height:44px}.fr details p{padding:0 0 8px 18px}
+.spieler{position:fixed;z-index:9998;left:50%;transform:translateX(-50%);bottom:calc(70px + env(safe-area-inset-bottom,0px));width:min(520px,calc(100vw - 24px));display:flex;align-items:center;gap:4px;padding:6px;border-radius:30px;background:var(--ink);box-shadow:0 10px 30px rgba(0,0,0,.25)}.spieler audio{flex:1;height:44px}.spieler button{flex:none;width:44px;height:44px;border:0;background:none;color:var(--bg);font-size:18px;cursor:pointer}
+footer{padding-bottom:150px}
+.spieler[hidden]{display:none}
+.box,.tw,.fr,.qz{max-width:1180px}
+</style></head><body>
+<header>
+<div class="crumb">Dunya-Ilm · Matura · Bücher</div>
+<h1>Des Teufels General</h1>
+<p class="l">Drama von Carl Zuckmayer. Alles für die mündliche Matura: Handlung, Schlüsselszenen, Figuren, Deutung und Prüfungsfragen. Tippe auf einen Punkt der Spannungskurve.</p>
+<div class="g">
+<svg id="d" viewBox="0 0 440 330" role="group" aria-label="Spannungskurve mit acht Stationen">
+<g font-size="13" fill="var(--ink)" opacity=".7"><text x="80" y="322" text-anchor="middle" style="font-size:13px">1. Akt</text><text x="213" y="322" text-anchor="middle" style="font-size:13px">2. Akt</text><text x="352" y="322" text-anchor="middle" style="font-size:13px">3. Akt</text></g>
+<g stroke="var(--line)" stroke-width="2" stroke-dasharray="4 6"><path d="M147 20V300"/><path d="M272 20V300"/></g>
+<path d="M30 268 C60 250 70 235 82 228 S115 205 126 196 S160 170 176 160 S225 140 240 128 S290 105 302 92 S345 50 358 40 S390 90 408 214" fill="none" stroke="var(--lapis)" stroke-width="5" stroke-linecap="round"/>
+<g class="c" data-k="0" tabindex="0" role="button" aria-label="Station 1: Das Fest im Restaurant"><circle cx="30" cy="268" r="21" fill="var(--lapis)" stroke="var(--lapis)" stroke-width="4"/><text x="30" y="274" text-anchor="middle" fill="var(--on)">1</text></g><g class="c" data-k="1" tabindex="0" role="button" aria-label="Station 2: Harras und Mohrungen"><circle cx="82" cy="228" r="21" fill="var(--bg)" stroke="var(--lapis)" stroke-width="4"/><text x="82" y="234" text-anchor="middle" fill="var(--lapis)">2</text></g><g class="c" data-k="2" tabindex="0" role="button" aria-label="Station 3: Die Rede an Hartmann"><circle cx="126" cy="196" r="21" fill="var(--lapis)" stroke="var(--lapis)" stroke-width="4"/><text x="126" y="202" text-anchor="middle" fill="var(--on)">3</text></g><g class="c" data-k="3" tabindex="0" role="button" aria-label="Station 4: Das Ultimatum"><circle cx="176" cy="160" r="21" fill="var(--bg)" stroke="var(--lapis)" stroke-width="4"/><text x="176" y="166" text-anchor="middle" fill="var(--lapis)">4</text></g><g class="c" data-k="4" tabindex="0" role="button" aria-label="Station 5: Bergmann und Eilers sind tot"><circle cx="240" cy="128" r="21" fill="var(--lapis)" stroke="var(--lapis)" stroke-width="4"/><text x="240" y="134" text-anchor="middle" fill="var(--on)">5</text></g><g class="c" data-k="5" tabindex="0" role="button" aria-label="Station 6: Annes Anklage"><circle cx="302" cy="92" r="21" fill="var(--bg)" stroke="var(--lapis)" stroke-width="4"/><text x="302" y="98" text-anchor="middle" fill="var(--lapis)">6</text></g><g class="c" data-k="6" tabindex="0" role="button" aria-label="Station 7: Oderbruchs Geständnis"><circle cx="358" cy="40" r="21" fill="var(--lapis)" stroke="var(--lapis)" stroke-width="4"/><text x="358" y="46" text-anchor="middle" fill="var(--on)">7</text></g><g class="c" data-k="7" tabindex="0" role="button" aria-label="Station 8: Der letzte Flug"><circle cx="408" cy="214" r="21" fill="var(--bg)" stroke="var(--lapis)" stroke-width="4"/><text x="408" y="220" text-anchor="middle" fill="var(--lapis)">8</text></g>
+</svg>
+<div><div class="tabs" id="tb"></div><div id="p" aria-live="polite"></div></div>
+</div>
+</header>
+<nav aria-label="Abschnitte"><div class="scroll"><a href="#kern">Kern</a><a href="#steckbrief">Steckbrief</a><a href="#zeit">Hintergrund</a><a href="#akt1">1. Akt</a><a href="#akt2">2. Akt</a><a href="#akt3">3. Akt</a><a href="#figuren">Figuren</a><a href="#harras">Harras</a><a href="#oderbruch">Oderbruch</a><a href="#schluessel">Schlüsselszenen</a><a href="#themen">Themen</a><a href="#symbole">Symbole</a><a href="#form">Form und Sprache</a><a href="#deutung">Deutung</a><a href="#pruefung">Prüfungsfragen</a><a href="#glossar">Glossar</a><a href="#quiz">Quiz</a><a href="#kritik">Einordnung</a><a href="#video">Hörstellen</a></div></nav>
+
+<section id="kern">
+<h2>Das Stück in drei Sätzen</h2>
+<p class="l">Berlin, Ende 1941. Fliegergeneral Harras verachtet die Nazis, arbeitet aber für sie, weil er das Fliegen liebt. Als neue Flugzeuge durch Sabotage abstürzen, bekommt er zehn Tage Zeit, den Täter zu finden. Er entdeckt, dass es sein Freund Oderbruch ist, verrät ihn nicht und fliegt mit einer defekten Maschine in den Tod.</p>
+<div class="three"><div><b class="n">1</b><h3>Dagegen sein reicht nicht</h3><p>Harras macht Witze über Hitler und hilft einzelnen Verfolgten. Trotzdem hält er den Krieg am Laufen. Das macht ihn mitschuldig.</p></div><div><b class="n">2</b><h3>Widerstand macht auch schuldig</h3><p>Oderbruch kämpft gegen Hitler, aber durch seine Sabotage sterben eigene Leute, sogar ein Freund.</p></div><div><b class="n">3</b><h3>Wer nicht entscheidet, entscheidet doch</h3><p>Harras weicht jahrelang aus. Am Ende bleibt ihm nur noch die Wahl, wie er stirbt.</p></div></div>
+</section>
+
+<section id="steckbrief" class="soft">
+<h2>Steckbrief zum Auswendiglernen</h2>
+<dl class="sb">
+<div><dt>Autor</dt><dd>Carl Zuckmayer (1896–1977), deutscher Dramatiker. Floh 1938 aus Österreich, ab 1939 in den USA. Lebte später in der Schweiz, in Saas-Fee.</dd></div>
+<div><dt>Gattung</dt><dd>Drama in drei Akten, Zeitstück, Tragödie eines Mitläufers</dd></div>
+<div><dt>Entstehung</dt><dd>1942 bis 1945 im Exil in Vermont, USA</dd></div>
+<div><dt>Uraufführung</dt><dd>14. Dezember 1946, Schauspielhaus Zürich</dd></div>
+<div><dt>Neufassung</dt><dd>1966/67, Januar 1967 am Schillertheater Berlin</dd></div>
+<div><dt>Zeit der Handlung</dt><dd>Spätherbst 1941 bis Samstag, 6. Dezember 1941</dd></div>
+<div><dt>Orte</dt><dd>Ottos Restaurant, Harras’ Wohnung, Büro auf einem Militärflughafen, alles in und bei Berlin</dd></div>
+<div><dt>Titel der Akte</dt><dd>1. Höllenmaschine · 2. Galgenfrist oder Die Hand · 3. Verdammnis</dd></div>
+<div><dt>Widmung</dt><dd>Theodor Haubach, Wilhelm Leuschner und Helmuth von Moltke, drei hingerichtete Männer aus dem Widerstand</dd></div>
+</dl>
+</section>
+
+<section id="zeit">
+<h2>Der geschichtliche Hintergrund</h2>
+<p class="l">Zuckmayer kannte den Flieger Ernst Udet persönlich. Als er im Exil von dessen Tod hörte, begann er das Stück. Udet ist das Vorbild für Harras, aber das Stück ist kein Tatsachenbericht.</p>
+<div class="g2"><ol class="zl">
+<li><b class="j">1933</b>Hitler kommt an die Macht. Udet tritt in die NSDAP ein.</li>
+<li><b class="j">1936</b>Udet leitet das Technische Amt der Luftwaffe. Auch Harras leitet im Stück das Technische Amt.</li>
+<li><b class="j">Juni 1941</b>Deutschland greift die Sowjetunion an.</li>
+<li><b class="j">17. November 1941</b>Udet erschiesst sich. Das Regime meldet einen Unfall und ordnet ein Staatsbegräbnis an.</li>
+<li><b class="j">Anfang Dezember 1941</b>Der deutsche Angriff bleibt vor Moskau stecken. Kurz darauf treten die USA in den Krieg ein. Genau an diesem Wendepunkt spielt der 3. Akt.</li>
+<li><b class="j">20. Juli 1944</b>Stauffenbergs Attentat auf Hitler scheitert.</li>
+</ol>
+<div class="tw"><table><caption>Udet und Harras im Vergleich</caption><tr><th></th><th>Ernst Udet</th><th>Harras</th></tr>
+<tr><th>Ruhm</th><td>Fliegerheld im Ersten Weltkrieg</td><td>ebenso</td></tr>
+<tr><th>Partei</th><td>Mitglied seit 1933</td><td>nie Mitglied, spottet offen</td></tr>
+<tr><th>Druck</th><td>Sündenbock für Pannen der Luftwaffe</td><td>unter Verdacht wegen Sabotage</td></tr>
+<tr><th>Tod</th><td>Selbstmord mit der Waffe</td><td>Flug mit defekter Maschine</td></tr>
+<tr><th>Lüge danach</th><td>«Unfall», Staatsbegräbnis</td><td>«Unfall», Staatsbegräbnis</td></tr></table>
+<p><small>Merke: Zuckmayer macht Harras sympathischer und klarer gegen die Nazis, als Udet es war.</small></p></div></div>
+</section>
+
+<section id="akt1" class="soft">
+<h2>1. Akt: Höllenmaschine</h2>
+<p class="l">Ottos Restaurant, eine Nacht im Spätherbst 1941. Harras gibt ein Fest für Oberst Eilers, der seinen 50. Gegner abgeschossen hat. Was niemand weiss: Der Raum wird abgehört.</p>
+<ol class="zl">
+<li><b class="j">Das Mikrofon in der Wand</b>Der Kellner Detlev schaltet vor dem Fest heimlich eine Abhöranlage ein. Harras hört ein Ticken. Man redet sich auf Ventilator und Heizung heraus. <a class="ts" data-t="24" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=24">Ab 0:24</a> <a class="ts" data-t="153" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=153">Ab 2:33</a></li>
+<li><b class="j">Die Gäste kommen</b>Harras stellt vor: Kulturleiter Dr. Schmidt-Lausitz, den Industriellen von Mohrungen, Baron Pflungk, Eilers mit seiner Frau Anne und ihre Schwester Pützchen. Harras spottet sofort über Hitler und Himmler. <a class="ts" data-t="191" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=191">Ab 3:11</a></li>
+<li><b class="j">Erste Hinweise auf Sabotage</b>Mohrungen fragt nach der «bewussten Sache»: Bei neuen Maschinen brechen die Tragflächen. <a class="ts" data-t="402" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=402">Ab 6:42</a></li>
+<li><b class="j">Pfundtmayers Neid</b>Der alte Kriegskamerad ist seit 1923 bei der Partei und nur Hauptmann. Er hat sich an jüdischem Besitz bereichert. Harras stellt klar: Er war nie Nazi und hat nie einen Juden bestohlen. <a class="ts" data-t="780" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=780">Ab 13:00</a></li>
+<li><b class="j">Olivia und Diddo</b>Die Sängerin Olivia Geiss bringt ihre junge Nichte Diddo mit. Harras und Diddo verlieben sich. <a class="ts" data-t="934" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=934">Ab 15:34</a></li>
+<li><b class="j">Harras und Mohrungen</b>Allein reden beide offen. Der Krieg im Osten läuft schlecht. Harras wirft Mohrungen vor, dass die Industrie Hitler bezahlt hat. Dann gibt er zu: Er selbst hat keine Entschuldigung. Er stieg ohne Illusionen ein, weil er vom Fliegen nicht lassen konnte. <a class="ts" data-t="1484" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=1484">Ab 24:44</a></li>
+<li><b class="j">Wem Harras vertraut</b>Er nennt nur drei Menschen: Lüttjohann, Korrianke und Oderbruch. Ausgerechnet Oderbruch soll die Sabotage aufklären. <a class="ts" data-t="1778" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=1778">Ab 29:38</a></li>
+<li><b class="j">Eilers und Anne</b>Das Ehepaar spricht über Trennung und Töten. Eilers zweifelt kurz. Dann beschwören beide ihren Glauben an Deutschland. <a class="ts" data-t="1986" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=1986">Ab 33:06</a></li>
+<li><b class="j">Hilfe für Bergmann</b>Olivia bittet um Hilfe für den jüdischen Chirurgen Bergmann, der im KZ misshandelt wurde. Harras plant die Flucht mit einem Sportflugzeug aus Schuppen 35 in die Schweiz. <a class="ts" data-t="2246" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=2246">Ab 37:26</a></li>
+<li><b class="j">Der Wein für Remarque</b>Harras trinkt eine Flasche, die für den verbotenen Autor Erich Maria Remarque reserviert war. Schmidt-Lausitz hetzt. Harras beleidigt ihn, und der Kulturleiter geht. <a class="ts" data-t="2542" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=2542">Ab 42:22</a></li>
+<li><b class="j">Zurück an die Front</b>Der Urlaub der Staffel wird gestrichen. Eilers verspricht, an Weihnachten zurück zu sein. Er kommt nicht wieder. <a class="ts" data-t="2807" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=2807">Ab 46:47</a></li>
+<li><b class="j">Das Gespräch mit Hartmann</b>Pützchen hat den jungen Leutnant verlassen, weil eine Urgrossmutter nicht nachweisbar ist. Harras lobt die Mischung der Völker am Rhein und sagt ihm, dass das Leben schön ist. <a class="ts" data-t="3037" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=3037">Ab 50:37</a></li>
+<li><b class="j">Der Verrat</b>Alle sind weg. Detlev ruft die Gestapo an und berichtet. <a class="ts" data-t="3666" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=3666">Ab 1:01:06</a></li>
+</ol>
+<div class="box"><h3>Wichtig am 1. Akt</h3><p>Alle Fäden sind gelegt: Sabotage, Liebe, Bergmann, Hartmanns Todessehnsucht, das Vertrauen zu Oderbruch. Wir wissen vom Mikrofon, Harras nicht. Seine Offenheit ist mutig und zugleich leichtsinnig.</p></div>
+</section>
+
+<section id="akt2">
+<h2>2. Akt: Galgenfrist</h2>
+<p class="l">Harras’ Wohnung, etwa zwei Wochen später, ein einziger Abend. Harras war 14 Tage in Haft bei der Gestapo und kommt gerade frei. Die Lage kippt.</p>
+<ol class="zl">
+<li><b class="j">Warten</b>Lüttjohann und Korrianke warten auf Harras. Korrianke erzählt, wie ihn die SS im KZ zusammenschlug und Harras ihn herausholte. Der amerikanische Journalist Buddy Lawrence flieht vor der Polizei in die Wohnung. <a class="ts" data-t="3779" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=3779">Ab 1:02:59</a></li>
+<li><b class="j">Harras kommt zurück</b>Er scherzt weiter, ist aber gezeichnet. <a class="ts" data-t="4038" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=4038">Ab 1:07:18</a></li>
+<li><b class="j">Das Ultimatum</b>Schmidt-Lausitz gibt ihm zehn Tage, um die Sabotage aufzuklären und zu beenden. Sonst droht der Tod. Beide zeigen offen ihren Hass. Harras wirft ihn hinaus. <a class="ts" data-t="4100" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=4100">Ab 1:08:20</a></li>
+<li><b class="j">Ein seltsamer Zufall</b>Seit 14 Tagen gab es keine Abstürze, also genau während Harras’ Haft. <a class="ts" data-t="4331" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=4331">Ab 1:12:11</a></li>
+<li><b class="j">Liebesszene mit Diddo</b>Er sagt ihr ehrlich, dass sein Leben in Gefahr ist. Er zeigt ihr die alte Taschenuhr des ersten Gegners, den er abschoss. Diddo hat ein Angebot vom Theater in Wien. <a class="ts" data-t="4456" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=4456">Ab 1:14:16</a></li>
+<li><b class="j">Bergmanns Abschiedsbrief</b>Olivia bringt die Nachricht: Bergmann und seine Frau haben sich vergiftet. Harras erkennt, dass die Rettung Einzelner das Gewissen nur beruhigt. Wer das Unrecht zulässt, ist schuldig. <a class="ts" data-t="5043" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=5043">Ab 1:24:03</a></li>
+<li><b class="j">Lüttjohann wird abgeholt</b>Zwei Männer von der Polizei nehmen den Adjutanten mit. <a class="ts" data-t="5111" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=5111">Ab 1:25:11</a></li>
+<li><b class="j">Mohrungen knickt ein</b>Er hat den Verdacht auf Harras’ Amt gelenkt. Sein Rat: in die Partei eintreten und die Luftwaffe Himmler überlassen. Harras lehnt ab. <a class="ts" data-t="5257" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=5257">Ab 1:27:37</a></li>
+<li><b class="j">Pützchen findet den Brief</b>Sie steckt Bergmanns Brief ein und will Harras damit erpressen. <a class="ts" data-t="5435" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=5435">Ab 1:30:35</a></li>
+<li><b class="j">Eilers ist tot</b>Ein Extrablatt meldet seinen Absturz durch einen «ungeklärten Defekt». Harras wollte gerade fliehen. Jetzt bleibt er. <a class="ts" data-t="5583" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=5583">Ab 1:33:03</a></li>
+<li><b class="j">Abschied von Diddo</b>Er schickt sie nach Wien, damit sie sicher ist. <a class="ts" data-t="5680" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=5680">Ab 1:34:40</a></li>
+<li><b class="j">Pützchens Angebot</b>Sie will Harras und Macht an seiner Seite. Als er ablehnt, droht sie mit dem Brief. Er jagt sie mit der Peitsche hinaus und hat danach zum ersten Mal Angst. <a class="ts" data-t="5742" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=5742">Ab 1:35:42</a></li>
+<li><b class="j">Oderbruch kommt</b>Harras vertraut ihm alles an und bittet um die Wahrheit. Oderbruch weicht aus: Sie werde ans Licht kommen. Bei Fliegeralarm bleiben sie bei der Arbeit. <a class="ts" data-t="5858" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=5858">Ab 1:37:38</a></li>
+</ol>
+<div class="box"><h3>Wichtig am 2. Akt</h3><p>Harras verliert alles, was ihn schützte: Freiheit, Freunde, Illusionen. Durch Bergmann und Eilers wird aus dem Spötter ein Mann, der die Wahrheit sucht. Am Ende sagt er, der Feind sei hier. Er ahnt nicht, wie nah der Gesuchte ist.</p></div>
+</section>
+
+<section id="akt3" class="soft">
+<h2>3. Akt: Verdammnis</h2>
+<p class="l">Technisches Büro auf einem Militärflughafen, Samstag, 6. Dezember 1941, vom frühen Morgen bis zum Abend. Die Frist läuft ab. Die SS hat das Gelände umstellt.</p>
+<ol class="zl">
+<li><b class="j">Abschied von Korrianke</b>Harras regelt, was nach seinem Tod geschehen soll. Korrianke soll dann zu Diddo nach Wien fahren. Er selbst will an die Ostfront, um überzulaufen. <a class="ts" data-t="6081" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=6081">Ab 1:41:21</a></li>
+<li><b class="j">Die zwei Arbeiter</b>Harras verhört zwei Verdächtige und baut ihnen eine Brücke. Sie schweigen. Oderbruch steht daneben und hat keine Frage. Danach holt die SS die beiden ab. <a class="ts" data-t="6282" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=6282">Ab 1:44:42</a></li>
+<li><b class="j">Die letzte Frist</b>Schmidt-Lausitz verlangt den Schlussbericht bis 19 Uhr. <a class="ts" data-t="6607" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=6607">Ab 1:50:07</a></li>
+<li><b class="j">Hartmann ist verwandelt</b>Er hat gesehen, wie Kameraden Wehrlose zum Spass erschossen. Sein Glaube an die Partei ist zerbrochen. Er fragt Harras, ob er an Gott glaubt. <a class="ts" data-t="6755" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=6755">Ab 1:52:35</a> <a class="ts" data-t="6887" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=6887">Ab 1:54:47</a></li>
+<li><b class="j">Harras’ Antwort</b>Gott sei ihm nicht begegnet, weil er ihm auswich. Den Teufel aber kenne er. Darum müsse es Gott geben. Er schickt Hartmann zu Oderbruch. <a class="ts" data-t="6912" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=6912">Ab 1:55:12</a></li>
+<li><b class="j">Annes Anklage</b>Anne nennt Harras den Mörder ihres Mannes. Eilers habe geglaubt, Harras aber habe gewusst, dass der Krieg Unrecht ist, und trotzdem mitgemacht. Harras fragt zurück, wie man an so etwas glauben konnte. <a class="ts" data-t="7093" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=7093">Ab 1:58:13</a></li>
+<li><b class="j">Der Revolver</b>Schmidt-Lausitz hat ihm eine Waffe hinlegen lassen. Harras will ihm diesen Gefallen nicht tun. <a class="ts" data-t="7460" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=7460">Ab 2:04:20</a></li>
+<li><b class="j">Oderbruchs Geständnis</b>Harras schwört zu schweigen. Da gibt Oderbruch zu, dass er und andere die Flugzeuge sabotieren. Eilers’ Tod habe er nicht gewollt. Hitler dürfe den Krieg nicht gewinnen. <a class="ts" data-t="7511" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=7511">Ab 2:05:11</a></li>
+<li><b class="j">Harras’ Urteil</b>Das Ziel ist richtig, der Weg ist falsch. Man müsse die Wurzel treffen, und die heisse Hitler. <a class="ts" data-t="7995" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=7995">Ab 2:13:15</a></li>
+<li><b class="j">Der letzte Flug</b>Oderbruch bietet ihm die Flucht in die Schweiz an. Harras schenkt Hartmann seine Uhr, geht aber nicht zum Fluchtflugzeug, sondern steigt mit einer defekten Maschine auf und stürzt ab. <a class="ts" data-t="8056" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=8056">Ab 2:14:16</a> <a class="ts" data-t="8175" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=8175">Ab 2:16:15</a></li>
+<li><b class="j">Gebet und Lüge</b>Oderbruch und Hartmann sehen den Absturz und beten das Vaterunser mit der Bitte um Vergebung. Schmidt-Lausitz meldet kalt einen Unfall im Dienst und ein Staatsbegräbnis. <a class="ts" data-t="8254" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=8254">Ab 2:17:34</a></li>
+</ol>
+<div class="box"><h3>Wichtig am 3. Akt</h3><p>Fast nur noch Zwiegespräche. Jeder Besucher legt Harras eine Frage vor: Hartmann die Frage nach Gott, Anne die nach der Schuld, Oderbruch die nach dem Handeln. Nach dem letzten Gespräch fällt die Entscheidung.</p></div>
+</section>
+
+<section id="figuren">
+<h2>Die Figuren und ihre Beziehungen</h2>
+<div class="kb"><div><svg viewBox="0 0 440 400" role="img" aria-label="Figurenkonstellation: Harras in der Mitte. Freunde: Diddo, Olivia, Hartmann. Gegner: Schmidt-Lausitz, Mohrungen, Pützchen. Doppelt verbunden: Oderbruch, Eilers und Anne."><path d="M215 200L215 38" stroke="var(--lapis)" stroke-width="4"/><path d="M225 200L225 38" stroke="var(--acc)" stroke-width="4" stroke-dasharray="7 6"/><path d="M220 200L70 92" stroke="var(--acc)" stroke-width="4" stroke-dasharray="7 6"/><path d="M220 200L370 92" stroke="var(--lapis)" stroke-width="4"/><path d="M220 200L62 200" stroke="var(--acc)" stroke-width="4" stroke-dasharray="7 6"/><path d="M220 200L378 200" stroke="var(--lapis)" stroke-width="4"/><path d="M220 200L70 308" stroke="var(--acc)" stroke-width="4" stroke-dasharray="7 6"/><path d="M220 200L370 308" stroke="var(--lapis)" stroke-width="4"/><path d="M215 200L215 362" stroke="var(--lapis)" stroke-width="4"/><path d="M225 200L225 362" stroke="var(--acc)" stroke-width="4" stroke-dasharray="7 6"/><rect x="158.0" y="15" width="124" height="46" rx="10" fill="var(--bg)" stroke="var(--ink)" stroke-width="3"/><text x="220" y="35" text-anchor="middle" font-size="14" font-weight="700" fill="var(--ink)">Oderbruch</text><text x="220" y="52" text-anchor="middle" font-size="12" fill="var(--ink)">Freund und Saboteur</text><rect x="8.0" y="69" width="124" height="46" rx="10" fill="var(--bg)" stroke="var(--acc)" stroke-width="3"/><text x="70" y="89" text-anchor="middle" font-size="14" font-weight="700" fill="var(--ink)">Schmidt-Lausitz</text><text x="70" y="106" text-anchor="middle" font-size="12" fill="var(--ink)">Gegenspieler</text><rect x="308.0" y="69" width="124" height="46" rx="10" fill="var(--bg)" stroke="var(--lapis)" stroke-width="3"/><text x="370" y="89" text-anchor="middle" font-size="14" font-weight="700" fill="var(--ink)">Diddo</text><text x="370" y="106" text-anchor="middle" font-size="12" fill="var(--ink)">Liebe</text><rect x="0.0" y="177" width="124" height="46" rx="10" fill="var(--bg)" stroke="var(--acc)" stroke-width="3"/><text x="62" y="197" text-anchor="middle" font-size="14" font-weight="700" fill="var(--ink)">Mohrungen</text><text x="62" y="214" text-anchor="middle" font-size="12" fill="var(--ink)">Wirtschaft</text><rect x="316.0" y="177" width="124" height="46" rx="10" fill="var(--bg)" stroke="var(--lapis)" stroke-width="3"/><text x="378" y="197" text-anchor="middle" font-size="14" font-weight="700" fill="var(--ink)">Olivia</text><text x="378" y="214" text-anchor="middle" font-size="12" fill="var(--ink)">alte Freundin</text><rect x="8.0" y="285" width="124" height="46" rx="10" fill="var(--bg)" stroke="var(--acc)" stroke-width="3"/><text x="70" y="305" text-anchor="middle" font-size="14" font-weight="700" fill="var(--ink)">Pützchen</text><text x="70" y="322" text-anchor="middle" font-size="12" fill="var(--ink)">will Macht</text><rect x="308.0" y="285" width="124" height="46" rx="10" fill="var(--bg)" stroke="var(--lapis)" stroke-width="3"/><text x="370" y="305" text-anchor="middle" font-size="14" font-weight="700" fill="var(--ink)">Hartmann</text><text x="370" y="322" text-anchor="middle" font-size="12" fill="var(--ink)">Ziehsohn</text><rect x="158.0" y="339" width="124" height="46" rx="10" fill="var(--bg)" stroke="var(--ink)" stroke-width="3"/><text x="220" y="359" text-anchor="middle" font-size="14" font-weight="700" fill="var(--ink)">Eilers und Anne</text><text x="220" y="376" text-anchor="middle" font-size="12" fill="var(--ink)">Freund, Anklägerin</text><circle cx="220" cy="200" r="46" fill="var(--lapis)"/><text x="220" y="206" text-anchor="middle" font-size="19" font-weight="700" fill="var(--on)">Harras</text></svg></div>
+<div><h3>So liest du das Bild</h3><p><b class="k1">Durchgezogen</b>: Freundschaft, Liebe oder Vertrauen.</p><p><b class="k2">Gestrichelt</b>: Feindschaft oder Verrat.</p><p>Harras steht in der Mitte, weil sich jede Figur an ihm zeigt. Oderbruch ist doppelt verbunden: Er ist Freund und zugleich der gesuchte Saboteur.</p></div></div>
+<h3 style="margin-top:28px">Wer steht wo zum Regime?</h3>
+<div class="sk"><div><b>Überzeugt oder gierig</b><span>Schmidt-Lausitz</span><span>Pützchen</span><span>Pfundtmayer</span></div><div><b>Passt sich an</b><span>Mohrungen</span><span>Pflungk</span><span>Detlev</span></div><div><b>Glaubt und wird enttäuscht</b><span>Eilers und Anne</span><span>Hartmann</span></div><div><b>Dagegen, macht aber mit</b><span>Harras</span><span>Lüttjohann</span><span>Olivia</span></div><div><b>Leistet Widerstand</b><span>Oderbruch</span><span>die zwei Arbeiter</span></div></div>
+<div class="pers">
+<div><b>Harras</b><i>General der Flieger, etwa 45</i>Charmant, trinkfest, witzig, mutig. Verachtet die Nazis und dient ihnen doch. Eigener Abschnitt unten.</div>
+<div><b>Oderbruch</b><i>Chefingenieur im Flugzeugamt</i>Still, genau, zuverlässig. Harras’ Freund und Kopf der Sabotage. Eigener Abschnitt unten.</div>
+<div><b>Dr. Schmidt-Lausitz</b><i>Kulturleiter, Gegenspieler</i>Kalt, gebildet, voller Hass auf Leute wie Harras. War früher ein erfolgloser Schreiber. Zeigt: Neid und Kränkung machen die Partei attraktiv.</div>
+<div><b>Friedrich Eilers</b><i>Oberst, Staffelführer</i>Anständig, tapfer, gläubiger Anhänger. Zweifelt leise und schiebt es weg. Sein Tod ist der Wendepunkt.</div>
+<div><b>Anne Eilers</b><i>seine Frau</i>Glaubt mit ihm an die Sache. Nach seinem Tod wird sie zur Anklägerin und spricht aus, was Harras verdrängt.</div>
+<div><b>Hartmann</b><i>junger Leutnant</i>Ohne Vater aufgewachsen, Heimat war die Hitlerjugend. Erst Todessehnsucht, dann Entsetzen über die Morde. Steht für die Jugend, die noch umkehren kann.</div>
+<div><b>Pützchen</b><i>Waltraut von Mohrungen, Annes Schwester</i>Frech, ehrgeizig, ohne Gewissen. Will Macht durch Männer. Gegenbild zu Diddo.</div>
+<div><b>Sigbert von Mohrungen</b><i>Industrieller, Vater der beiden</i>Hat Hitler mitfinanziert und bereut es. Rettet am Ende doch seine Stellung. Steht für die Wirtschaft.</div>
+<div><b>Diddo Geiss</b><i>junge Schauspielerin</i>Ehrlich und warm. Mit ihr hätte Harras einen Grund zu leben. Das macht seinen Tod tragisch.</div>
+<div><b>Olivia Geiss</b><i>Operettensängerin, Diddos Tante</i>Alte Freundin von Harras. Lustig nach aussen, riskiert viel für die Bergmanns.</div>
+<div><b>Korrianke</b><i>Chauffeur</i>Berliner, alter Kommunist, treu und komisch. Verdankt Harras die Rettung aus dem KZ.</div>
+<div><b>Lüttjohann</b><i>Adjutant</i>Loyal und trocken. Wird im 2. Akt abgeholt.</div>
+<div><b>Baron Pflungk</b><i>Aussenministerium</i>Will es sich mit niemandem verderben. Hält Harras als Rückversicherung warm, falls der Krieg verloren geht.</div>
+<div><b>Samuel Bergmann</b><i>jüdischer Chirurg</i>Tritt nie auf, ist aber zentral: Sein Tod zeigt Harras, dass heimliche Hilfe nicht genügt.</div>
+<div><b>Buddy Lawrence</b><i>US-Journalist</i>Blick von aussen. Wird ausgewiesen.</div>
+<div><b>Pfundtmayer, Writzky, Hastenteuffel</b><i>Flieger der Staffel</i>Zeigen den Ton der Truppe. Pfundtmayer ist der neidische alte Parteimann.</div>
+<div><b>Otto, François, Detlev</b><i>Restaurant</i>Kleine Leute zwischen Angst und Anpassung. Detlev spitzelt und schämt sich dafür.</div>
+</div>
+</section>
+
+<section id="harras" class="lap">
+<h2>Harras: Held, Mitläufer oder Schuldiger?</h2>
+<p class="l">Das ist die wichtigste Prüfungsfrage. Die beste Antwort lautet: Er ist alles drei, und das ist Absicht.</p>
+<div class="g3"><div><h3>Was für ihn spricht</h3><p>Er sagt offen, was er denkt. Er holte Korrianke aus dem KZ, will Bergmann retten, verrät Oderbruch nicht und belügt sich am Ende nicht mehr.</p></div><div><h3>Was gegen ihn spricht</h3><p>Er baute die Luftwaffe auf und wusste schon 1933, dass Krieg kommt. Ohne Fachleute wie ihn könnte Hitler ihn nicht führen.</p></div><div><h3>Warum er mitmacht</h3><p>Leidenschaft fürs Fliegen, unbegrenzte Mittel, Macht und Gewohnheit. Keine Not und kein Glaube. Genau das wirft Anne ihm vor.</p></div></div>
+<h3 style="margin-top:30px">Seine Entwicklung</h3>
+<ol class="stufen"><li><b>Spötter</b>Er glaubt, sein Witz mache ihn frei.</li><li><b>Gejagter</b>Nach der Haft merkt er, dass er austauschbar ist.</li><li><b>Einsichtiger</b>Bergmanns Tod zeigt ihm seine Mitschuld.</li><li><b>Angeklagter</b>Anne sagt es ihm ins Gesicht.</li><li><b>Richter über sich</b>Er lehnt die Rettung ab und stirbt.</li></ol>
+<blockquote>«Wer auf Erden des Teufels General wurde», der gehört nach Harras’ eigenem Urteil auch in die Hölle.<cite>3. Akt, kurz vor dem letzten Flug <a class="ts" data-t="8092" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=8092">Ab 2:14:52</a></cite></blockquote>
+<div class="box"><h3>Ist sein Tod eine Sühne oder eine Flucht?</h3><p><b>Sühne:</b> Er nimmt die Schuld auf sich, schützt Oderbruch und überlässt das Urteil einer höheren Macht. Er nennt es selbst ein Gottesurteil. <b>Flucht:</b> Oderbruch sagt ihm, dass er lebend mehr nützen könnte. Harras handelt wieder allein, und das Regime macht aus seinem Tod noch Propaganda.</p></div>
+</section>
+
+<section id="oderbruch">
+<h2>Oderbruch: Darf man das?</h2>
+<p class="l">Oderbruch hat keinen persönlichen Grund. Niemand aus seiner Familie wurde verfolgt. Er schämte sich eines Tages, Deutscher zu sein, und konnte nicht mehr zusehen. <a class="ts" data-t="7718" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=7718">Ab 2:08:38</a></p>
+<div class="vs"><div><h3>Oderbruch sagt</h3><ul><li>Gewinnt Hitler, ist Deutschland verloren und die Welt auch.</li><li>Eine Niederlage geht vorbei, die Schuld bleibt.</li><li>Also muss man die Waffe zerbrechen, auch wenn es eigene Leute trifft.</li><li>Den Tod der Flieger wollte er nicht. Er dachte, die Maschinen würden geprüft.</li></ul></div>
+<div><h3>Harras sagt</h3><ul><li>Das Ziel ist recht, die Tat ist falsch.</li><li>Schuld lässt sich nicht mit neuer Schuld tilgen.</li><li>Es trifft Eilers, nicht den wahren Täter.</li><li>Wer den Baum fällen will, muss die Wurzel treffen: Hitler.</li></ul></div></div>
+<div class="g2"><div><h3>Das Dilemma</h3><p>Beide haben recht, und beide sind schuldig: der eine durch Mitmachen, der andere durch Töten. Zuckmayer gibt keine einfache Lösung.</p></div><div><h3>Warum die Figur umstritten ist</h3><p>Viele Zuschauer sahen nach 1945 in Oderbruch einen Verräter an den eigenen Soldaten. Über Harras stritt man viel weniger. Zuckmayer nannte Oderbruch ein Sinnbild der Verzweiflung und änderte den Schlussdialog in der Neufassung.</p></div></div>
+</section>
+
+<section id="schluessel" class="soft">
+<h2>Sechs Schlüsselszenen für die Prüfung</h2>
+<p class="l">In der Prüfung bekommst du oft eine Textstelle. Diese sechs sind besonders wahrscheinlich, weil an ihnen die Themen hängen.</p>
+<div class="szenen">
+<div><h3>1. Harras und Mohrungen</h3><p><b>Was:</b> Zwei Männer aus der Elite reden offen. <a class="ts" data-t="1484" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=1484">Ab 24:44</a></p><p><b>Bedeutung:</b> Wirtschaft und Militär haben Hitler gross gemacht. Harras gibt zu, dass er keine Entschuldigung hat.</p><p><b>Achte auf:</b> Ehrlichkeit ohne Folgen. Er erkennt es und ändert nichts.</p></div>
+<div><h3>2. Die Rede vom Rhein</h3><p><b>Was:</b> Harras tröstet Hartmann. <a class="ts" data-t="3114" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=3114">Ab 51:54</a></p><p><b>Bedeutung:</b> Er nennt den Rhein eine Völkermühle. Kultur entsteht durch Mischung, nicht durch «Reinheit». Das ist der Gegenentwurf zur Rassenlehre.</p><p><b>Achte auf:</b> Aufzählung grosser Namen, Bild vom Strom, begeisterter Ton.</p></div>
+<div><h3>3. Das Ultimatum</h3><p><b>Was:</b> Schmidt-Lausitz gibt zehn Tage. <a class="ts" data-t="4187" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=4187">Ab 1:09:47</a></p><p><b>Bedeutung:</b> Zwei Welten stossen zusammen: freche Eleganz gegen Macht und Neid.</p><p><b>Achte auf:</b> Amtssprache als Drohung, Spott als Waffe.</p></div>
+<div><h3>4. Bergmanns Brief</h3><p><b>Was:</b> Die Rettung kommt zu spät. <a class="ts" data-t="4971" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=4971">Ab 1:22:51</a></p><p><b>Bedeutung:</b> Harras spricht vom «Gewissensjuden», den jeder habe, um schlafen zu können. Zulassen sei schlimmer als Tun.</p><p><b>Achte auf:</b> Hier kippt sein Selbstbild.</p></div>
+<div><h3>5. Annes Anklage</h3><p><b>Was:</b> Die Witwe fordert Rechenschaft. <a class="ts" data-t="7093" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=7093">Ab 1:58:13</a></p><p><b>Bedeutung:</b> Wissen ohne Handeln ist schuldiger als falscher Glaube. Harras fragt zurück: Schützt Glaube vor Schuld?</p><p><b>Achte auf:</b> kurze Fragen und Antworten wie vor Gericht.</p></div>
+<div><h3>6. Das Geständnis</h3><p><b>Was:</b> Oderbruch sagt die Wahrheit. <a class="ts" data-t="7511" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=7511">Ab 2:05:11</a></p><p><b>Bedeutung:</b> Höhepunkt. Darf man für ein gutes Ziel Unschuldige opfern?</p><p><b>Achte auf:</b> feierliche Sprache, Religion, Wechsel von Sie zu du.</p></div>
+</div>
+</section>
+
+<section id="themen">
+<h2>Die grossen Themen</h2>
+<div class="g3">
+<div><h3>Schuld und Mitläufertum</h3><p>Es gibt viele Arten, schuldig zu werden: bezahlen (Mohrungen), glauben (Eilers), spitzeln (Detlev), mitmachen trotz besseren Wissens (Harras).</p></div>
+<div><h3>Widerstand</h3><p>Offener Spott hilft kaum. Einzelne retten ist gut, reicht aber nicht. Sabotage wirkt, tötet aber. Das Stück fragt nach dem richtigen Weg.</p></div>
+<div><h3>Können und Moral</h3><p>Harras will nur Flieger sein. Das Stück zeigt: Technik ist nie neutral, wenn man sie einem Verbrecher gibt. Diese Frage gilt auch heute.</p></div>
+<div><h3>Rassenwahn</h3><p>Hartmanns Urgrossmutter, Pfundtmayers Geschäfte, Bergmanns Tod. Vom lächerlichen Papier bis zum Mord ist es ein Weg.</p></div>
+<div><h3>Glaube, Gott und Teufel</h3><p>Der Teufel ist Hitler und zugleich der Pakt, den Harras einging. Am Ende geht es um göttliches Recht, Gericht und Vergebung.</p></div>
+<div><h3>Liebe und Lebenslust</h3><p>Harras liebt das Leben und rät Hartmann, zu überleben. Dass gerade er stirbt, macht das Stück zur Tragödie.</p></div>
+</div>
+<div class="box"><h3>Vergleich, der Eindruck macht: Faust</h3><p>Der Titel erinnert an einen Pakt mit dem Teufel. Faust gibt seine Seele für Erkenntnis und Erleben, Harras für das Fliegen. Beide sind begabt und masslos. Fausts Seele wird bei Goethe gerettet. Bei Harras bleibt es offen.</p></div>
+</section>
+
+<section id="symbole" class="soft">
+<h2>Symbole und Motive</h2>
+<div class="pers">
+<div><b>Das Ticken</b><i>1. Akt</i>Abhörgerät und Zeitbombe zugleich. Darum heisst der Akt Höllenmaschine.</div>
+<div><b>Die alte Uhr</b><i>2. und 3. Akt</i>Glücksbringer vom ersten getöteten Gegner. <a class="ts" data-t="4684" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=4684">Ab 1:18:04</a> Solange er sie hat, lebt er. Er gibt sie Hartmann: Seine Zeit ist um, die Jugend soll leben. <a class="ts" data-t="8143" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=8143">Ab 2:15:43</a></div>
+<div><b>Veilchen</b><i>1. und 2. Akt</i>Stehen für Diddo, Frische und Zukunft. So nennt Harras sie auch.</div>
+<div><b>Baum und Wurzel</b><i>3. Akt</i>Die Sabotage trifft nur die Krone. Die Wurzel ist Hitler.</div>
+<div><b>Die Hand</b><i>Titel des 2. Akts</i>Im Buch sieht Harras im Licht der Scheinwerfer eine riesige Hand über Berlin. Sie steht für eine Macht, der man ausgeliefert ist. Im 3. Akt sagt er, er habe Gottes Hand nicht ergriffen, sondern die andere gewählt. <a class="ts" data-t="6955" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=6955">Ab 1:55:55</a></div>
+<div><b>Das Fliegen</b><i>ganzes Stück</i>Freiheit und Rausch, aber auch Krieg und zuletzt der Sturz.</div>
+<div><b>Schuppen 35</b><i>alle Akte</i>Das Fluchtflugzeug steht immer bereit. Harras könnte gehen und tut es nicht. <a class="ts" data-t="2372" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=2372">Ab 39:32</a></div>
+<div><b>Remarques Wein</b><i>1. Akt</i>Das alte, freie Deutschland, das vertrieben wurde. <a class="ts" data-t="2542" href="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=2542">Ab 42:22</a></div>
+</div>
+</section>
+
+<section id="form">
+<h2>Form und Sprache</h2>
+<div class="g2"><div><h3>Aufbau</h3><p>Drei Akte, jeder an einem Ort und an einem Abend oder Tag. Die Handlung läuft zeitlich geordnet auf das Ende zu. Das ist klassisch gebaut, ohne Verfremdung wie bei Brecht. Wir sollen mit Harras mitfühlen.</p><p>Zugleich ist es ein Krimi: Wer ist der Saboteur? Der Täter steht die ganze Zeit daneben. Das nennt man analytisches Drama, weil die Wahrheit nach und nach aufgedeckt wird.</p></div>
+<div><h3>Die Räume werden enger</h3><p>Volles Restaurant, dann die eigene Wohnung, dann ein umstelltes Büro. So sieht man, wie sich die Schlinge zuzieht. Auch die Personen auf der Bühne werden weniger.</p></div></div>
+<div class="tw"><table><caption>Jeder spricht anders</caption><tr><th>Figur</th><th>Sprache</th><th>Wirkung</th></tr>
+<tr><th>Harras</th><td>schnoddrig, derb, witzig, am Schluss ernst und feierlich</td><td>Witz ist sein Schutz. Fällt er weg, wird es ernst.</td></tr>
+<tr><th>Korrianke</th><td>Berliner Mundart, immer derselbe Spruch mit der Wimper</td><td>Komik und Treue</td></tr>
+<tr><th>Pfundtmayer</th><td>bayerische Mundart</td><td>gemütlich und gerade darum unheimlich</td></tr>
+<tr><th>Schmidt-Lausitz</th><td>Amts- und Propagandasprache</td><td>kalt, Drohung hinter höflichen Wörtern</td></tr>
+<tr><th>Eilers, Anne</th><td>grosse Wörter: Glaube, Opfer, Zukunft</td><td>zeigt, wie Propaganda ins Private dringt</td></tr>
+<tr><th>Oderbruch</th><td>knapp, dann fast religiös</td><td>Ernst, aber auch Härte</td></tr></table></div>
+</section>
+
+<section id="deutung" class="soft">
+<h2>Wie das Stück aufgenommen und gedeutet wurde</h2>
+<p class="l">Es war das erfolgreichste Stück der ersten Nachkriegsjahre: über 3200 Aufführungen in drei Spielzeiten. Gerade der Erfolg machte es verdächtig.</p>
+<div class="g3"><div><h3>Lob</h3><p>Viele Deutsche fanden sich wieder und begannen, über Schuld zu reden. Viele wunderten sich, wie echt ein Autor im Exil das Leben in Berlin traf.</p></div>
+<div><h3>Kritik</h3><p>Harras sei zu sympathisch. Wer mitgemacht hatte, konnte sagen: Ich war wie Harras, innerlich dagegen. Die Opfer kommen nur am Rand vor, der Widerstand wirkt fragwürdig.</p></div>
+<div><h3>Zuckmayers Reaktion</h3><p>1963 verbot er eine Neuaufführung, weil man das Stück als Ausrede für Mitläufer missverstehen könne. 1967 erschien die Neufassung.</p></div></div>
+<div class="tw"><table><caption>Erste Fassung und Neufassung</caption><tr><th></th><th>1946</th><th>1967</th></tr>
+<tr><th>Oderbruch</th><td>härter, nimmt Tote in Kauf</td><td>abgeschwächt, wollte den Tod der Flieger nicht</td></tr>
+<tr><th>Die Wurzel</th><td>Harras spricht nur allgemein von der Wurzel</td><td>Harras nennt Hitler mit Namen, ein Hinweis auf das Attentat von 1944</td></tr>
+<tr><th>Rest</th><td colspan="2">weitgehend gleich</td></tr></table></div>
+<p><small>Das Hörspiel folgt am Schluss der Neufassung. Schau vorn in deinem Buch nach, welche Fassung du hast.</small></p>
+<div class="g2"><div><h3>Der Film</h3><p>1955 von Helmut Käutner mit Curd Jürgens als Harras. Sehr erfolgreich, aber mit deutlich veränderter Handlung. Nicht als Ersatz fürs Buch nehmen.</p></div><div><h3>Eine Antwort aus der DDR</h3><p>Hedda Zinner schrieb mit «General Landt» ein Gegenstück. Dort ist der General ein überzeugter Nazi.</p></div></div>
+</section>
+
+<section id="pruefung">
+<h2>So bestehst du die mündliche Prüfung</h2>
+<ol class="stufen hell"><li><b>Einordnen</b>Autor, Titel, Gattung, Jahr. Dann: Wo im Stück steht die Stelle, was geschah vorher?</li><li><b>Inhalt</b>Wer spricht mit wem und was will jeder?</li><li><b>Form</b>Wer redet mehr? Welche Bilder, welcher Ton, welche Brüche?</li><li><b>Deutung</b>Was zeigt die Stelle über Schuld, Widerstand oder Harras?</li><li><b>Ausblick</b>Verbindung zum ganzen Stück, zur Zeit, zu heute.</li></ol>
+<h3 style="margin-top:28px">Typische Fragen mit Musterantwort</h3>
+<p>Antworte zuerst laut für dich, dann tippe auf die Frage.</p>
+<div class="fr">
+<details><summary>Erklären Sie den Titel.</summary><p>Der Teufel ist Hitler. Harras ist sein General, obwohl er ihn verachtet. Der Titel sagt also schon, dass Können und Charme nicht von Schuld befreien. Er erinnert auch an den Teufelspakt im Faust. Harras nennt sich am Schluss selbst so und nimmt das Urteil an.</p></details>
+<details><summary>Ist Harras ein Held?</summary><p>Er hat Eigenschaften eines Helden: Mut, Treue, Grosszügigkeit. Aber er setzt sie jahrelang für die falsche Seite ein. Er ist ein tragischer Held, weil er an seiner eigenen Schwäche scheitert und sie erkennt. Ein Vorbild ist er nicht. Annes Vorwurf bleibt gültig.</p></details>
+<details><summary>Warum flieht Harras nicht?</summary><p>Er könnte jederzeit mit dem Flugzeug aus Schuppen 35 in die Schweiz. Im 2. Akt will er fliehen, doch Eilers’ Tod hält ihn. Er will die Wahrheit wissen. Am Schluss hält er sich für zu schuldig, um einfach neu anzufangen.</p></details>
+<details><summary>Hat Oderbruch richtig gehandelt?</summary><p>Dafür: Er tut etwas, während andere reden. Ein Sieg Hitlers wäre die grösste Katastrophe. Dagegen: Es sterben Menschen, die nicht die Haupttäter sind, und der Erfolg ist klein. Gute Lösung: beide Seiten zeigen, dann eine eigene Meinung begründen.</p></details>
+<details><summary>Worin unterscheidet sich die Schuld von Eilers und Harras?</summary><p>Eilers glaubt an die Sache und schiebt Zweifel weg. Harras weiss, dass sie falsch ist, und macht trotzdem mit. Für Anne ist Harras darum schuldiger. Harras hält dagegen: Das Unrecht war für alle sichtbar, auch für die Gläubigen.</p></details>
+<details><summary>Welche Rolle spielt Hartmann?</summary><p>Er steht für die verführte Jugend. Im 1. Akt will er sterben, im 3. Akt sucht er nach Recht und Gott. Harras gibt ihm die Uhr und bringt ihn zu Oderbruch. So trägt Hartmann die Hoffnung weiter.</p></details>
+<details><summary>Welche Bedeutung haben die Frauenfiguren?</summary><p>Diddo steht für Liebe und Zukunft, Pützchen für kalten Ehrgeiz, Anne für Glauben und dann Gewissen, Olivia für menschliche Hilfe. Kritisch kann man sagen: Sie werden fast nur über Männer gezeigt.</p></details>
+<details><summary>Welches Bild vom Widerstand vermittelt das Stück?</summary><p>Ein zwiespältiges. Der Widerstand ist mutig, namenlos und verzweifelt. Er hat ein gerechtes Ziel, aber fragwürdige Mittel. Im Mittelpunkt steht der Mitläufer, nicht der Widerstand. Das wurde oft kritisiert.</p></details>
+<details><summary>Warum war das Stück nach 1945 so erfolgreich?</summary><p>Es zeigte die nahe Vergangenheit lebendig und ohne einfache Anklage. Viele konnten sich mit Harras identifizieren. Genau das ist auch die Gefahr: Es konnte als Entschuldigung dienen.</p></details>
+<details><summary>Was hat das Stück mit heute zu tun?</summary><p>Die Frage bleibt: Wie weit darf ich mitmachen, wenn mein Chef oder mein Staat Unrecht tut? Fachleute, die nur ihre Arbeit machen wollen, gibt es überall, etwa in Technik oder Rüstung. Bereite ein eigenes Beispiel vor.</p></details>
+</div>
+</section>
+
+<section id="glossar" class="soft">
+<h2>Glossar</h2>
+<label for="gs">Begriff suchen</label><br>
+<input id="gs" type="search" placeholder="z. B. Gestapo" autocomplete="off">
+<div id="gl"></div><p id="gn" style="margin-top:10px"></p>
+</section>
+
+<section id="quiz" class="lap">
+<h2>Prüfe dich selbst</h2>
+<p class="l">14 Fragen zum Stück. Tippe eine Antwort an, dann siehst du die Erklärung.</p>
+<div class="qz" id="qz"></div><p id="sc" aria-live="polite"></p>
+<button type="button" class="qz-r" id="rs">Neu beginnen</button>
+</section>
+
+<section id="kritik" class="soft">
+<h2>Was du einordnen solltest</h2>
+<div class="g3"><div><h3>Hörspiel ist nicht das ganze Buch</h3><p>Diese Seite beruht auf einer gekürzten Radiofassung. Es fehlt zum Beispiel der betrunkene, als «entartet» verfemte Maler Schlick im 2. Akt. Er sagt sinngemäss: Aus Boden, der mit Blut getränkt ist, wachsen das Böse und die Krankheiten. Lies diese Szene unbedingt nach. Die Prüfung geht vom Buch aus.</p></div>
+<div><h3>Kleine Abweichungen</h3><p>Die Ansage im Hörspiel spricht vor dem 2. Akt von etwa drei Wochen, die Figuren selbst reden von 14 Tagen. Bei etwa 1:28 ist die Aufnahme gestört, das Gespräch mit Mohrungen ist dort lückenhaft.</p></div>
+<div><h3>Deutung ist nicht Tatsache</h3><p>Aussagen zu Symbolen und zu Harras’ Tod sind Deutungen. Andere sind möglich, wenn du sie am Text begründest. Das macht in der Prüfung sogar einen guten Eindruck.</p></div></div>
+<p style="margin-top:16px"><small>Das Stück ist urheberrechtlich geschützt. Darum steht hier fast alles in eigenen Worten. Such dir die genauen Zitate mit Seitenzahl in deinem Buch heraus, die Hörstellen helfen dir dabei.</small></p>
+</section>
+
+<footer id="video">
+<h2>Im Hörspiel nachhören</h2>
+<p>Tippe auf eine Zeit, dann startet das Hörspiel genau dort.</p>
+<ul id="t"></ul>
+<p style="margin-top:20px"><small>Grundlage: <a href="https://archive.org/details/zuckmayer-des-teufels-general-1967-munch">Hörspiel «Des Teufels General» beim Internet Archive</a>, bearbeitet von Bruno Felix und Hans Jedlitschka, Regie Robert Bichler, mit Richard Münch als Harras, 2 Std. 19 Min. Mit Whisper abgeschrieben. Hintergrund: <a href="https://de.wikipedia.org/wiki/Des_Teufels_General_(Drama)">Wikipedia zum Drama</a>, <a href="https://www.dhm.de/lemo/biografie/ernst-udet">Deutsches Historisches Museum zu Ernst Udet</a>, <a href="https://cle.ens-lyon.fr/allemand/arts/theatre/das-nachkriegstheater-als-sprachrohr-der-deutschen-widerstandsbewegung">ENS Lyon zum Nachkriegstheater</a>, <a href="https://www.getabstract.com/de/zusammenfassung/des-teufels-general/7939">getAbstract</a>.</small></p>
+</footer>
+<div class="spieler" id="sp" hidden><audio id="au" controls preload="none"></audio><button type="button" id="spz" aria-label="Hörspiel schliessen">✕</button></div>
+<script>
+{
+const $=i=>document.getElementById(i);
+const V="https://archive.org/download/zuckmayer-des-teufels-general-1967-munch/Zuckmayer_Des%20Teufels%20General%20-%20SRG%201967.mp3#t=";
+const S=[["Das Fest im Restaurant", "Fest", "Harras feiert mit Fliegern, Politikern und Künstlern. Er spottet über Hitler. In der Wand läuft ein Mikrofon.", "Alles wirkt lustig, doch die Falle steht schon.", 100], ["Harras und Mohrungen", "Mohrungen", "Harras gibt zu, dass er ohne Illusionen und ohne Entschuldigung mitmacht, weil er das Fliegen liebt.", "Die Schuldfrage ist gestellt.", 1484], ["Die Rede an Hartmann", "Hartmann", "Der verlassene Leutnant will den Heldentod. Harras lobt das Leben und die Mischung der Völker.", "Gegenbild zur Rassenlehre.", 3037], ["Das Ultimatum", "Ultimatum", "Nach 14 Tagen Gestapo-Haft bekommt Harras zehn Tage, um die Sabotage aufzuklären.", "Aus dem Spötter wird ein Gejagter.", 4187], ["Bergmann und Eilers sind tot", "Zwei Tote", "Die Rettung der Bergmanns scheitert. Dann stürzt Eilers ab. Harras bleibt, statt zu fliehen.", "Wendepunkt des Stücks.", 5583], ["Annes Anklage", "Anklage", "Die Witwe nennt Harras einen Mörder, weil er es besser wusste und trotzdem mitmachte.", "Seine Schuld wird ausgesprochen.", 7093], ["Oderbruchs Geständnis", "Geständnis", "Der beste Freund ist der Saboteur. Beide streiten darüber, ob man für ein gutes Ziel töten darf.", "Höhepunkt des Stücks.", 7511], ["Der letzte Flug", "Todesflug", "Harras lehnt die Flucht ab, steigt in eine defekte Maschine und stürzt ab. Das Regime meldet einen Unfall.", "Katastrophe und offene Frage: Sühne oder Flucht?", 8175]];
+const G=[["Adjutant", null, "Offizier, der einem Vorgesetzten hilft.", "Helfer eines Offiziers"], ["Analytisches Drama", null, "Ein Drama, in dem Schritt für Schritt aufgedeckt wird, was schon geschehen ist.", "deckt Vergangenes auf"], ["Blut und Boden", null, "Nazi-Lehre: Volk und Land gehören durch Abstammung zusammen.", "Nazi-Lehre von Abstammung und Land"], ["Dilemma", null, "Lage, in der jede Wahl schlecht ist.", "jede Wahl ist schlecht"], ["Dramatische Ironie", null, "Das Publikum weiss mehr als die Figur.", "Publikum weiss mehr als die Figur"], ["Entartet", null, "So nannten die Nazis Kunst, die sie verboten.", "Nazi-Wort für verbotene Kunst"], ["Exil", null, "Leben im Ausland, weil man in der Heimat verfolgt wird.", "Leben auf der Flucht im Ausland"], ["Extrablatt", null, "Sonderausgabe einer Zeitung bei wichtigen Nachrichten.", "Sonderausgabe einer Zeitung"], ["Gestapo", null, "Geheime Staatspolizei der Nazis. Sie verfolgte, verhaftete und folterte Gegner.", "geheime Polizei der Nazis"], ["Gottesurteil", null, "Mittelalterliche Probe: Gott soll zeigen, ob jemand schuldig ist.", "Gott soll entscheiden"], ["Höllenmaschine", null, "Altes Wort für eine Zeitbombe.", "altes Wort für Zeitbombe"], ["Mitläufer", null, "Jemand, der bei einem Unrecht mitmacht, ohne überzeugt zu sein.", "macht mit, ohne überzeugt zu sein"], ["NSDAP", null, "Die Partei Hitlers.", "Partei Hitlers"], ["SS", null, "Bewaffnete Truppe der Nazi-Partei unter Himmler, verantwortlich für die Konzentrationslager.", "Terrortruppe der Partei"], ["Sabotage", null, "Etwas heimlich beschädigen, um dem Gegner zu schaden.", "heimliches Beschädigen"], ["Staffel", null, "Kleine Einheit von Kampfflugzeugen.", "Gruppe von Kampfflugzeugen"], ["Sühne", null, "Wiedergutmachung einer Schuld, oft durch eine Strafe.", "Schuld wiedergutmachen"], ["Ultimatum", null, "Letzte Forderung mit Frist und Drohung.", "letzte Frist mit Drohung"], ["Verfremdung", null, "Theatermittel von Brecht: Der Zuschauer soll nachdenken statt mitfühlen.", "soll Mitfühlen stören"], ["Zeitstück", null, "Drama über ein aktuelles Problem seiner Zeit.", "Drama über aktuelle Fragen"]];
+const Q=[["Wann und wo wurde das Stück zum ersten Mal gespielt?", ["1946 in Zürich", "1941 in Berlin", "1955 in Hamburg"], 0, "Am 14. Dezember 1946 im Schauspielhaus Zürich."], ["Wer ist das Vorbild für Harras?", ["Hermann Göring", "Graf Stauffenberg", "Ernst Udet"], 2, "Udet war Flieger und Zuckmayers Bekannter. Er nahm sich im November 1941 das Leben."], ["Was feiert Harras im 1. Akt?", ["Seinen Geburtstag", "Den 50. Luftsieg von Eilers", "Die Verlobung mit Diddo"], 1, "Eilers ist gerade von der Front gekommen."], ["Was weiss das Publikum, aber Harras nicht?", ["Der Raum wird abgehört", "Eilers ist tot", "Diddo liebt ihn nicht"], 0, "Detlev hat das Gerät eingeschaltet. Das nennt man dramatische Ironie."], ["Warum verlässt Pützchen Hartmann?", ["Er ist verwundet", "Er will in die Schweiz", "Eine Urgrossmutter ist nicht nachweisbar"], 2, "Sie will Karriere machen und braucht einen Mann mit lückenlosem Nachweis."], ["Was sagt Harras über den Rhein?", ["Er ist eine Grenze", "Dort haben sich Völker vermischt, daraus entstand Grosses", "Dort ist die Rasse rein geblieben"], 1, "Er dreht die Rassenlehre um."], ["Wie lange hat Harras Zeit, die Sabotage aufzuklären?", ["Drei Tage", "Zehn Tage", "Einen Monat"], 1, "Die Frist endet am 6. Dezember 1941."], ["Was passiert mit den Bergmanns?", ["Sie nehmen Gift", "Sie fliehen in die Schweiz", "Sie verstecken sich bei Olivia"], 0, "Harras erkennt, dass heimliche Hilfe nicht genügt."], ["Warum flieht Harras im 2. Akt nicht?", ["Er hat Angst vor dem Flug", "Diddo verbietet es", "Eilers’ Tod hält ihn, er will die Wahrheit"], 2, "Eben noch plante er die Flucht."], ["Was wirft Anne Harras vor?", ["Er habe es besser gewusst und trotzdem mitgemacht", "Er habe selbst sabotiert", "Er sei feige im Kampf"], 0, "Wissen ohne Handeln ist für sie die grössere Schuld."], ["Wer steckt hinter der Sabotage?", ["Schmidt-Lausitz", "Mohrungen", "Oderbruch und seine Gruppe"], 2, "Ausgerechnet der Mann, dem Harras am meisten traut."], ["Was meint Harras mit der Wurzel?", ["Hitler", "Die Fabriken", "Die Piloten"], 0, "Die Sabotage trifft nur die Krone des Baums."], ["Wem schenkt Harras seine Uhr?", ["Korrianke", "Hartmann", "Oderbruch"], 1, "Die Jugend soll weiterleben."], ["Warum zog Zuckmayer das Stück 1963 zurück?", ["Es war zu lang", "Der Film war besser", "Es konnte als Ausrede für Mitläufer gelten"], 2, "1967 folgte die Neufassung."]];
+const T=[[0, "Ansage und Beginn"], [153, "Das Ticken in der Wand"], [402, "Erste Hinweise auf Sabotage"], [780, "Pfundtmayer und Harras"], [934, "Olivia und Diddo treten auf"], [1484, "Harras und Mohrungen: keine Entschuldigung"], [1778, "Harras lobt Oderbruch"], [1986, "Eilers und Anne allein"], [2246, "Plan für Bergmann"], [2542, "Der Wein für Remarque"], [2807, "Urlaub gestrichen"], [3037, "Harras und Hartmann"], [3114, "Die Rede vom Rhein"], [3402, "Das Leben ist schön"], [3666, "Detlev ruft die Gestapo an"], [3751, "Beginn 2. Akt"], [4100, "Schmidt-Lausitz und Harras"], [4187, "Das Ultimatum"], [4456, "Harras und Diddo"], [4684, "Die alte Uhr"], [4971, "Bergmanns Abschiedsbrief"], [5257, "Mohrungen lässt Harras fallen"], [5435, "Pützchen findet den Brief"], [5583, "Eilers ist tot"], [5742, "Pützchen und die Peitsche"], [5858, "Harras und Oderbruch"], [6081, "Beginn 3. Akt"], [6282, "Verhör der zwei Arbeiter"], [6672, "Hartmann kommt zurück"], [6912, "Die Frage nach Gott"], [7093, "Annes Anklage"], [7511, "Oderbruchs Geständnis"], [7995, "Die Wurzel treffen"], [8092, "Des Teufels General"], [8143, "Die Uhr für Hartmann"], [8175, "Der letzte Flug"], [8278, "Die Meldung vom Unfall"]];
+const FN=[["Mitläufers?", "Mitläufer", "macht mit, ohne überzeugt zu sein"], ["Sabotage", "Sabotage", "heimliches Beschädigen"], ["Gestapo", "Gestapo", "geheime Polizei der Nazis"], ["SS", "SS", "Terrortruppe der Partei"], ["Exil", "Exil", "Leben auf der Flucht im Ausland"], ["NSDAP", "NSDAP", "Partei Hitlers"], ["Staffel", "Staffel", "Gruppe von Kampfflugzeugen"], ["Adjutant(?:en)?", "Adjutant", "Helfer eines Offiziers"], ["Zeitstück", "Zeitstück", "Drama über aktuelle Fragen"], ["[Aa]nalytisches Drama", "Analytisches Drama", "deckt Vergangenes auf"], ["Verfremdung", "Verfremdung", "soll Mitfühlen stören"], ["Gottesurteil", "Gottesurteil", "Gott soll entscheiden"], ["entartet", "Entartet", "Nazi-Wort für verbotene Kunst"], ["Extrablatt", "Extrablatt", "Sonderausgabe einer Zeitung"]];
+const hms=s=>{const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return (h?h+':'+String(m).padStart(2,'0'):m)+':'+String(x).padStart(2,'0')};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
+let sel=0,ans=Q.map(()=>-1);
+function show(k){sel=k;const s=S[k];
+ $('tb').innerHTML=S.map((x,i)=>`<button type="button" aria-pressed="${i===k}" data-k="${i}">${i+1} ${esc(x[1])}</button>`).join('');
+ $('p').innerHTML=`<h3>${esc(s[0])}</h3><p>${s[2]}</p><p><small>${s[3]}</small></p><a class="ts" data-t="${s[4]}" href="${V}${s[4]}">Ab ${hms(s[4])}</a>`;
+ document.querySelectorAll('#d .c').forEach(g=>g.classList.toggle('sel',+g.dataset.k===k));}
+$('tb').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.k)});
+document.querySelectorAll('#d .c').forEach(g=>{g.addEventListener('click',()=>show(+g.dataset.k));g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show(+g.dataset.k)}})});
+function drawG(){const q=$('gs').value.trim().toLowerCase();const r=G.filter(g=>!q||(g[0]+' '+g[2]).toLowerCase().includes(q));
+ $('gl').innerHTML=r.map(g=>`<div><b>${esc(g[0])}</b>${g[1]?`<span class="ar" lang="ar">${g[1]}</span>`:''}<br>${esc(g[2])}</div>`).join('');
+ $('gn').textContent=r.length?'':'Kein Begriff gefunden.';}
+$('gs').addEventListener('input',drawG);
+function drawQ(){$('qz').innerHTML=Q.map((q,i)=>`<fieldset><legend>${i+1}. ${esc(q[0])}</legend><div class="o">${q[1].map((o,j)=>`<button type="button" data-q="${i}" data-o="${j}" class="${ans[i]<0?'':j===q[2]?'ok':j===ans[i]?'bad':''}" ${ans[i]<0?'':'aria-disabled="true"'}>${esc(o)}</button>`).join('')}</div><p class="e">${ans[i]<0?'':(ans[i]===q[2]?'Richtig. ':'Nicht ganz. ')+esc(q[3])}</p></fieldset>`).join('');
+ const d=ans.filter(a=>a>=0).length,r=ans.filter((a,i)=>a===Q[i][2]).length;$('sc').textContent=d?`${r} von ${d} richtig`+(d===Q.length?(r===Q.length?'. Alles richtig, stark!':'. Gut gemacht!'):''):'';}
+$('qz').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.q;if(ans[i]>=0)return;ans[i]=+b.dataset.o;drawQ()});
+$('rs').addEventListener('click',()=>{ans=Q.map(()=>-1);drawQ()});
+$('t').innerHTML=T.map(t=>`<li><a class="ts" data-t="${t[0]}" href="${V}${t[0]}">${hms(t[0])}</a> ${esc(t[1])}</li>`).join('');
+{
+ const SKIP='script,style,b,summary,table,dt,.sb,.sk,svg,nav,h1,h2,h3,.ar,a,button,#p,#qz,#gl,#t,#tb,legend,label,.fu,.crumb,.zl b.j';
+ const sup=['¹','²','³','⁴','⁵','⁶','⁷','⁸','⁹'];
+ document.querySelectorAll('header,body>section').forEach(sec=>{
+  if(sec.id==='glossar'||sec.id==='quiz')return;
+  const used=new Set();
+  const walk=document.createTreeWalker(sec,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest(SKIP)||!n.nodeValue.trim()?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(walk.nextNode())nodes.push(walk.currentNode);
+  const groups=new Map();
+  for(const node of nodes){let cur=node;
+   while(cur){let best=null;
+    for(const [re,label,txt] of FN){if(used.has(label))continue;
+     const m=new RegExp(`(?<![\\p{L}'-])(${re})(?![\\p{L}-])`,'u').exec(cur.nodeValue);
+     if(m&&(!best||m.index<best.m.index))best={m,label,txt};}
+    if(!best)break;used.add(best.label);
+    const host=cur.parentElement.closest('p,li,blockquote,div');
+    if(!groups.has(host))groups.set(host,[]);const g=groups.get(host);g.push(best);
+    const mark=document.createElement('sup');mark.className='fn';mark.textContent=sup[g.length-1]||g.length;
+    const after=cur.splitText(best.m.index+best.m[0].length);cur.parentNode.insertBefore(mark,after);cur=after;}}
+  groups.forEach((g,host)=>{const el=document.createElement('small');el.className='fu';
+   el.innerHTML=g.map((x,i)=>`<span>${sup[i]||i+1} ${esc(x.label)}: ${esc(x.txt)}</span>`).join('');
+   if(host.matches('p,blockquote'))host.after(el);else host.appendChild(el);});
+ });
+}
+show(0);drawG();drawQ();
+// Hörspiel direkt auf der Seite abspielen
+const au=$('au'),sp=$('sp');let ziel=null;
+const springe=()=>{if(ziel!==null){au.currentTime=ziel;ziel=null}};
+au.addEventListener('loadedmetadata',springe);
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-t]');if(!a)return;e.preventDefault();
+ sp.hidden=false;ziel=+a.dataset.t;if(!au.src)au.src=V.split('#')[0];if(au.readyState>0)springe();
+ const p=au.play();if(p)p.catch(()=>{});});
+$('spz').addEventListener('click',()=>{au.pause();sp.hidden=true});
+}
+</script><script src="zurueck.js"></script></body></html>
