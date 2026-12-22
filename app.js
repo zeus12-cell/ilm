@@ -16,16 +16,21 @@
     return [...new Uint8Array(buf)].map(x => x.toString(16).padStart(2, '0')).join('');
   }
   const merkIcon = `<svg class="merk-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg>`;
+  // Eine Serie enthält entweder direkt Teile oder Gruppen mit Teilen (z. B. Matura → Bücher).
+  const teileVon = s => s.gruppen ? s.gruppen.flatMap(g => g.teile) : s.teile;
   function finde(datei) {
-    for (const b of D.bereiche) for (const s of b.serien) { const i = s.teile.findIndex(t => t.datei === datei); if (i >= 0) return { b, s, t: s.teile[i], i }; }
+    for (const b of D.bereiche) for (const s of b.serien) for (const l of s.gruppen || [s]) {
+      const i = l.teile.findIndex(t => t.datei === datei);
+      if (i >= 0) return { b, l, t: l.teile[i], i, pfad: `#/${b.id}/${s.id}${l === s ? '' : '/' + l.id}`, einzeln: l !== s };
+    }
   }
   function weiterKarten() {
     const l = lesezeichen();
     const eintraege = Object.entries(l).map(([datei, p]) => ({ datei, p, ort: finde(datei) })).filter(e => e.ort && offen(e.ort.b.id)).sort((a, b) => b.p.zeit - a.p.zeit).slice(0, 3);
     if (!eintraege.length) return '';
     return `<h2>Weiterlesen</h2>` + eintraege.map(({ datei, p, ort }) => `<div class="karte weiter" style="--farbe:${ort.b.farbe}">
-      <a class="zeile" href="${esc(datei)}#weiterlesen" data-zurueck="#/${ort.b.id}/${ort.s.id}"><span class="nr">${merkIcon}</span>
-        <div><h3>${esc(ort.t.titel)}</h3><p>${esc(ort.s.titel)} · Teil ${ort.i + 1}${p.abschnitt ? ' · ' + esc(p.abschnitt) : ''}</p></div></a>
+      <a class="zeile" href="${esc(datei)}#weiterlesen" data-zurueck="${esc(ort.pfad)}"><span class="nr">${merkIcon}</span>
+        <div><h3>${esc(ort.t.titel)}</h3><p>${esc(ort.l.titel)}${ort.einzeln ? '' : ` · Teil ${ort.i + 1}`}${p.abschnitt ? ' · ' + esc(p.abschnitt) : ''}</p></div></a>
       <button class="weg" type="button" data-weg="${esc(datei)}" aria-label="Lesezeichen entfernen">✕</button></div>`).join('');
   }
   const muster = `<svg class="muster" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="4"><rect x="20" y="20" width="60" height="60"/><rect x="20" y="20" width="60" height="60" transform="rotate(45 50 50)"/><circle cx="50" cy="50" r="14"/></g></svg>`;
@@ -44,7 +49,7 @@
   function start() {
     zeige(`<h1>Ilm</h1><p class="lead">Lernseiten zu Videos, in zwei Wissensbereichen.</p>` +
       D.bereiche.map(b => {
-        const n = b.serien.reduce((a, s) => a + s.teile.length, 0);
+        const n = b.serien.reduce((a, s) => a + teileVon(s).length, 0);
         return `<a class="karte bereich" style="--farbe:${b.farbe}" href="#/${b.id}">
           <span class="zahl">${n} ${n === 1 ? 'Lernseite' : 'Lernseiten'}</span>
           <span class="ar" aria-hidden="true">${esc(b.arabisch)}</span>${muster}
@@ -56,20 +61,6 @@
       try { localStorage.setItem('ilm-lesezeichen', JSON.stringify(l)); } catch {}
       start();
     }));
-  }
-
-  function bereich(b) {
-    const g = gelesen();
-    zeige(`<h1>${esc(b.titel)}</h1><p class="lead">${esc(b.untertitel)}</p><h2>Serien</h2>` +
-      b.serien.map(s => {
-        const fertig = s.teile.filter(t => g.includes(t.datei)).length;
-        const leer = !s.teile.length;
-        return `<a class="karte" style="--farbe:${b.farbe}" ${leer ? 'aria-disabled="true"' : `href="#/${b.id}/${s.id}"`}>
-          <div class="zeile"><span class="nr">${s.nummer}</span><div><h3>${esc(s.titel)}</h3><p>${esc(s.beschreibung)}</p></div>
-          ${leer ? '<span class="bald">Bald</span>' : '<span class="pfeil" aria-hidden="true">›</span>'}</div>
-          ${leer ? '' : `<div class="fortschritt" style="--p:${Math.round(100 * fertig / s.teile.length)}%" title="${fertig} von ${s.teile.length} gelesen"><i></i></div>`}
-        </a>`;
-      }).join(''), b.titel, { text: 'Ilm', ziel: '#/' });
   }
 
   function codeSeite(b) {
@@ -100,23 +91,49 @@
     });
   }
 
-  function serie(b, s) {
+  function ordner(b, x, ziel) {
+    const g = gelesen(); const teile = teileVon(x);
+    const fertig = teile.filter(t => g.includes(t.datei)).length;
+    const leer = !teile.length;
+    return `<a class="karte" style="--farbe:${b.farbe}" ${leer ? 'aria-disabled="true"' : `href="${esc(ziel)}"`}>
+      <div class="zeile"><span class="nr">${x.nummer}</span><div><h3>${esc(x.titel)}</h3><p>${esc(x.beschreibung)}</p></div>
+      ${leer ? '<span class="bald">Bald</span>' : '<span class="pfeil" aria-hidden="true">›</span>'}</div>
+      ${leer ? '' : `<div class="fortschritt" style="--p:${Math.round(100 * fertig / teile.length)}%" title="${fertig} von ${teile.length} gelesen"><i></i></div>`}
+    </a>`;
+  }
+
+  function bereich(b) {
+    zeige(`<h1>${esc(b.titel)}</h1><p class="lead">${esc(b.untertitel)}</p><h2>Serien</h2>` +
+      b.serien.map(s => ordner(b, s, `#/${b.id}/${s.id}`)).join(''), b.titel, { text: 'Ilm', ziel: '#/' });
+  }
+
+  function gruppen(b, s) {
+    zeige(`<h1>${esc(s.titel)}</h1><p class="lead">${esc(s.beschreibung)}</p>` +
+      s.gruppen.map(x => ordner(b, x, `#/${b.id}/${s.id}/${x.id}`)).join(''), s.titel, { text: b.titel, ziel: '#/' + b.id });
+  }
+
+  function liste(b, l, lead, zurueck) {
     const g = gelesen(); const lz = lesezeichen();
-    zeige(`<h1>${esc(s.titel)}</h1><p class="lead">Serie ${s.nummer} · ${s.teile.length} Teile</p>` +
-      s.teile.map((t, i) => `<a class="karte${g.includes(t.datei) ? ' erledigt' : ''}" style="--farbe:${b.farbe}" href="${esc(t.datei)}" data-datei="${esc(t.datei)}">
+    zeige(`<h1>${esc(l.titel)}</h1><p class="lead">${esc(lead)}</p>` +
+      l.teile.map((t, i) => `<a class="karte${g.includes(t.datei) ? ' erledigt' : ''}" style="--farbe:${b.farbe}" href="${esc(t.datei)}" data-datei="${esc(t.datei)}">
         <div class="zeile"><span class="nr">${g.includes(t.datei) ? '✓' : i + 1}</span><div><h3>${esc(t.titel)}</h3><p>${esc(t.kurz)}</p>${lz[t.datei] ? `<p class="merk">${merkIcon} Lesezeichen${lz[t.datei].abschnitt ? ': ' + esc(lz[t.datei].abschnitt) : ''}</p>` : ''}</div><span class="pfeil" aria-hidden="true">›</span></div></a>`).join(''),
-      s.titel, { text: b.titel, ziel: '#/' + b.id });
+      l.titel, zurueck);
     app.querySelectorAll('[data-datei]').forEach(a => a.addEventListener('click', () => {
-      const l = gelesen(); if (!l.includes(a.dataset.datei)) l.push(a.dataset.datei);
-      try { localStorage.setItem('ilm-gelesen', JSON.stringify(l)); sessionStorage.setItem('ilm-zurueck', location.hash); } catch {}
+      const gel = gelesen(); if (!gel.includes(a.dataset.datei)) gel.push(a.dataset.datei);
+      try { localStorage.setItem('ilm-gelesen', JSON.stringify(gel)); sessionStorage.setItem('ilm-zurueck', location.hash); } catch {}
     }));
   }
 
   function route() {
-    const [, bId, sId] = location.hash.replace(/^#/, '').split('/');
+    const [, bId, sId, gId] = location.hash.replace(/^#/, '').split('/');
     const b = D.bereiche.find(x => x.id === bId);
-    const s = b && b.serien.find(x => x.id === sId && x.teile.length);
-    if (b && !offen(b.id)) codeSeite(b); else if (s) serie(b, s); else if (b) bereich(b); else start();
+    const s = b && b.serien.find(x => x.id === sId && teileVon(x).length);
+    const g = s && s.gruppen && s.gruppen.find(x => x.id === gId && x.teile.length);
+    if (b && !offen(b.id)) codeSeite(b);
+    else if (g) liste(b, g, g.beschreibung, { text: s.titel, ziel: `#/${b.id}/${s.id}` });
+    else if (s && s.gruppen) gruppen(b, s);
+    else if (s) liste(b, s, `Serie ${s.nummer} · ${s.teile.length} Teile`, { text: b.titel, ziel: '#/' + b.id });
+    else if (b) bereich(b); else start();
   }
 
   function kante() { bar.style.setProperty('--edge', window.scrollY > 24 ? 1 : 0); }
