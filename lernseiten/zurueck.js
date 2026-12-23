@@ -1,4 +1,4 @@
-// Fügt jeder Lernseite einen Zurück-Knopf zur App und einen Lesezeichen-Knopf hinzu.
+// Fügt jeder Lernseite einen Zurück-Knopf zur App und einen Lesezeichen-Knopf hinzu und lädt das Markieren (markieren.js).
 (() => {
   const SCHLUESSEL = 'ilm-lesezeichen';
   const datei = 'lernseiten/' + decodeURIComponent(location.pathname.split('/').pop() || '');
@@ -45,6 +45,11 @@
   zur.textContent = '‹ Ilm';
   zur.setAttribute('aria-label', 'Zurück zur App');
   document.body.appendChild(zur);
+
+  // Markieren
+  const mark = document.createElement('script');
+  mark.src = 'markieren.js';
+  document.body.appendChild(mark);
 
   // Lesezeichen
   const ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z" fill="FILL" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>';
