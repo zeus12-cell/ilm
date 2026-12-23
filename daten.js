@@ -55,6 +55,20 @@ window.ILM = {
             { titel: "Die Abschiedspilgerfahrt", kurz: "Im Jahr 10 pilgert der Prophet zum einzigen Mal. Am Tag von Arafat hält er seine Abschiedspredigt über Leben, Besitz, Frauen, Koran und Sunna. Danach treten Lügenpropheten auf.", datei: "lernseiten/deen-sira-28.html", video: "https://www.youtube.com/watch?v=gxAEr3nNpwo" },
             { titel: "Der Tod des Propheten", kurz: "Die letzten Wochen des Propheten: seine Krankheit, die letzte Ansprache, Abu Bakr als Vorbeter, Fatima, seine letzten Worte und wie Abu Bakr die Gemeinschaft nach seinem Tod festhielt.", datei: "lernseiten/deen-sira-29.html", video: "https://www.youtube.com/watch?v=6IqnZ0gXVoI" }
           ]
+        },
+        {
+          id: "tafsir",
+          nummer: 3,
+          titel: "Tafsir des Quran",
+          beschreibung: "Eine Reise durch den Quran: jedes der 30 Dschuz einfach erklärt, nach der Vortragsreihe von Amen Dali.",
+          teile: [
+            { titel: "Al-Fatiha und der Beginn von al-Baqara", kurz: "Dschuz 1: Zuflucht und Basmala, die Mutter des Buches, Gläubige und Heuchler, Adam, die Kinder Israels, die Kuh und der Bau der Kaaba.", datei: "lernseiten/deen-tafsir-01.html", video: "https://www.youtube.com/watch?v=5-DqXgKFuKA" },
+            { titel: "Gebote für die Gemeinschaft: Gebet, Fasten, Pilgerfahrt", kurz: "Dschuz 2: Harut und Marut, die neue Gebetsrichtung, Geduld, Ramadan, die Pilgerfahrt und die Geschichte von Dawud und Dschalut.", datei: "lernseiten/deen-tafsir-02.html", video: "https://www.youtube.com/watch?v=KRCtHrBxAXs" },
+            { titel: "Der Thronvers, die Spende und die Familie Imran", kurz: "Dschuz 3: Ayat al-Kursi, drei Geschichten über Leben und Tod, Gleichnisse zur Spende, das Zinsverbot und der Anfang von Al Imran.", datei: "lernseiten/deen-tafsir-03.html", video: "https://www.youtube.com/watch?v=DlPd06doNKo" },
+            { titel: "Uhud, Vergebung und die Rechte in der Familie", kurz: "Dschuz 4: Das erste Gotteshaus, die Lehren aus der Schlacht von Uhud, Wettlauf zur Vergebung und der Beginn von an-Nisa mit Erbrecht und Ehe.", datei: "lernseiten/deen-tafsir-04.html", video: "https://www.youtube.com/watch?v=4H3f2vQsUes" },
+            { titel: "An-Nisa: Ehe, Gerechtigkeit und ehrliches Herz", kurz: "Dschuz 5: Verantwortung in der Ehe, der schwierige Vers 34, Rechte des Nachbarn, Vergebung, Gehorsam, Gebet bei Gefahr und die Zeichen der Heuchler.", datei: "lernseiten/deen-tafsir-05.html", video: "https://www.youtube.com/watch?v=zDZqqH1Rosg" },
+            { titel: "Al-Maida: die vollendete Religion", kurz: "Dschuz 6: Isa wurde nicht gekreuzigt, der Islam ist vollendet, dazu Speisen, die Waschung und die Geschichte der zwei Söhne Adams.", datei: "lernseiten/deen-tafsir-06.html", video: "https://www.youtube.com/watch?v=7CXTBgJIpTk" }
+          ]
         }
       ]
     },
