@@ -74,3 +74,17 @@ h2{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;
 .weg:active{background:var(--line)}
 .zeile p.merk{display:flex;align-items:center;gap:4px;margin-top:6px;font-size:14px;font-weight:600;color:var(--farbe)}
 .zeile p.merk .merk-icon{width:14px;height:14px}
+
+/* Eintrittscode */
+.code{text-align:center;padding-top:28px}
+.schloss{display:inline-grid;place-items:center;width:64px;height:64px;border-radius:20px;background:color-mix(in srgb,var(--farbe) 14%,transparent);margin-bottom:8px}
+.schloss svg{width:30px;height:30px;fill:none;stroke:var(--farbe);stroke-width:2;stroke-linecap:round}
+.code form{display:flex;gap:10px;max-width:340px;margin:0 auto}
+.code input{flex:1;min-height:52px;border-radius:16px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 22px/1 Figtree,system-ui,sans-serif;letter-spacing:.3em;text-align:center;padding:0 12px}
+.code input:focus{outline:3px solid color-mix(in srgb,var(--farbe) 45%,transparent);outline-offset:1px}
+.code button{min-height:52px;border:0;border-radius:16px;padding:0 20px;font-weight:700;color:#fff;background:var(--farbe);cursor:pointer;transition:transform .16s var(--ease-out)}
+.code button:active{transform:scale(.97)}
+.code-fehler{min-height:1.5em;margin-top:12px;color:#c2410c;font-weight:600}
+.wackeln{animation:wackeln .36s cubic-bezier(.36,.07,.19,.97)}
+@keyframes wackeln{20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
+@media (prefers-reduced-motion:reduce){.wackeln{animation:none}}
