@@ -93,6 +93,25 @@ window.ILM = {
             { titel: "Wer von euch handelt am besten?", kurz: "Dschuz 29: elf Suren über den Sinn der Prüfung, den Charakter des Propheten, Nuh, die Dschinn und das Gebet in der Nacht.", datei: "lernseiten/deen-tafsir-29.html", video: "https://www.youtube.com/watch?v=QX2tjjN5L6U" },
             { titel: "Kurze Suren, grosse Fragen", kurz: "Dschuz 30: 37 kurze Suren über den Jüngsten Tag, ehrliches Mass, die ruhige Seele und die Erleichterung in der Not.", datei: "lernseiten/deen-tafsir-30.html", video: "https://www.youtube.com/watch?v=33UH1oPyqE4" }
           ]
+        },
+        {
+          id: "erfolg",
+          nummer: 4,
+          titel: "10 Wege zum Erfolg",
+          beschreibung: "Was macht ein Leben wirklich erfolgreich? Eine Einführung und zehn Tipps, nach der Vortragsreihe von Ustadh Abdulrahman Hassan (AMAU).",
+          teile: [
+            { titel: "Was ist wirklicher Erfolg?", kurz: "Einführung: Uthman ist so in Gedanken, dass er einen Gruss überhört. Ihn beschäftigt die Frage, wie man gerettet wird.", datei: "lernseiten/deen-erfolg-01.html", video: "https://www.youtube.com/watch?v=yllfvu7ZpFs" },
+            { titel: "Tipp 1: Bete nur Allah an", kurz: "Tauhid ist die Grundlage von allem. Er rettet auf zwei Arten: vor dem Eintritt in die Hölle oder vor dem ewigen Bleiben darin.", datei: "lernseiten/deen-erfolg-02.html", video: "https://www.youtube.com/watch?v=2s90J6oOn78" },
+            { titel: "Tipp 2: Folge dem Weg des Propheten ﷺ", kurz: "Die Sunna ist wie die Arche von Nuh: Wer einsteigt, wird gerettet. Dafür brauchst du Wissen.", datei: "lernseiten/deen-erfolg-03.html", video: "https://www.youtube.com/watch?v=SS4a0kpSMJQ" },
+            { titel: "Tipp 3: Die Furcht, die dich schützt", kurz: "Ehrfurcht vor Allah und Taqwa: was sie bedeuten, wie man sie bekommt und warum Hoffnung und Liebe dazugehören.", datei: "lernseiten/deen-erfolg-04.html", video: "https://www.youtube.com/watch?v=uvclm373MKA" },
+            { titel: "Tipp 4: Hüte deine Zunge", kurz: "Ein Satz kann dich retten oder ruinieren. Sag Gutes oder schweig, denn der ganze Körper folgt der Zunge.", datei: "lernseiten/deen-erfolg-05.html", video: "https://www.youtube.com/watch?v=gDvvJ8nnDuM" },
+            { titel: "Tipp 5: Lauf vor der Fitna weg", kurz: "Bei Unfällen laufen alle hin. Bei Versuchungen sollst du weglaufen, auch wenn sie heute in deiner Hosentasche stecken.", datei: "lernseiten/deen-erfolg-06.html", video: "https://www.youtube.com/watch?v=RAWNzceRUd0" },
+            { titel: "Tipp 6: Bitte Allah um alles", kurz: "Dua ist der Schlüssel zu allem Guten. Nuh, Lut und Yunus baten um Rettung und bekamen sie. Dazu ein Bittgebet vor dem Schlafen.", datei: "lernseiten/deen-erfolg-07.html", video: "https://www.youtube.com/watch?v=rdzDlP56c-w" },
+            { titel: "Tipp 7: Kehr immer wieder um", kurz: "Tauba und Istighfar: Wie kann jemand untergehen, der die Rettung bei sich hat? Der Prophet ﷺ bat täglich um Vergebung.", datei: "lernseiten/deen-erfolg-08.html", video: "https://www.youtube.com/watch?v=XV0iWQguZp8" },
+            { titel: "Tipp 8: Sei nicht von dir selbst eingenommen", kurz: "Selbstgefälligkeit macht gute Taten kaputt. Umar und Abu Bakr waren sich nie zu sicher, und der Prophet ﷺ nahm Kritik an.", datei: "lernseiten/deen-erfolg-09.html", video: "https://www.youtube.com/watch?v=eNKnSX2Bgcg" },
+            { titel: "Tipp 9: Denk an den grossen Tag", kurz: "Wer an die Abrechnung denkt, bereitet sich vor. Drei Suren zeigen, woran sich die Geretteten erinnern.", datei: "lernseiten/deen-erfolg-10.html", video: "https://www.youtube.com/watch?v=u6MeVQbV_YQ" },
+            { titel: "Tipp 10: Ruf zum Guten, halt Schlechtes auf", kurz: "Wir sitzen alle im selben Boot. Wer zusieht, wie jemand ein Loch bohrt, geht mit unter.", datei: "lernseiten/deen-erfolg-11.html", video: "https://www.youtube.com/watch?v=aljiZAu10SU" }
+          ]
         }
       ]
     },
