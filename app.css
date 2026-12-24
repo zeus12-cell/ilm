@@ -75,14 +75,6 @@ h2{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;
 .zeile p.merk{display:flex;align-items:center;gap:4px;margin-top:6px;font-size:14px;font-weight:600;color:var(--farbe)}
 .zeile p.merk .merk-icon{width:14px;height:14px}
 
-/* Markierungen */
-.zitat{border-left:6px solid var(--stift,#ffe066)}
-.zitat[data-farbe=gruen]{--stift:#a5e8b0}
-.zitat[data-farbe=blau]{--stift:#a9d3ff}
-.zitat[data-farbe=rosa]{--stift:#ffb8d2}
-.zitat p{margin:0;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:5;overflow:hidden}
-.zitat small{display:block;margin-top:6px;font-size:14px;color:var(--muted)}
-
 /* Eintrittscode */
 .code{text-align:center;padding-top:28px}
 .schloss{display:inline-grid;place-items:center;width:64px;height:64px;border-radius:20px;background:color-mix(in srgb,var(--farbe) 14%,transparent);margin-bottom:8px}

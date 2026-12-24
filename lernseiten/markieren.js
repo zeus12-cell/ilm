@@ -1,8 +1,7 @@
 // Textstellen in den Lernseiten mit Farbe markieren. Wird von zurueck.js geladen.
-// Die Seite selbst wird nicht verändert (CSS Custom Highlight API). Gespeichert wird der markierte Text
+// Der Text wird dafür direkt in der Seite in <ilm-mark> eingefasst. Gespeichert wird der markierte Text
 // mit etwas Umgebung, damit eine Markierung auch nach kleinen Textänderungen wiedergefunden wird.
 (() => {
-  if (!window.CSS || !CSS.highlights || !window.Highlight) return;
   const SCHLUESSEL = 'ilm-markierungen';
   const FARBEN = { gelb: ['Gelb', '#ffe066'], gruen: ['Grün', '#a5e8b0'], blau: ['Blau', '#a9d3ff'], rosa: ['Rosa', '#ffb8d2'] };
   const UMGEBUNG = 40;
@@ -16,7 +15,9 @@
   }
 
   const stil = document.createElement('style');
-  stil.textContent = Object.entries(FARBEN).map(([id, [, f]]) => `::highlight(ilm-${id}){background-color:${f};color:#121a33}`).join('\n') + `
+  stil.textContent = Object.entries(FARBEN).map(([id, [, f]]) => `ilm-mark[data-farbe=${id}]{background:${f};color:#121a33}`).join('\n') + `
+ilm-mark{border-radius:3px;-webkit-box-decoration-break:clone;box-decoration-break:clone;cursor:pointer;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ilm-mark sup.fn,ilm-mark .ts{color:inherit}
 .ilm-farben{position:fixed;z-index:10001;left:50%;transform:translateX(-50%);bottom:calc(70px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:2px;padding:4px 8px;border-radius:99px;
   color:#fff;background:rgba(18,26,51,.92);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:0 10px 30px rgba(0,0,0,.3);-webkit-user-select:none;user-select:none;touch-action:manipulation}
 .ilm-farben[hidden]{display:none}
@@ -71,22 +72,6 @@
     return a >= 0 && b > a ? [a, b] : null;
   }
 
-  // Pro Textknoten ein Bereich, damit nur Text gefärbt wird und keine ganzen Kästen
-  function bereiche(s, [a, b]) {
-    const liste = [];
-    for (let k = a; k < b;) {
-      const nr = s.von[k]; let e = k;
-      while (e + 1 < b && s.von[e + 1] === nr) e++;
-      if (s.text.slice(k, e + 1).trim()) {
-        const r = document.createRange();
-        r.setStart(s.knoten[nr], s.stelle[k]); r.setEnd(s.knoten[nr], s.stelle[e] + 1);
-        liste.push(r);
-      }
-      k = e + 1;
-    }
-    return liste;
-  }
-
   const gleichHinten = (x, y) => { let i = 0; while (i < x.length && i < y.length && x[x.length - 1 - i] === y[y.length - 1 - i]) i++; return i; };
   const gleichVorne = (x, y) => { let i = 0; while (i < x.length && i < y.length && x[i] === y[i]) i++; return i; };
   function stellen(text, suche) {
@@ -126,33 +111,38 @@
   }
 
   let seite, gemalt = [];
+  const beobachter = new MutationObserver(aenderung);
   function male() {
+    beobachter.disconnect();
+    // Alte Einfassungen lösen, dann alles neu einfassen
+    const eltern = new Set();
+    document.querySelectorAll('ilm-mark,ilm-text').forEach(e => { eltern.add(e.parentNode); e.replaceWith(...e.childNodes); });
+    eltern.forEach(e => e.normalize());
     seite = lies();
-    gemalt = hier().map(m => { const ort = finde(seite, m); return ort && { m, ort, r: bereiche(seite, ort) }; }).filter(Boolean);
-    for (const f in FARBEN) {
-      const h = new Highlight();
-      gemalt.forEach(g => { if (g.m.farbe === f) g.r.forEach(r => h.add(r)); });
-      CSS.highlights.set('ilm-' + f, h);
+    gemalt = hier().map(m => ({ m, ort: finde(seite, m) })).filter(g => g.ort);
+    const wer = []; // zu jedem Zeichen die Markierung, die oben liegt
+    for (const g of gemalt) for (let k = g.ort[0]; k < g.ort[1]; k++) wer[k] = g.m;
+    // Von hinten nach vorne, damit die vorderen Stellen im selben Textknoten gültig bleiben
+    for (let e = seite.text.length - 1; e >= 0; e--) {
+      if (!wer[e]) continue;
+      let a = e;
+      while (a > 0 && wer[a - 1] === wer[e] && seite.von[a - 1] === seite.von[e]) a--;
+      if (seite.text.slice(a, e + 1).trim()) {
+        const n = seite.knoten[seite.von[e]];
+        // In Flex- und Grid-Kästen würde geteilter Text auseinanderfallen: zuerst als Ganzes einfassen.
+        if (/flex|grid/.test(getComputedStyle(n.parentElement).display)) { const t = document.createElement('ilm-text'); n.replaceWith(t); t.append(n); }
+        const teil = n.splitText(seite.stelle[a]);
+        teil.splitText(seite.stelle[e] + 1 - seite.stelle[a]);
+        const mark = document.createElement('ilm-mark');
+        mark.dataset.id = wer[e].id; mark.dataset.farbe = wer[e].farbe;
+        teil.replaceWith(mark); mark.append(teil);
+      }
+      e = a;
     }
-  }
-
-  // Lesbarer Text für die Übersicht: ohne Fussnotenzahlen, mit Abstand zwischen Absätzen
-  const block = n => n.parentElement.closest('p,li,h1,h2,h3,h4,td,th,small,blockquote,cite,figcaption,summary,div,section');
-  function lesbar(s, ort) {
-    let t = '', vorher = null;
-    for (const r of bereiche(s, ort)) {
-      const n = r.startContainer;
-      if (n.parentElement.closest('sup.fn')) continue;
-      if (vorher && vorher !== block(n)) t += ' ';
-      t += r.toString(); vorher = block(n);
-    }
-    return t.replace(/\s+/g, ' ').trim();
-  }
-  function abschnitt(n) {
-    const h = n.parentElement.closest('section')?.querySelector('h2');
-    if (!h) return '';
-    const k = h.cloneNode(true); k.querySelectorAll('sup').forEach(x => x.remove());
-    return k.textContent.trim();
+    // Leere Textreste vom Teilen entfernen
+    document.querySelectorAll('ilm-mark').forEach(m => [m.previousSibling, m.nextSibling].forEach(n => { if (n && n.nodeType === 3 && !n.data) n.remove(); }));
+    seite = lies();
+    beobachter.observe(document.body, { childList: true, characterData: true, subtree: true });
   }
 
   function markiere([a, b], farbe) {
@@ -167,8 +157,7 @@
     const s = seite;
     const neu = {
       id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), farbe, text: s.text.slice(a, b), pos: a,
-      vor: s.text.slice(Math.max(0, a - UMGEBUNG), a), nach: s.text.slice(b, b + UMGEBUNG),
-      zeig: lesbar(s, [a, b]).slice(0, 400), abschnitt: abschnitt(s.knoten[s.von[a]]), zeit: Date.now()
+      vor: s.text.slice(Math.max(0, a - UMGEBUNG), a), nach: s.text.slice(b, b + UMGEBUNG), zeit: Date.now()
     };
     speichere([...hier().filter(m => !entfernt.has(m.id)), neu]);
     male();
@@ -230,8 +219,8 @@
   document.addEventListener('pointerup', e => {
     const s = start; start = null;
     if (!s || Date.now() - s.zeit > 500 || Math.hypot(e.clientX - s.x, e.clientY - s.y) > 10 || !getSelection().isCollapsed) return;
-    const treffer = e.target.closest('a,button,summary,input,label') ? null :
-      [...gemalt].reverse().find(g => g.r.some(r => [...r.getClientRects()].some(q => e.clientX >= q.left - 4 && e.clientX <= q.right + 4 && e.clientY >= q.top - 5 && e.clientY <= q.bottom + 5)));
+    const mark = e.target.closest('ilm-mark');
+    const treffer = mark && !mark.closest('a,button,summary,label') && gemalt.find(g => g.m.id === mark.dataset.id);
     if (!treffer) { if (aktiv) zu(); return; }
     auswahl = null; aktiv = treffer.m;
     zeige({ top: e.clientY, bottom: e.clientY });
@@ -240,24 +229,10 @@
 
   // Manche Teile der Seite (Reiter, Quiz) werden neu aufgebaut: dann neu einfärben
   let plan = 0;
-  new MutationObserver(l => {
+  function aenderung(l) {
     if (plan || l.every(x => { const el = x.target.nodeType === 1 ? x.target : x.target.parentElement; return !el || el.closest(EIGENE + ',svg') || [...x.addedNodes, ...x.removedNodes].some(n => n.matches?.(EIGENE)); })) return;
-    plan = setTimeout(() => { plan = 0; male(); }, 150);
-  }).observe(document.body, { childList: true, characterData: true, subtree: true });
+    plan = setTimeout(() => { plan = 0; if (hier().length) male(); }, 150);
+  }
   addEventListener('storage', e => { if (e.key === SCHLUESSEL) male(); });
   male();
-
-  // Aus der Übersicht in der App direkt zur Markierung springen
-  const ziel = location.hash.match(/^#markierung-(\w+)$/);
-  if (ziel) {
-    history.replaceState(null, '', location.pathname + location.search);
-    const los = () => setTimeout(() => {
-      const g = gemalt.find(x => x.m.id === ziel[1]);
-      if (!g) { melde('Diese Stelle wurde im Text geändert'); return; }
-      for (let d = g.r[0].startContainer.parentElement.closest('details'); d; d = d.parentElement.closest('details')) d.open = true;
-      const glatt = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
-      scrollTo({ top: scrollY + g.r[0].getBoundingClientRect().top - innerHeight * .3, behavior: glatt });
-    }, 60);
-    if (document.readyState === 'complete') los(); else addEventListener('load', los, { once: true });
-  }
 })();

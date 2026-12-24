@@ -8,7 +8,6 @@
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const gelesen = () => { try { return JSON.parse(localStorage.getItem('ilm-gelesen') || '[]'); } catch { return []; } };
   const lesezeichen = () => { try { return JSON.parse(localStorage.getItem('ilm-lesezeichen') || '{}'); } catch { return {}; } };
-  const markierungen = () => { try { return JSON.parse(localStorage.getItem('ilm-markierungen') || '{}'); } catch { return {}; } };
   // Bereiche mit Eintrittscode: SHA-256 des Codes (der Code selbst steht nirgends im Code).
   const SPERRE = { dunya: '0de85a4ff2246df816f4d5b07974c9ae1d0dcd16cf50b1e450a70097511099cf' };
   const offen = id => { if (!SPERRE[id]) return true; try { return localStorage.getItem('ilm-offen-' + id) === SPERRE[id]; } catch { return false; } };
@@ -34,23 +33,6 @@
         <div><h3>${esc(ort.t.titel)}</h3><p>${esc(ort.l.titel)}${ort.einzeln ? '' : ` · Teil ${ort.i + 1}`}${p.abschnitt ? ' · ' + esc(p.abschnitt) : ''}</p></div></a>
       <button class="weg" type="button" data-weg="${esc(datei)}" aria-label="Lesezeichen entfernen">✕</button></div>`).join('');
   }
-  // Markierte Textstellen, nach Lernseite geordnet (zuletzt markierte Seite zuerst)
-  const markierteSeiten = () => Object.entries(markierungen()).map(([datei, m]) => ({ datei, m, ort: finde(datei) }))
-    .filter(e => e.m.length && e.ort && offen(e.ort.b.id)).sort((a, b) => Math.max(...b.m.map(x => x.zeit)) - Math.max(...a.m.map(x => x.zeit)));
-  const stiftIcon = `<svg class="merk-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 3.5l5 5L11 18H6v-5zM4 20h16v2H4z"/></svg>`;
-  function markierKarte() {
-    const n = markierteSeiten().reduce((a, e) => a + e.m.length, 0);
-    return n ? `<h2>Markiert</h2><a class="karte" style="--farbe:#1f3fbf" href="#/markierungen"><div class="zeile"><span class="nr">${stiftIcon}</span>
-      <div><h3>Meine Markierungen</h3><p>${n} ${n === 1 ? 'Textstelle' : 'Textstellen'}</p></div><span class="pfeil" aria-hidden="true">›</span></div></a>` : '';
-  }
-  function markierSeite() {
-    const seiten = markierteSeiten();
-    zeige(`<h1>Meine Markierungen</h1><p class="lead">${seiten.length ? 'Tippe auf eine Stelle, um sie in der Lernseite zu öffnen.' : 'Noch nichts markiert. Wähle in einer Lernseite Text aus und tippe auf eine Farbe.'}</p>` +
-      seiten.map(({ datei, m, ort }) => `<h2>${esc(ort.t.titel)}</h2>` + [...m].sort((a, b) => a.pos - b.pos).map(x =>
-        `<a class="karte zitat" data-farbe="${esc(x.farbe)}" href="${esc(datei)}#markierung-${esc(x.id)}"><p>${esc(x.zeig)}</p>${x.abschnitt ? `<small>${esc(x.abschnitt)}</small>` : ''}</a>`).join('')).join(''),
-      'Markierungen', { text: 'Ilm', ziel: '#/' });
-    app.querySelectorAll('.zitat').forEach(a => a.addEventListener('click', () => { try { sessionStorage.setItem('ilm-zurueck', '#/markierungen'); } catch {} }));
-  }
   const muster = `<svg class="muster" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="4"><rect x="20" y="20" width="60" height="60"/><rect x="20" y="20" width="60" height="60" transform="rotate(45 50 50)"/><circle cx="50" cy="50" r="14"/></g></svg>`;
   let tiefe = 0;
 
@@ -72,7 +54,7 @@
           <span class="zahl">${n} ${n === 1 ? 'Lernseite' : 'Lernseiten'}</span>
           <span class="ar" aria-hidden="true">${esc(b.arabisch)}</span>${muster}
           <h3>${esc(b.titel)}</h3><p>${esc(b.untertitel)}</p></a>`;
-      }).join('') + weiterKarten() + markierKarte() + `<p class="fuss">Neue Lernseiten erscheinen hier automatisch.</p>`, 'Ilm');
+      }).join('') + weiterKarten() + `<p class="fuss">Neue Lernseiten erscheinen hier automatisch.</p>`, 'Ilm');
     app.querySelectorAll('[data-zurueck]').forEach(a => a.addEventListener('click', () => { try { sessionStorage.setItem('ilm-zurueck', a.dataset.zurueck); } catch {} }));
     app.querySelectorAll('[data-weg]').forEach(k => k.addEventListener('click', () => {
       const l = lesezeichen(); delete l[k.dataset.weg];
@@ -147,8 +129,7 @@
     const b = D.bereiche.find(x => x.id === bId);
     const s = b && b.serien.find(x => x.id === sId && teileVon(x).length);
     const g = s && s.gruppen && s.gruppen.find(x => x.id === gId && x.teile.length);
-    if (bId === 'markierungen') markierSeite();
-    else if (b && !offen(b.id)) codeSeite(b);
+    if (b && !offen(b.id)) codeSeite(b);
     else if (g) liste(b, g, g.beschreibung, { text: s.titel, ziel: `#/${b.id}/${s.id}` });
     else if (s && s.gruppen) gruppen(b, s);
     else if (s) liste(b, s, `Serie ${s.nummer} · ${s.teile.length} Teile`, { text: b.titel, ziel: '#/' + b.id });
