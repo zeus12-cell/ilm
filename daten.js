@@ -124,7 +124,8 @@ window.ILM = {
               titel: "Bücher",
               beschreibung: "Handlung, Figuren und Analyse für die mündliche Prüfung.",
               teile: [
-                { titel: "Des Teufels General", kurz: "Carl Zuckmayer: General Harras zwischen Flugleidenschaft, Mitschuld und Gewissen.", datei: "lernseiten/dunya-matura-des-teufels-general.html" }
+                { titel: "Des Teufels General", kurz: "Carl Zuckmayer: General Harras zwischen Flugleidenschaft, Mitschuld und Gewissen.", datei: "lernseiten/dunya-matura-des-teufels-general.html" },
+                { titel: "Kleider machen Leute", kurz: "Gottfried Keller: Ein armer Schneider wird für einen Grafen gehalten.", datei: "lernseiten/dunya-matura-kleider-machen-leute.html" }
               ]
             }
           ]
