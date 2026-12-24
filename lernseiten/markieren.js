@@ -182,7 +182,7 @@
     '<button type="button" class="loeschen">Löschen</button>';
   document.body.appendChild(leiste);
   const loeschen = leiste.querySelector('.loeschen');
-  let auswahl = null, aktiv = null, gedrueckt = false;
+  let auswahl = null, aktiv = null;
 
   function zeige(rechteck) {
     leiste.querySelectorAll('[data-farbe]').forEach(k => k.setAttribute('aria-pressed', !!aktiv && aktiv.farbe === k.dataset.farbe));
@@ -193,7 +193,6 @@
   function zu() { leiste.hidden = true; auswahl = aktiv = null; }
 
   function pruefe() {
-    if (gedrueckt) return;
     const sel = getSelection();
     const r = sel.rangeCount && !sel.isCollapsed ? sel.getRangeAt(0) : null;
     const ort = r && ausAuswahl(seite = lies(), r);
@@ -204,13 +203,7 @@
   let warte;
   document.addEventListener('selectionchange', () => { clearTimeout(warte); warte = setTimeout(pruefe, 200); });
 
-  // Auswahl beim Tippen auf die Leiste behalten
-  leiste.addEventListener('pointerdown', () => { gedrueckt = true; });
-  leiste.addEventListener('mousedown', e => e.preventDefault());
-  for (const t of ['pointerup', 'pointercancel']) addEventListener(t, () => { if (gedrueckt) setTimeout(() => { gedrueckt = false; pruefe(); }, 400); });
-
-  leiste.addEventListener('click', e => {
-    const k = e.target.closest('button'); if (!k) return;
+  function waehle(k) {
     if (aktiv) {
       const id = aktiv.id;
       speichere(k === loeschen ? hier().filter(m => m.id !== id) : hier().map(m => m.id === id ? { ...m, farbe: k.dataset.farbe } : m));
@@ -220,12 +213,25 @@
       getSelection().removeAllRanges();
     }
     zu();
-  });
+  }
+  // Schon beim Berühren reagieren, nicht erst beim Klick: Auf dem iPhone hebt ein Tippen zuerst die Auswahl auf,
+  // und der Klick kommt dann oft gar nicht mehr an. preventDefault hält die Auswahl und verhindert einen Klick darunter.
+  const druecke = e => { e.preventDefault(); const k = e.target.closest('button'); if (k) waehle(k); };
+  leiste.addEventListener('touchstart', druecke, { passive: false });
+  leiste.addEventListener('mousedown', druecke);
+  leiste.addEventListener('click', e => { const k = e.target.closest('button'); if (k && !leiste.hidden) waehle(k); }); // Tastatur, VoiceOver
 
-  document.addEventListener('click', e => {
-    if (e.target.closest('.ilm-farben') || !getSelection().isCollapsed) return;
+  // Tippen auf eine Markierung. Nicht über click: Den löst das iPhone auf normalem Text nicht aus.
+  let start = null;
+  document.addEventListener('pointerdown', e => {
+    start = e.isPrimary && getSelection().isCollapsed && !e.target.closest(EIGENE) ? { x: e.clientX, y: e.clientY, zeit: Date.now() } : null;
+  });
+  document.addEventListener('pointercancel', () => { start = null; });
+  document.addEventListener('pointerup', e => {
+    const s = start; start = null;
+    if (!s || Date.now() - s.zeit > 500 || Math.hypot(e.clientX - s.x, e.clientY - s.y) > 10 || !getSelection().isCollapsed) return;
     const treffer = e.target.closest('a,button,summary,input,label') ? null :
-      [...gemalt].reverse().find(g => g.r.some(r => [...r.getClientRects()].some(q => e.clientX >= q.left && e.clientX <= q.right && e.clientY >= q.top - 3 && e.clientY <= q.bottom + 3)));
+      [...gemalt].reverse().find(g => g.r.some(r => [...r.getClientRects()].some(q => e.clientX >= q.left - 4 && e.clientX <= q.right + 4 && e.clientY >= q.top - 5 && e.clientY <= q.bottom + 5)));
     if (!treffer) { if (aktiv) zu(); return; }
     auswahl = null; aktiv = treffer.m;
     zeige({ top: e.clientY, bottom: e.clientY });
