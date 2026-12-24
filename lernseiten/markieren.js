@@ -172,10 +172,12 @@ ilm-mark sup.fn,ilm-mark .ts{color:inherit}
   document.body.appendChild(leiste);
   const loeschen = leiste.querySelector('.loeschen');
   let auswahl = null, aktiv = null;
+  // Markierungen, die in der aktuellen Auswahl liegen
+  const inAuswahl = () => auswahl ? gemalt.filter(g => g.ort[0] < auswahl[1] && g.ort[1] > auswahl[0]).map(g => g.m.id) : [];
 
   function zeige(rechteck) {
     leiste.querySelectorAll('[data-farbe]').forEach(k => k.setAttribute('aria-pressed', !!aktiv && aktiv.farbe === k.dataset.farbe));
-    loeschen.style.display = aktiv ? '' : 'none';
+    loeschen.style.display = aktiv || inAuswahl().length ? '' : 'none';
     leiste.hidden = false;
     leiste.classList.toggle('oben', rechteck.bottom > innerHeight - 130 && rechteck.top > 130);
   }
@@ -197,6 +199,10 @@ ilm-mark sup.fn,ilm-mark .ts{color:inherit}
       const id = aktiv.id;
       speichere(k === loeschen ? hier().filter(m => m.id !== id) : hier().map(m => m.id === id ? { ...m, farbe: k.dataset.farbe } : m));
       male();
+    } else if (auswahl && k === loeschen) {
+      const weg = inAuswahl();
+      speichere(hier().filter(m => !weg.includes(m.id)));
+      male(); getSelection().removeAllRanges();
     } else if (auswahl) {
       male(); markiere(auswahl, k.dataset.farbe);
       getSelection().removeAllRanges();
