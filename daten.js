@@ -112,6 +112,106 @@ window.ILM = {
             { titel: "Tipp 9: Denk an den grossen Tag", kurz: "Wer an die Abrechnung denkt, bereitet sich vor. Drei Suren zeigen, woran sich die Geretteten erinnern.", datei: "lernseiten/deen-erfolg-10.html", video: "https://www.youtube.com/watch?v=u6MeVQbV_YQ" },
             { titel: "Tipp 10: Ruf zum Guten, halt Schlechtes auf", kurz: "Wir sitzen alle im selben Boot. Wer zusieht, wie jemand ein Loch bohrt, geht mit unter.", datei: "lernseiten/deen-erfolg-11.html", video: "https://www.youtube.com/watch?v=aljiZAu10SU" }
           ]
+        },
+        {
+          id: "namen",
+          nummer: 5,
+          titel: "Die Namen Allahs",
+          beschreibung: "Allahs schönste Namen einzeln erklärt und was sie für dein Leben bedeuten, nach den Vorträgen von Amen Dali.",
+          gruppen: [
+            {
+              id: "grundlagen",
+              nummer: 1,
+              titel: "Einführung und Grundlagen",
+              beschreibung: "Warum wir Allahs Namen lernen, wie viele es sind und wie man Ihn damit anbetet.",
+              teile: [
+                { titel: "Warum wir Allahs Namen lernen", kurz: "Das wichtigste Wissen überhaupt, drei Stufen des Kennens, die Zahl 99 und Regeln, woher die Namen kommen.", datei: "lernseiten/deen-namen-01.html", video: "https://www.youtube.com/watch?v=qU5d3VA32cw" },
+                { titel: "Der Lobenswürdige und der Dankbare", kurz: "Warum wir Allah auch in schweren Zeiten loben, und warum Er Sich für kleine gute Taten gross bedankt.", datei: "lernseiten/deen-namen-54.html", video: "https://www.youtube.com/watch?v=_nxNz6QdpN4" },
+                { titel: "Licht, Reinheit und Wahrheit", kurz: "An-Nur, Al-Hayiyy, At-Tayyib und Al-Haqq: Was der Lichtvers über dein Herz sagt und warum erhobene Hände nicht leer bleiben.", datei: "lernseiten/deen-namen-55.html", video: "https://www.youtube.com/watch?v=2d0J68dfSYw" },
+                { titel: "Der Erste und der Letzte", kurz: "Allah lebt und stirbt nie. Er war vor allem und bleibt nach allem. Und wer ist der Erste, an den du bei Sorgen denkst?", datei: "lernseiten/deen-namen-56.html", video: "https://www.youtube.com/watch?v=4WnPLO9yBgQ" },
+                { titel: "Der dir Frieden und Schutz gibt", kurz: "Sechs Namen für unruhige Zeiten: vom ersten Bus in der Kette bis zum Satz «Bewahre Allah, dann bewahrt Er dich».", datei: "lernseiten/deen-namen-57.html", video: "https://www.youtube.com/watch?v=3C0cpOo3LkA" },
+                { titel: "Allah genügt: Helfer, Sachwalter, Bürge", kurz: "Eine Geldsumme im schwimmenden Holz, ein Prophet im Feuer und die Frage, warum Hilfe manchmal spät kommt.", datei: "lernseiten/deen-namen-58.html", video: "https://www.youtube.com/watch?v=aEo8r13hiQw" }
+              ]
+            },
+            {
+              id: "der-eine",
+              nummer: 2,
+              titel: "Der eine Herr und König",
+              beschreibung: "Allah, Al-Wahid, Ar-Rabb, Al-Malik, As-Samad, der Erste und der Letzte.",
+              teile: [
+                { titel: "Allah: der Name, der alles umfasst", kurz: "Woher das Wort Allah kommt, was «Allahumma» heisst und welcher Name der gewaltigste ist.", datei: "lernseiten/deen-namen-02.html", video: "https://www.youtube.com/watch?v=L2sisd0PlBw" },
+                { titel: "Der Eine, der Einzige, der Einmalige", kurz: "Al-Wahid, Al-Ahad und Al-Witr: drei ähnliche Namen, ihre feinen Unterschiede und was sie für dein Herz bedeuten.", datei: "lernseiten/deen-namen-03.html", video: "https://www.youtube.com/watch?v=HylEZTWZ_qw" },
+                { titel: "Ar-Rabb: der Herr, der dich erzieht", kurz: "Warum fast alle Propheten mit «mein Herr» beten, das beste Bittgebet um Vergebung und zwei Arten der Fürsorge.", datei: "lernseiten/deen-namen-04.html", video: "https://www.youtube.com/watch?v=_bg2gHuCiVM" },
+                { titel: "Der König, dem alles gehört", kurz: "Al-Malik, Al-Maalik, Al-Maliek und As-Sayyid: König, Besitzer und Gebieter, und was das für deinen Gehorsam heisst.", datei: "lernseiten/deen-namen-05.html", video: "https://www.youtube.com/watch?v=CMMd9X82Img" },
+                { titel: "As-Samad: Alle brauchen Ihn, Er braucht niemanden", kurz: "Ein Name, der nur einmal im Koran steht, und eine kurze Sure, die so viel wert ist wie ein Drittel des Korans.", datei: "lernseiten/deen-namen-59.html", video: "https://www.youtube.com/watch?v=dGbEs4e1C7Q" }
+              ]
+            },
+            {
+              id: "barmherzigkeit",
+              nummer: 3,
+              titel: "Barmherzigkeit und Liebe",
+              beschreibung: "Ar-Rahman, Ar-Rauf, Al-Wadud, Al-Halim, Al-Latif, Ar-Rafiq und weitere.",
+              teile: [
+                { titel: "Ar-Rahman und Ar-Rahim: zwei Namen der Gnade", kurz: "Woher die zwei Namen kommen, wie sie sich unterscheiden und warum Allah eine verborgene Sünde gern verdeckt.", datei: "lernseiten/deen-namen-06.html", video: "https://www.youtube.com/watch?v=LD6p7UETv0M" }
+              ]
+            },
+            {
+              id: "vergebung",
+              nummer: 4,
+              titel: "Vergebung und Reue",
+              beschreibung: "Al-Ghafur, Al-Afuww und At-Tawwab.",
+              teile: [
+                { titel: "Al-Afuww: Er wischt die Spuren weg", kurz: "Allah verzeiht, obwohl Er strafen könnte. Wie auch du verzeihen lernst, und warum das keine Schwäche ist.", datei: "lernseiten/deen-namen-16.html", video: "https://www.youtube.com/watch?v=fQtQYILBeec" },
+                { titel: "At-Tawwab: Reue beginnt bei Allah", kurz: "Bevor du bereust, hat Allah dir schon die Tür geöffnet. Und Er nimmt deine Rückkehr an, immer wieder.", datei: "lernseiten/deen-namen-17.html", video: "https://www.youtube.com/watch?v=of8YL86rPfI" },
+                { titel: "As-Sittir: der Vorhang vor deinen Fehlern", kurz: "Wie echte Reue geht, ob Propheten Fehler machten, und warum Allah deine Sünden vor anderen verbirgt.", datei: "lernseiten/deen-namen-18.html", video: "https://www.youtube.com/watch?v=VN9a7cDC_ws" }
+              ]
+            },
+            {
+              id: "grosszuegigkeit",
+              nummer: 5,
+              titel: "Grosszügigkeit und Versorgung",
+              beschreibung: "Al-Karim, Al-Wahhab, Ar-Razzaq, Al-Mannan, Al-Fattah und weitere.",
+              teile: [
+                { titel: "Al-Muqit: Nahrung für Körper und Seele", kurz: "Dein Bauch meldet sich, wenn er leer ist. Deine Seele auch? Ein Name über Brot, Koran und kleine Schritte.", datei: "lernseiten/deen-namen-65.html", video: "https://www.youtube.com/watch?v=llf7evgXUk4" },
+                { titel: "Der Türen öffnet und Kranke heilt", kurz: "Al-Fattah öffnet verschlossene Türen und entscheidet gerecht. Asch-Schafi heilt, und warum du trotzdem zum Arzt gehst.", datei: "lernseiten/deen-namen-60.html", video: "https://www.youtube.com/watch?v=0NzOGDJkZRs" },
+                { titel: "Er hält zurück und Er gibt", kurz: "Eine geschlossene und eine offene Hand: zwei Namen, die man zusammen nennt. Und was steigende Preise damit zu tun haben.", datei: "lernseiten/deen-namen-66.html", video: "https://www.youtube.com/watch?v=CnyJXT0NPoE" },
+                { titel: "Warum habe ich nicht mehr?", kurz: "Jeder hat 100 Prozent bekommen, nur anders verteilt. Und die Hand der Vergebung ist Tag und Nacht ausgestreckt.", datei: "lernseiten/deen-namen-67.html", video: "https://www.youtube.com/watch?v=Ww5GYhDvXek" }
+              ]
+            },
+            {
+              id: "schoepfung",
+              nummer: 6,
+              titel: "Schöpfung und Wissen",
+              beschreibung: "Al-Khaliq, Al-Bari, Al-Musawwir und Al-Alim.",
+              teile: [
+
+              ]
+            },
+            {
+              id: "macht",
+              nummer: 7,
+              titel: "Macht und Grösse",
+              beschreibung: "Al-Aziz, Al-Qawiyy, Al-Majid, Al-Kabir, Al-Azim, Al-Jabbar und weitere.",
+              teile: [
+                { titel: "Al-Qawiyy: Es gibt keine Kraft ausser durch Allah", kurz: "Was Stärke von Fähigkeit unterscheidet, und warum ein kurzer Satz ein Schatz des Paradieses ist.", datei: "lernseiten/deen-namen-35.html", video: "https://www.youtube.com/watch?v=ZVLG9eHEUtI" },
+                { titel: "Al-Muhaymin: Er wacht über alles", kurz: "Allah weiss alles, kann alles und sorgt für alle. Warum das Mut macht, zeigen Ibrahim im Feuer und Musa im Fluss.", datei: "lernseiten/deen-namen-43.html", video: "https://www.youtube.com/watch?v=wHcYmmjn6UM" },
+                { titel: "Der Höchste: warum du dich tief verneigst", kurz: "Al-Aliyy, Al-A’la und Al-Mutaali: drei Arten von Erhabenheit, und was sie mit deiner Niederwerfung zu tun haben.", datei: "lernseiten/deen-namen-44.html", video: "https://www.youtube.com/watch?v=7In7XNrBvxs" }
+              ]
+            },
+            {
+              id: "leitung",
+              nummer: 8,
+              titel: "Heilung, Leitung und Abrechnung",
+              beschreibung: "Asch-Schafi, Al-Hadi, Al-Mubin, Al-Hasib und Ad-Dayyan.",
+              teile: [
+                { titel: "Gesund und krank: übe, solange es dir gut geht", kurz: "Was Ayyub in 18 Jahren Krankheit lehrt, wann Behandlung Pflicht ist und warum du jetzt trainieren solltest.", datei: "lernseiten/deen-namen-61.html", video: "https://www.youtube.com/watch?v=msgl7FtS7I8" },
+                { titel: "Al-Hadi: Er zeigt dir den Weg und nimmt dich mit", kurz: "Vom Atmen eines Babys bis zum Tor des Paradieses: vier Arten, wie Allah leitet. Und warum du den ersten Schritt machst.", datei: "lernseiten/deen-namen-62.html", video: "https://www.youtube.com/watch?v=2UxHbry7-sw" },
+                { titel: "Al-Mubin: Er lässt dich nicht im Dunkeln", kurz: "Allah ist deutlich, und Er macht deutlich. Ein Name über klare Zeichen, klare Bücher und faire Regeln für alle, die nichts wussten.", datei: "lernseiten/deen-namen-63.html", video: "https://www.youtube.com/watch?v=ox2qE3yUUj0" },
+                { titel: "Al-Hasib: Er zählt alles, und Er genügt dir", kurz: "Ein Name mit zwei Seiten: Er zählt jede Tat, sogar einen Gruss. Und Er zählt jede Träne und ist genug für dich.", datei: "lernseiten/deen-namen-64.html", video: "https://www.youtube.com/watch?v=T-vYMxnKYm4" },
+                { titel: "Ad-Dayyan: So wie du mit anderen umgehst", kurz: "Der letzte Name der Reihe: Allah gibt jedem sein Recht. Was du anderen tust, kommt zu dir zurück.", datei: "lernseiten/deen-namen-68.html", video: "https://www.youtube.com/watch?v=lw1MXqRes28" }
+              ]
+            }
+          ]
         }
       ]
     },
