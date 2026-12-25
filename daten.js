@@ -157,10 +157,14 @@ window.ILM = {
               beschreibung: "Ar-Rahman, Ar-Rauf, Al-Wadud, Al-Halim, Al-Latif, Ar-Rafiq und weitere.",
               teile: [
                 { titel: "Ar-Rahman und Ar-Rahim: zwei Namen der Gnade", kurz: "Woher die zwei Namen kommen, wie sie sich unterscheiden und warum Allah eine verborgene Sünde gern verdeckt.", datei: "lernseiten/deen-namen-06.html", video: "https://www.youtube.com/watch?v=LD6p7UETv0M" },
+                { titel: "Allahs Gnade ist grösser als Sein Zorn", kurz: "Welche Namen neben Ar-Rahim stehen, was die hundert Teile der Gnade sind und warum niemand aufgeben soll.", datei: "lernseiten/deen-namen-07.html", video: "https://www.youtube.com/watch?v=XD6pC0dewaI" },
+                { titel: "Ar-Raʾuf: die zarteste Form der Gnade", kurz: "Was Erbarmen von Gnade unterscheidet, warum eine Prüfung weh tun darf und wie man Gaben wirklich geniesst.", datei: "lernseiten/deen-namen-08.html", video: "https://www.youtube.com/watch?v=SEApAYbLmnk" },
                 { titel: "Al-Wadud: Er liebt und wird geliebt", kurz: "Wen Allah liebt, wen nicht, wie man Seine Liebe gewinnt und welche Arten von Liebe es gibt.", datei: "lernseiten/deen-namen-09.html", video: "https://www.youtube.com/watch?v=fPrL0Akzwgk" },
+                { titel: "Al-Wadud: Wie der Glaube süss wird", kurz: "Drei Dinge, die den Glauben süss machen, wie Liebe vom Himmel auf die Erde kommt und worum der Prophet ﷺ bat.", datei: "lernseiten/deen-namen-10.html", video: "https://www.youtube.com/watch?v=6TzKOHKOTSw" },
                 { titel: "Al-Halim: Er könnte sofort strafen und wartet", kurz: "Allah sieht jede Sünde und lässt dir trotzdem Zeit. Was das bedeutet und wie du selbst nachsichtig wirst.", datei: "lernseiten/deen-namen-11.html", video: "https://www.youtube.com/watch?v=dIw23Kd7mjU" },
                 { titel: "Al-Latif: Gutes auf Wegen, die du nicht siehst", kurz: "Allah kennt das Feinste und führt dich sanft zum Guten. Oft merkst du es erst viel später.", datei: "lernseiten/deen-namen-12.html", video: "https://www.youtube.com/watch?v=iXQZJ1Z-Y8U" },
                 { titel: "Der Feinfühlige: Vertrauen wie beim besten Arzt", kurz: "Eine Predigt über Al-Latif. Wer weiss, dass Allah jedes Detail kennt und gütig ist, bleibt auch in Prüfungen ruhig.", datei: "lernseiten/deen-namen-52.html", video: "https://www.youtube.com/watch?v=YwXShrOl5OE" },
+                { titel: "Ar-Rafiq: Sanft erreicht man mehr", kurz: "Warum Allah die Sanftmut liebt, wie Musa mit Pharao reden sollte und was das für Familie und Alltag heisst.", datei: "lernseiten/deen-namen-13.html", video: "https://www.youtube.com/watch?v=r24JQtw9dDE" },
                 { titel: "Al-Hannan: Liebevoller als eine Mutter", kurz: "Ist Al-Hannan ein Name Allahs? Wie Gelehrte das prüfen, und wie Wissen über Allah dein Herz bewegt.", datei: "lernseiten/deen-namen-14.html", video: "https://www.youtube.com/watch?v=mHn3p-sNNb0" },
                 { titel: "Al-Hayiyy: Er lässt deine Hände nicht leer", kurz: "Allah weist erhobene Hände nicht ab. Und Er liebt es, wenn wir Schamgefühl haben, auch wenn uns keiner sieht.", datei: "lernseiten/deen-namen-50.html", video: "https://www.youtube.com/watch?v=L3juP-xiRnU" }
               ]
@@ -171,6 +175,7 @@ window.ILM = {
               titel: "Vergebung und Reue",
               beschreibung: "Al-Ghafur, Al-Afuww und At-Tawwab.",
               teile: [
+                { titel: "Drei Namen der Vergebung", kurz: "Warum es für Vergebung mehrere Namen gibt, was zudecken von löschen unterscheidet und wie man von einer Sünde loskommt.", datei: "lernseiten/deen-namen-15.html", video: "https://www.youtube.com/watch?v=SdLHDLwjRIc" },
                 { titel: "Drei Namen, drei Antworten: die Vergebung Allahs", kurz: "Warum hat Allah für eine Eigenschaft mehrere Namen? Weil jeder Name eine Frage deines Herzens beantwortet.", datei: "lernseiten/deen-namen-49.html", video: "https://www.youtube.com/watch?v=MZLYatD7ozc" },
                 { titel: "Al-Afuww: Er wischt die Spuren weg", kurz: "Allah verzeiht, obwohl Er strafen könnte. Wie auch du verzeihen lernst, und warum das keine Schwäche ist.", datei: "lernseiten/deen-namen-16.html", video: "https://www.youtube.com/watch?v=fQtQYILBeec" },
                 { titel: "At-Tawwab: Reue beginnt bei Allah", kurz: "Bevor du bereust, hat Allah dir schon die Tür geöffnet. Und Er nimmt deine Rückkehr an, immer wieder.", datei: "lernseiten/deen-namen-17.html", video: "https://www.youtube.com/watch?v=of8YL86rPfI" },
