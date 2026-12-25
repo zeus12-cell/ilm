@@ -211,6 +211,7 @@ window.ILM = {
                 { titel: "Ad-Dayyan: So wie du mit anderen umgehst", kurz: "Der letzte Name der Reihe: Allah gibt jedem sein Recht. Was du anderen tust, kommt zu dir zurück.", datei: "lernseiten/deen-namen-68.html", video: "https://www.youtube.com/watch?v=lw1MXqRes28" }
               ]
             }
+          ]
         },
         {
           id: "zweifel",
