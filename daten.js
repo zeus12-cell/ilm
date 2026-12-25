@@ -130,7 +130,9 @@ window.ILM = {
                 { titel: "Licht, Reinheit und Wahrheit", kurz: "An-Nur, Al-Hayiyy, At-Tayyib und Al-Haqq: Was der Lichtvers über dein Herz sagt und warum erhobene Hände nicht leer bleiben.", datei: "lernseiten/deen-namen-55.html", video: "https://www.youtube.com/watch?v=2d0J68dfSYw" },
                 { titel: "Der Erste und der Letzte", kurz: "Allah lebt und stirbt nie. Er war vor allem und bleibt nach allem. Und wer ist der Erste, an den du bei Sorgen denkst?", datei: "lernseiten/deen-namen-56.html", video: "https://www.youtube.com/watch?v=4WnPLO9yBgQ" },
                 { titel: "Der dir Frieden und Schutz gibt", kurz: "Sechs Namen für unruhige Zeiten: vom ersten Bus in der Kette bis zum Satz «Bewahre Allah, dann bewahrt Er dich».", datei: "lernseiten/deen-namen-57.html", video: "https://www.youtube.com/watch?v=3C0cpOo3LkA" },
-                { titel: "Allah genügt: Helfer, Sachwalter, Bürge", kurz: "Eine Geldsumme im schwimmenden Holz, ein Prophet im Feuer und die Frage, warum Hilfe manchmal spät kommt.", datei: "lernseiten/deen-namen-58.html", video: "https://www.youtube.com/watch?v=aEo8r13hiQw" }
+                { titel: "Allah genügt: Helfer, Sachwalter, Bürge", kurz: "Eine Geldsumme im schwimmenden Holz, ein Prophet im Feuer und die Frage, warum Hilfe manchmal spät kommt.", datei: "lernseiten/deen-namen-58.html", video: "https://www.youtube.com/watch?v=aEo8r13hiQw" },
+                { titel: "Allah mit Seinen Namen anbeten", kurz: "Nach dem Ramadan braucht das Herz eine neue Aufgabe. Die schönste: Allah durch Seine Namen kennenlernen.", datei: "lernseiten/deen-namen-47.html", video: "https://www.youtube.com/watch?v=uwRz5b4hH4A" },
+                { titel: "Der gewaltigste Name Allahs", kurz: "Ein Name, mit dem Bitten erhört werden. Welcher ist es? Drei Antworten und ein guter Rat.", datei: "lernseiten/deen-namen-48.html", video: "https://www.youtube.com/watch?v=nRjIM4rz7lo" }
               ]
             },
             {
@@ -143,7 +145,8 @@ window.ILM = {
                 { titel: "Der Eine, der Einzige, der Einmalige", kurz: "Al-Wahid, Al-Ahad und Al-Witr: drei ähnliche Namen, ihre feinen Unterschiede und was sie für dein Herz bedeuten.", datei: "lernseiten/deen-namen-03.html", video: "https://www.youtube.com/watch?v=HylEZTWZ_qw" },
                 { titel: "Ar-Rabb: der Herr, der dich erzieht", kurz: "Warum fast alle Propheten mit «mein Herr» beten, das beste Bittgebet um Vergebung und zwei Arten der Fürsorge.", datei: "lernseiten/deen-namen-04.html", video: "https://www.youtube.com/watch?v=_bg2gHuCiVM" },
                 { titel: "Der König, dem alles gehört", kurz: "Al-Malik, Al-Maalik, Al-Maliek und As-Sayyid: König, Besitzer und Gebieter, und was das für deinen Gehorsam heisst.", datei: "lernseiten/deen-namen-05.html", video: "https://www.youtube.com/watch?v=CMMd9X82Img" },
-                { titel: "As-Samad: Alle brauchen Ihn, Er braucht niemanden", kurz: "Ein Name, der nur einmal im Koran steht, und eine kurze Sure, die so viel wert ist wie ein Drittel des Korans.", datei: "lernseiten/deen-namen-59.html", video: "https://www.youtube.com/watch?v=dGbEs4e1C7Q" }
+                { titel: "As-Samad: Alle brauchen Ihn, Er braucht niemanden", kurz: "Ein Name, der nur einmal im Koran steht, und eine kurze Sure, die so viel wert ist wie ein Drittel des Korans.", datei: "lernseiten/deen-namen-59.html", video: "https://www.youtube.com/watch?v=dGbEs4e1C7Q" },
+                { titel: "Der Erste und der Letzte: An wen denkst du zuerst?", kurz: "Vor Allah war nichts, nach Ihm ist nichts. Was das für deine Entscheidungen und Sorgen bedeutet.", datei: "lernseiten/deen-namen-51.html", video: "https://www.youtube.com/watch?v=UZXwYfRQcdk" }
               ]
             },
             {
@@ -156,7 +159,8 @@ window.ILM = {
                 { titel: "Al-Wadud: Er liebt und wird geliebt", kurz: "Wen Allah liebt, wen nicht, wie man Seine Liebe gewinnt und welche Arten von Liebe es gibt.", datei: "lernseiten/deen-namen-09.html", video: "https://www.youtube.com/watch?v=fPrL0Akzwgk" },
                 { titel: "Al-Halim: Er könnte sofort strafen und wartet", kurz: "Allah sieht jede Sünde und lässt dir trotzdem Zeit. Was das bedeutet und wie du selbst nachsichtig wirst.", datei: "lernseiten/deen-namen-11.html", video: "https://www.youtube.com/watch?v=dIw23Kd7mjU" },
                 { titel: "Al-Latif: Gutes auf Wegen, die du nicht siehst", kurz: "Allah kennt das Feinste und führt dich sanft zum Guten. Oft merkst du es erst viel später.", datei: "lernseiten/deen-namen-12.html", video: "https://www.youtube.com/watch?v=iXQZJ1Z-Y8U" },
-                { titel: "Al-Hannan: Liebevoller als eine Mutter", kurz: "Ist Al-Hannan ein Name Allahs? Wie Gelehrte das prüfen, und wie Wissen über Allah dein Herz bewegt.", datei: "lernseiten/deen-namen-14.html", video: "https://www.youtube.com/watch?v=mHn3p-sNNb0" }
+                { titel: "Al-Hannan: Liebevoller als eine Mutter", kurz: "Ist Al-Hannan ein Name Allahs? Wie Gelehrte das prüfen, und wie Wissen über Allah dein Herz bewegt.", datei: "lernseiten/deen-namen-14.html", video: "https://www.youtube.com/watch?v=mHn3p-sNNb0" },
+                { titel: "Al-Hayiyy: Er lässt deine Hände nicht leer", kurz: "Allah weist erhobene Hände nicht ab. Und Er liebt es, wenn wir Schamgefühl haben, auch wenn uns keiner sieht.", datei: "lernseiten/deen-namen-50.html", video: "https://www.youtube.com/watch?v=L3juP-xiRnU" }
               ]
             },
             {
@@ -165,6 +169,7 @@ window.ILM = {
               titel: "Vergebung und Reue",
               beschreibung: "Al-Ghafur, Al-Afuww und At-Tawwab.",
               teile: [
+                { titel: "Drei Namen, drei Antworten: die Vergebung Allahs", kurz: "Warum hat Allah für eine Eigenschaft mehrere Namen? Weil jeder Name eine Frage deines Herzens beantwortet.", datei: "lernseiten/deen-namen-49.html", video: "https://www.youtube.com/watch?v=MZLYatD7ozc" },
                 { titel: "Al-Afuww: Er wischt die Spuren weg", kurz: "Allah verzeiht, obwohl Er strafen könnte. Wie auch du verzeihen lernst, und warum das keine Schwäche ist.", datei: "lernseiten/deen-namen-16.html", video: "https://www.youtube.com/watch?v=fQtQYILBeec" },
                 { titel: "At-Tawwab: Reue beginnt bei Allah", kurz: "Bevor du bereust, hat Allah dir schon die Tür geöffnet. Und Er nimmt deine Rückkehr an, immer wieder.", datei: "lernseiten/deen-namen-17.html", video: "https://www.youtube.com/watch?v=of8YL86rPfI" },
                 { titel: "As-Sittir: der Vorhang vor deinen Fehlern", kurz: "Wie echte Reue geht, ob Propheten Fehler machten, und warum Allah deine Sünden vor anderen verbirgt.", datei: "lernseiten/deen-namen-18.html", video: "https://www.youtube.com/watch?v=VN9a7cDC_ws" }
