@@ -112,6 +112,25 @@ window.ILM = {
             { titel: "Tipp 9: Denk an den grossen Tag", kurz: "Wer an die Abrechnung denkt, bereitet sich vor. Drei Suren zeigen, woran sich die Geretteten erinnern.", datei: "lernseiten/deen-erfolg-10.html", video: "https://www.youtube.com/watch?v=u6MeVQbV_YQ" },
             { titel: "Tipp 10: Ruf zum Guten, halt Schlechtes auf", kurz: "Wir sitzen alle im selben Boot. Wer zusieht, wie jemand ein Loch bohrt, geht mit unter.", datei: "lernseiten/deen-erfolg-11.html", video: "https://www.youtube.com/watch?v=aljiZAu10SU" }
           ]
+        },
+        {
+          id: "zweifel",
+          nummer: 6,
+          titel: "Ohne Zweifel",
+          beschreibung: "Woher kommen Zweifel am Glauben, und was hilft dagegen? Eine Einführung und zehn Folgen, nach der Reihe «No Doubt» von Hamza Tzortzis (Sapience Institute).",
+          teile: [
+            { titel: "Worum es geht: vom Zweifel zur Gewissheit", kurz: "Der Trailer zur Reihe: Zweifel ist wie ein Riss im Fundament. Zehn Strategien sollen helfen, festen Boden zu finden.", datei: "lernseiten/deen-zweifel-01.html", video: "https://www.youtube.com/watch?v=U7cv7FW2sEM" },
+            { titel: "Folge 1: Durch welche Brille schaust du?", kurz: "Gewissheit wächst in drei Stufen, wie beim Honig: hören, sehen, schmecken. Und jeder Mensch schaut durch eine Weltanschauung.", datei: "lernseiten/deen-zweifel-02.html", video: "https://www.youtube.com/watch?v=Hisv46EpNts" },
+            { titel: "Folge 2: Sei wachsam und füttere nicht jeden Gedanken", kurz: "Die ersten zwei Strategien: Merke, was in dein Herz kommt. Und gib nicht jedem Gedanken Aufmerksamkeit, denn manches Feuer geht ohne Luft aus.", datei: "lernseiten/deen-zweifel-03.html", video: "https://www.youtube.com/watch?v=xwpwYUhnbWA" },
+            { titel: "Folge 3: Frage, Zweifel oder Einflüsterung?", kurz: "Drei Dinge sehen ähnlich aus und brauchen doch etwas ganz anderes. Mit einem einfachen Test findest du heraus, was es ist.", datei: "lernseiten/deen-zweifel-04.html", video: "https://www.youtube.com/watch?v=iMjE4np_IeY" },
+            { titel: "Folge 4: Der Boden, in dem dein Glaube wächst", kurz: "Dein Iman ist wie ein Samen. Freunde und Bildschirm sind der Boden. Sogar ein Hund wurde geehrt, weil er bei guten Menschen war.", datei: "lernseiten/deen-zweifel-05.html", video: "https://www.youtube.com/watch?v=QmaOKcLoUDM" },
+            { titel: "Folge 5: Der Rost auf dem Herzen", kurz: "Der Code stimmt, aber das Schloss ist verrostet. Woher der Rost kommt und welche sieben Mittel das Herz wieder zum Glänzen bringen.", datei: "lernseiten/deen-zweifel-06.html", video: "https://www.youtube.com/watch?v=_fTVE6iKceo" },
+            { titel: "Folge 6: Geh näher ran und denk gründlich nach", kurz: "Ein Schatten macht Angst, bis du näher gehst und einen Schneemann siehst. Drei Fragen helfen dir, jede laute Behauptung zu prüfen.", datei: "lernseiten/deen-zweifel-07.html", video: "https://www.youtube.com/watch?v=0PnSqKF1CZ0" },
+            { titel: "Folge 7: Mach das Licht an: Wissen", kurz: "Eine Bibliothek im Dunkeln nützt nichts. Wissen ist das Licht, das viele Zweifel verschwinden lässt, zum Beispiel beim Erbrecht.", datei: "lernseiten/deen-zweifel-08.html", video: "https://www.youtube.com/watch?v=tK9SmZs_ubE" },
+            { titel: "Folge 8: Hab den Mut zu fragen", kurz: "Wer sich verlaufen hat, darf nach dem Weg fragen. Auch die Gefährten stellten schwierige Fragen, und sogar Musa lernte von einem anderen.", datei: "lernseiten/deen-zweifel-09.html", video: "https://www.youtube.com/watch?v=o_-rRCRCa3s" },
+            { titel: "Folge 9: Schmerz und sein Sinn", kurz: "Zwei Menschen erleben denselben Verlust. Einer zerbricht, einer findet Halt. Es geht darum, welche Bedeutung wir dem Schmerz geben.", datei: "lernseiten/deen-zweifel-10.html", video: "https://www.youtube.com/watch?v=tXPf6sKByCA" },
+            { titel: "Folge 10: Die letzte Strategie ist ein Bittgebet", kurz: "Neun Strategien nützen nichts ohne Allahs Hilfe. Darum endet die Reihe mit Dua und mit sechs Bittgebeten für ein festes Herz.", datei: "lernseiten/deen-zweifel-11.html", video: "https://www.youtube.com/watch?v=_KpAerF92VY" }
+          ]
         }
       ]
     },
