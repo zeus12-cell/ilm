@@ -146,7 +146,8 @@ window.ILM = {
                 { titel: "Ar-Rabb: der Herr, der dich erzieht", kurz: "Warum fast alle Propheten mit «mein Herr» beten, das beste Bittgebet um Vergebung und zwei Arten der Fürsorge.", datei: "lernseiten/deen-namen-04.html", video: "https://www.youtube.com/watch?v=_bg2gHuCiVM" },
                 { titel: "Der König, dem alles gehört", kurz: "Al-Malik, Al-Maalik, Al-Maliek und As-Sayyid: König, Besitzer und Gebieter, und was das für deinen Gehorsam heisst.", datei: "lernseiten/deen-namen-05.html", video: "https://www.youtube.com/watch?v=CMMd9X82Img" },
                 { titel: "As-Samad: Alle brauchen Ihn, Er braucht niemanden", kurz: "Ein Name, der nur einmal im Koran steht, und eine kurze Sure, die so viel wert ist wie ein Drittel des Korans.", datei: "lernseiten/deen-namen-59.html", video: "https://www.youtube.com/watch?v=dGbEs4e1C7Q" },
-                { titel: "Der Erste und der Letzte: An wen denkst du zuerst?", kurz: "Vor Allah war nichts, nach Ihm ist nichts. Was das für deine Entscheidungen und Sorgen bedeutet.", datei: "lernseiten/deen-namen-51.html", video: "https://www.youtube.com/watch?v=UZXwYfRQcdk" }
+                { titel: "Der Erste und der Letzte: An wen denkst du zuerst?", kurz: "Vor Allah war nichts, nach Ihm ist nichts. Was das für deine Entscheidungen und Sorgen bedeutet.", datei: "lernseiten/deen-namen-51.html", video: "https://www.youtube.com/watch?v=UZXwYfRQcdk" },
+                { titel: "Der Offenbare und der Verborgene", kurz: "Niemand sieht Allah, und doch ist Er näher als alles andere. Zwei Namen, die zusammengehören.", datei: "lernseiten/deen-namen-53.html", video: "https://www.youtube.com/watch?v=AnJor8oxo4I" }
               ]
             },
             {
@@ -159,6 +160,7 @@ window.ILM = {
                 { titel: "Al-Wadud: Er liebt und wird geliebt", kurz: "Wen Allah liebt, wen nicht, wie man Seine Liebe gewinnt und welche Arten von Liebe es gibt.", datei: "lernseiten/deen-namen-09.html", video: "https://www.youtube.com/watch?v=fPrL0Akzwgk" },
                 { titel: "Al-Halim: Er könnte sofort strafen und wartet", kurz: "Allah sieht jede Sünde und lässt dir trotzdem Zeit. Was das bedeutet und wie du selbst nachsichtig wirst.", datei: "lernseiten/deen-namen-11.html", video: "https://www.youtube.com/watch?v=dIw23Kd7mjU" },
                 { titel: "Al-Latif: Gutes auf Wegen, die du nicht siehst", kurz: "Allah kennt das Feinste und führt dich sanft zum Guten. Oft merkst du es erst viel später.", datei: "lernseiten/deen-namen-12.html", video: "https://www.youtube.com/watch?v=iXQZJ1Z-Y8U" },
+                { titel: "Der Feinfühlige: Vertrauen wie beim besten Arzt", kurz: "Eine Predigt über Al-Latif. Wer weiss, dass Allah jedes Detail kennt und gütig ist, bleibt auch in Prüfungen ruhig.", datei: "lernseiten/deen-namen-52.html", video: "https://www.youtube.com/watch?v=YwXShrOl5OE" },
                 { titel: "Al-Hannan: Liebevoller als eine Mutter", kurz: "Ist Al-Hannan ein Name Allahs? Wie Gelehrte das prüfen, und wie Wissen über Allah dein Herz bewegt.", datei: "lernseiten/deen-namen-14.html", video: "https://www.youtube.com/watch?v=mHn3p-sNNb0" },
                 { titel: "Al-Hayiyy: Er lässt deine Hände nicht leer", kurz: "Allah weist erhobene Hände nicht ab. Und Er liebt es, wenn wir Schamgefühl haben, auch wenn uns keiner sieht.", datei: "lernseiten/deen-namen-50.html", video: "https://www.youtube.com/watch?v=L3juP-xiRnU" }
               ]
