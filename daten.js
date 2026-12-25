@@ -152,7 +152,10 @@ window.ILM = {
               titel: "Barmherzigkeit und Liebe",
               beschreibung: "Ar-Rahman, Ar-Rauf, Al-Wadud, Al-Halim, Al-Latif, Ar-Rafiq und weitere.",
               teile: [
-                { titel: "Ar-Rahman und Ar-Rahim: zwei Namen der Gnade", kurz: "Woher die zwei Namen kommen, wie sie sich unterscheiden und warum Allah eine verborgene Sünde gern verdeckt.", datei: "lernseiten/deen-namen-06.html", video: "https://www.youtube.com/watch?v=LD6p7UETv0M" }
+                { titel: "Ar-Rahman und Ar-Rahim: zwei Namen der Gnade", kurz: "Woher die zwei Namen kommen, wie sie sich unterscheiden und warum Allah eine verborgene Sünde gern verdeckt.", datei: "lernseiten/deen-namen-06.html", video: "https://www.youtube.com/watch?v=LD6p7UETv0M" },
+                { titel: "Al-Halim: Er könnte sofort strafen und wartet", kurz: "Allah sieht jede Sünde und lässt dir trotzdem Zeit. Was das bedeutet und wie du selbst nachsichtig wirst.", datei: "lernseiten/deen-namen-11.html", video: "https://www.youtube.com/watch?v=dIw23Kd7mjU" },
+                { titel: "Al-Latif: Gutes auf Wegen, die du nicht siehst", kurz: "Allah kennt das Feinste und führt dich sanft zum Guten. Oft merkst du es erst viel später.", datei: "lernseiten/deen-namen-12.html", video: "https://www.youtube.com/watch?v=iXQZJ1Z-Y8U" },
+                { titel: "Al-Hannan: Liebevoller als eine Mutter", kurz: "Ist Al-Hannan ein Name Allahs? Wie Gelehrte das prüfen, und wie Wissen über Allah dein Herz bewegt.", datei: "lernseiten/deen-namen-14.html", video: "https://www.youtube.com/watch?v=mHn3p-sNNb0" }
               ]
             },
             {
@@ -193,7 +196,9 @@ window.ILM = {
               titel: "Macht und Grösse",
               beschreibung: "Al-Aziz, Al-Qawiyy, Al-Majid, Al-Kabir, Al-Azim, Al-Jabbar und weitere.",
               teile: [
+                { titel: "Al-Aziz: Wer gibt dir wirklich Würde?", kurz: "Allah ist mächtig und unbesiegbar. Wer Ehre sucht, findet sie bei Ihm und nicht bei Autos oder Marken.", datei: "lernseiten/deen-namen-34.html", video: "https://www.youtube.com/watch?v=moVtXqrqS9M" },
                 { titel: "Al-Qawiyy: Es gibt keine Kraft ausser durch Allah", kurz: "Was Stärke von Fähigkeit unterscheidet, und warum ein kurzer Satz ein Schatz des Paradieses ist.", datei: "lernseiten/deen-namen-35.html", video: "https://www.youtube.com/watch?v=ZVLG9eHEUtI" },
+                { titel: "Al-Mutakabbir: Warum nur Allah so gross sein darf", kurz: "Bei Allah ist Grösse ein Lob, beim Menschen ist Hochmut eine Krankheit. Wie man sie erkennt und heilt.", datei: "lernseiten/deen-namen-41.html", video: "https://www.youtube.com/watch?v=6CTed62tsTA" },
                 { titel: "Al-Muhaymin: Er wacht über alles", kurz: "Allah weiss alles, kann alles und sorgt für alle. Warum das Mut macht, zeigen Ibrahim im Feuer und Musa im Fluss.", datei: "lernseiten/deen-namen-43.html", video: "https://www.youtube.com/watch?v=wHcYmmjn6UM" },
                 { titel: "Der Höchste: warum du dich tief verneigst", kurz: "Al-Aliyy, Al-A’la und Al-Mutaali: drei Arten von Erhabenheit, und was sie mit deiner Niederwerfung zu tun haben.", datei: "lernseiten/deen-namen-44.html", video: "https://www.youtube.com/watch?v=7In7XNrBvxs" }
               ]
