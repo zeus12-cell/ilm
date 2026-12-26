@@ -181,7 +181,7 @@ $('qz').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)re
 $('rs').addEventListener('click',()=>{ans=Q.map(()=>-1);drawQ()});
 $('t').innerHTML=T.map(t=>`<li><a class="ts" href="${V}${t[0]}s">${hms(t[0])}</a> ${esc(t[1])}</li>`).join('');
 {
- const SKIP='script,style,svg,nav,h1,h2,h3,.ar,a,button,#p,#qz,#gl,#t,#tb,legend,label,.fu,.crumb,.pers b,.zl b.j';
+ const SKIP='script,style,svg,nav,h1,h2,h3,.ar,a,button,#p,#qz,#gl,#t,#tb,legend,label,.nam,.fu,.crumb,.pers b,.zl b.j';
  const sup=['¹','²','³','⁴','⁵','⁶','⁷','⁸','⁹'];
  document.querySelectorAll('header,body>section').forEach(sec=>{
   if(sec.id==='glossar'||sec.id==='quiz')return;

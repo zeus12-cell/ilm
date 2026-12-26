@@ -210,7 +210,11 @@ window.ILM = {
               titel: "Schöpfung und Wissen",
               beschreibung: "Al-Khaliq, Al-Bari, Al-Musawwir und Al-Alim.",
               teile: [
-
+                { titel: "Fünf Namen für den Schöpfer", kurz: "Planen, hervorbringen, gestalten: Warum es für das Erschaffen mehr als ein Wort braucht.", datei: "lernseiten/deen-namen-29.html", video: "https://www.youtube.com/watch?v=_2rjMhVGm8E" },
+                { titel: "Woher wissen wir, dass es Allah gibt?", kurz: "Ein Ball, der nie geworfen wird, ein Sturm auf dem Schrottplatz und ein Baby. Fünf Argumente zum Mitdenken.", datei: "lernseiten/deen-namen-30.html", video: "https://www.youtube.com/watch?v=o7_TbvB7B8Q" },
+                { titel: "Al-Musawwir: Er hat dich schön gestaltet", kurz: "Wer etwas baut, kennt die Anleitung. Und was heisst es, dass Adam «nach seiner Gestalt» erschaffen wurde?", datei: "lernseiten/deen-namen-31.html", video: "https://www.youtube.com/watch?v=FbcbKG_26tY" },
+                { titel: "Al-Alim: Kein Blatt fällt, ohne dass Er es weiss", kurz: "Gestern, heute, morgen und sogar das, was nie passiert ist: Was heisst es, alles zu wissen?", datei: "lernseiten/deen-namen-32.html", video: "https://www.youtube.com/watch?v=PS9g9BYrv3Y" },
+                { titel: "Al-Alim, Teil 2: Wissen ist nicht Weisheit", kurz: "Ein Vogel trinkt aus dem Meer, eine Frau vergisst alles ausser dem Gebet, und Yaqub findet Geduld.", datei: "lernseiten/deen-namen-33.html", video: "https://www.youtube.com/watch?v=eLo2oVduE14" }
               ]
             },
             {
