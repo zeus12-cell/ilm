@@ -126,6 +126,7 @@ window.ILM = {
               beschreibung: "Warum wir Allahs Namen lernen, wie viele es sind und wie man Ihn damit anbetet.",
               teile: [
                 { titel: "Warum wir Allahs Namen lernen", kurz: "Das wichtigste Wissen überhaupt, drei Stufen des Kennens, die Zahl 99 und Regeln, woher die Namen kommen.", datei: "lernseiten/deen-namen-01.html", video: "https://www.youtube.com/watch?v=qU5d3VA32cw" },
+                { titel: "Wen brauchst du jede Sekunde?", kurz: "Neuer Kurs, neuer Anfang: Warum das Wissen über Allah das wichtigste ist und was es heisst, 99 Namen zu «erfassen».", datei: "lernseiten/deen-namen-21.html", video: "https://www.youtube.com/watch?v=WrW5-kNaIU0" },
                 { titel: "Der Lobenswürdige und der Dankbare", kurz: "Warum wir Allah auch in schweren Zeiten loben, und warum Er Sich für kleine gute Taten gross bedankt.", datei: "lernseiten/deen-namen-54.html", video: "https://www.youtube.com/watch?v=_nxNz6QdpN4" },
                 { titel: "Licht, Reinheit und Wahrheit", kurz: "An-Nur, Al-Hayiyy, At-Tayyib und Al-Haqq: Was der Lichtvers über dein Herz sagt und warum erhobene Hände nicht leer bleiben.", datei: "lernseiten/deen-namen-55.html", video: "https://www.youtube.com/watch?v=2d0J68dfSYw" },
                 { titel: "Der Erste und der Letzte", kurz: "Allah lebt und stirbt nie. Er war vor allem und bleibt nach allem. Und wer ist der Erste, an den du bei Sorgen denkst?", datei: "lernseiten/deen-namen-56.html", video: "https://www.youtube.com/watch?v=4WnPLO9yBgQ" },
@@ -176,6 +177,8 @@ window.ILM = {
               beschreibung: "Al-Ghafur, Al-Afuww und At-Tawwab.",
               teile: [
                 { titel: "Drei Namen der Vergebung", kurz: "Warum es für Vergebung mehrere Namen gibt, was zudecken von löschen unterscheidet und wie man von einer Sünde loskommt.", datei: "lernseiten/deen-namen-15.html", video: "https://www.youtube.com/watch?v=SdLHDLwjRIc" },
+                { titel: "Al-Ghafur: Wie oft darf ich noch kommen?", kurz: "Der Sprecher erklärt die Namen der Vergebung noch einmal neu: mit drei Sorgen, einem Garten und einer Waschmaschine.", datei: "lernseiten/deen-namen-19.html", video: "https://www.youtube.com/watch?v=_9aIaoEeUbo" },
+                { titel: "Viele Wege zur Vergebung", kurz: "Verzeihen, spenden, sich waschen, beten, warten: Was im Koran und in Hadithen Sünden löscht.", datei: "lernseiten/deen-namen-20.html", video: "https://www.youtube.com/watch?v=tl3AqaCnK-0" },
                 { titel: "Drei Namen, drei Antworten: die Vergebung Allahs", kurz: "Warum hat Allah für eine Eigenschaft mehrere Namen? Weil jeder Name eine Frage deines Herzens beantwortet.", datei: "lernseiten/deen-namen-49.html", video: "https://www.youtube.com/watch?v=MZLYatD7ozc" },
                 { titel: "Al-Afuww: Er wischt die Spuren weg", kurz: "Allah verzeiht, obwohl Er strafen könnte. Wie auch du verzeihen lernst, und warum das keine Schwäche ist.", datei: "lernseiten/deen-namen-16.html", video: "https://www.youtube.com/watch?v=fQtQYILBeec" },
                 { titel: "At-Tawwab: Reue beginnt bei Allah", kurz: "Bevor du bereust, hat Allah dir schon die Tür geöffnet. Und Er nimmt deine Rückkehr an, immer wieder.", datei: "lernseiten/deen-namen-17.html", video: "https://www.youtube.com/watch?v=of8YL86rPfI" },
@@ -188,6 +191,8 @@ window.ILM = {
               titel: "Grosszügigkeit und Versorgung",
               beschreibung: "Al-Karim, Al-Wahhab, Ar-Razzaq, Al-Mannan, Al-Fattah und weitere.",
               teile: [
+                { titel: "Al-Karim: Er gibt, bevor du fragst", kurz: "Woher der Name kommt, sieben Arten zu geben und warum Allah niemanden mit leeren Händen gehen lässt.", datei: "lernseiten/deen-namen-22.html", video: "https://www.youtube.com/watch?v=xBIHsn830ak" },
+                { titel: "Mehr geben als nötig", kurz: "Al-Jawad gibt gern, Al-Muhsin tut Gutes. Und was heisst das für Streit, Ehe und Kinder?", datei: "lernseiten/deen-namen-23.html", video: "https://www.youtube.com/watch?v=POs_5uJ3-6Q" },
                 { titel: "Al-Muqit: Nahrung für Körper und Seele", kurz: "Dein Bauch meldet sich, wenn er leer ist. Deine Seele auch? Ein Name über Brot, Koran und kleine Schritte.", datei: "lernseiten/deen-namen-65.html", video: "https://www.youtube.com/watch?v=llf7evgXUk4" },
                 { titel: "Der Türen öffnet und Kranke heilt", kurz: "Al-Fattah öffnet verschlossene Türen und entscheidet gerecht. Asch-Schafi heilt, und warum du trotzdem zum Arzt gehst.", datei: "lernseiten/deen-namen-60.html", video: "https://www.youtube.com/watch?v=0NzOGDJkZRs" },
                 { titel: "Er hält zurück und Er gibt", kurz: "Eine geschlossene und eine offene Hand: zwei Namen, die man zusammen nennt. Und was steigende Preise damit zu tun haben.", datei: "lernseiten/deen-namen-66.html", video: "https://www.youtube.com/watch?v=CnyJXT0NPoE" },
