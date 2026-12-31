@@ -302,7 +302,8 @@ window.ILM = {
               beschreibung: "Handlung, Figuren und Analyse für die mündliche Prüfung.",
               teile: [
                 { titel: "Des Teufels General", kurz: "Carl Zuckmayer: General Harras zwischen Flugleidenschaft, Mitschuld und Gewissen.", datei: "lernseiten/dunya-matura-des-teufels-general.html" },
-                { titel: "Kleider machen Leute", kurz: "Gottfried Keller: Ein armer Schneider wird für einen Grafen gehalten.", datei: "lernseiten/dunya-matura-kleider-machen-leute.html" }
+                { titel: "Kleider machen Leute", kurz: "Gottfried Keller: Ein armer Schneider wird für einen Grafen gehalten.", datei: "lernseiten/dunya-matura-kleider-machen-leute.html" },
+                { titel: "L'Avare", kurz: "Molière: Ein Geizhals liebt sein Geld mehr als seine Kinder.", datei: "lernseiten/dunya-matura-l-avare.html" }
               ]
             }
           ]
